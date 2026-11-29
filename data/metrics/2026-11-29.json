@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-29",
+  "total_events": 12,
+  "by_company": {
+    "planet": {
+      "count": 2,
+      "sentiment_avg": 0.25
+    },
+    "northrop": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 12,
+      "sentiment_avg": 0.12
+    },
+    "launch_cost": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

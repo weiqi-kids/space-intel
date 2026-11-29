@@ -1,0 +1,16 @@
+{
+  "total_raw": 274,
+  "dup_title": 166,
+  "no_date": 0,
+  "too_old": 43,
+  "gate1_fail": 14,
+  "gate2_fail": 22,
+  "passed": 29,
+  "gate2_samples": [
+    "Intuitive Machines Lobbying Profile, 2026 - OpenSecrets",
+    "Intuitive Machines: The Market Is Underestimating What's Coming Next (NASDAQ:LUNR) - Seeking Alpha",
+    "Intuitive Machines, Inc. Futures Price | LUNR Perpetual Price, OI & Funding - CoinGlass",
+    "Intuitive Machines Inc (Derivatives) Price (LUNR/USD) Today | Live Price, Market Cap & Chart - Binan",
+    "Mizuho initiates coverage of Intuitive Machines at Outperform, sets price target at $15 - TradingVie"
+  ]
+}

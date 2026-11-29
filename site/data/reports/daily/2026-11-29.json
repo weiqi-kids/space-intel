@@ -1,0 +1,200 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T16:39:43.395454Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-11-29-001",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Electron Flies Record 19th Launch of 2026 - KeepTrack",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54dDN3cTBpOU5wX2I5WWlfUnRGelNDTm92Q3VYdzcyYk80b1gwRUtEODBRYVFibjVKdmcwWkVQY3hvNU9nRDMxa196NXY5ZGhjNDRzRTFOZ1NPODRtZlF0SGcyeFJ4Y1hwQ2c?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "planet-2026-11-29-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Planet Labs Stock Gets A Lift From Expanded European Defense Contract - Simply Wall St",
+      "companies": [
+        "planet"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORll0bHVSTFJKdFV1YUZQcGxGdU1UU2dNUXk3M0JBUDJ4VVJXYjJkLVRDUkhvV3pnTVctcGNpMlY5Z3VfZHktQkJaMk9hdHh6b3JmQmN6aE1rNUlONUlVWEFBRFktelpVTEIxdDdxRXF4TnpBdGVqTndNa1dOaTZMcmY1U2p6NlptS3JXRkVfa1c3QWs2NW5DM2xhUHdfTWJvU3BnLXl5Ty1GSG9LMG1pclBPeGdRd2JMbnBxYUNiZWZFbjJJLWNjeVplbGdvdGY0c0pTWmdJU1_SAd4BQVVfeXFMTm10TEwwWmd5Y0ZINVA2c1dPUXRjSWliaUY2cGxleGhfazNkQWRkWXBvTlFJNlhhekhMMThQM2xBTE9hdzU2WGNndElqUGVSdVlxRVJnN0YyYk5RbmwwMTFlY0QyUHVGN1dScGRQaVVTbGRab2dsMHl4ajFSVlFfdldhU1l4bFI1Zk9ORi0wM25KV2J0QWZnemgtYzAtTllzbDhBeDU1aWhtQUp4STRDaXc2Z2g2YlNXOXlTZVNjUUxYV3pNZEVzR2NDWDhjNTk5bm01djd2Y01qZ2wwZU1n?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "planet-2026-11-29-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "NASA renews Planet's PlanetScope data order at $14.5M for another year - MLQ.ai",
+      "companies": [
+        "planet"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOalBxZTlGOUJadEF6Mm1tcmgtYWV4UGdHR2RWQzhVektnNXpSekxLRGdqVUFudE40R3hBekpPZ1JuaGRZcXl0eUZCU2JUNkMxNGtMNW1UajE0M3RlUS14ZzZ5ZVlTd3NTT1V5cm9LTUV2NElHVXlZWjFhNE0wYm9YU1hkenpkY3p3RW5ZMXZ2SmR2QQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-11-29-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "On this day in space! Nov. 29, 1969: Australia launches its 1st spacecraft, the Weapons Research Establishment Satellite, on a Redstone rocket",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.space.com/space-exploration/on-this-day-in-space-november-29-2026"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-11-29-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Stuck for a present for a space fan? This novelty Astronaut Galaxy Star Projector is the answer to your problems",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.space.com/entertainment/space-toys-lego/stuck-for-a-present-for-a-space-fan-this-novelty-astronaut-galaxy-star-projector-is-the-answer-to-your-problems"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.12,
+      "sentiment_7d_avg": null
+    },
+    "launch_cost": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 12,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 10,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "planet",
+        "count": 2
+      },
+      {
+        "id": "northrop",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 12
+      },
+      {
+        "id": "launch_cost",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 274,
+    "dup_title": 166,
+    "too_old": 43,
+    "gate1_blocked": 14,
+    "gate2_blocked": 22,
+    "passed": 29,
+    "pass_rate": "26.9%",
+    "gate2_block_rate": "20.4%",
+    "gate2_samples": [
+      "Intuitive Machines Lobbying Profile, 2026 - OpenSecrets",
+      "Intuitive Machines: The Market Is Underestimating What's Coming Next (NASDAQ:LUNR) - Seeking Alpha",
+      "Intuitive Machines, Inc. Futures Price | LUNR Perpetual Price, OI & Funding - CoinGlass",
+      "Intuitive Machines Inc (Derivatives) Price (LUNR/USD) Today | Live Price, Market Cap & Chart - Binan",
+      "Mizuho initiates coverage of Intuitive Machines at Outperform, sets price target at $15 - TradingVie"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 12 則事件，焦點為行星實驗室、諾格相關動態：「Electron Flies Record 19th Launch of 2026 - KeepTrack」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Electron Flies Record 19th Launch of 2026 - KeepTrack（太空產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Planet Labs Stock Gets A Lift From Expanded European Defense Contract - Simpl...（太空產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "發射成本話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
