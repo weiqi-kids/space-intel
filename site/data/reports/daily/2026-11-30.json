@@ -1,0 +1,272 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T20:42:19.256658Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "intuitive-2026-11-30-017",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Large Net Losses Do Not Stop Space Stocks From Advancing, With Intuitive Machines (NASDAQ:LUNR) and AST SpaceMobile (NASDAQ:ASTS) in the Mix - kalkine.ca",
+      "companies": [
+        "intuitive",
+        "ast_spacemobile"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQM3g0RUlabUIwU3g4YWRGemdmLXN4cEdsbF9QMVdOenNIeU9zMU1VQVM5QUhpcjExWXpCN0t1X25xb1FEMlZtRFUzZkd5MFZidEliVEpCX2V6bDd0VXNSV01oczFBZmc2a1VCbjZzb2g1X2VkbXVEWElLcUJTZWZ6UjZYMDBhZkV4VVZoQzlfdjI4UWJFV0s2RTVYcFRLb0NQVWIydC1Qa29zakJFT0syUkFUT0RaX19kZnpSTFhEU3JVU0ZOV210TUk4WDJUaTZ0bVV6ZWFzV0llVGxYUE85QThrZThTeXFvVkRCZzJIRHhZUWRTaGRSbGNDLUxtQ0E?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "ast_spacemobile-2026-11-30-006",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Attention Space Stock Bulls: Mark Your Calendar for December 1. SpaceX, Rocket Lab, and AST SpaceMobile Are Getting a 2X Catalyst. - Barchart.com",
+      "companies": [
+        "ast_spacemobile",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbUdaZlF3NEM5U1p5T0xJMGJFSGpXV0FTRFFKeEstdS04N3Y1Y2VCOFF4V2NldnpNbkFRdUF0by1Zc2dpNUZjSHdZTmJFY1RKTlNLTnI3QXVkYVdOTGJfOTZKckZMcm1lbzJvdlB2bGZMUVVTTE85bzdUYXFXc2xmR1h3UEZ0dXJkZlFCTVJqYmV1Y2pETms1XzZJVTBydFY4WUViUUhSLXktVXBvZHEtcWdHaEw3SVZ6b0ZDZXprS0tkazRFVUFSc01nbUhsblBZa0JWeGh5ak5Ea2xOUVFpTFZpNUJWRWJmSVZld0diOUJERzNPaVU0OXJuRDVYZw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "ast_spacemobile-2026-11-30-012",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "FCC praises Rocket Lab and AST SpaceMobile - Advanced Television",
+      "companies": [
+        "ast_spacemobile",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOY21yNXY0Vi1ra21WVFI1RVh4dTg1TXJMRmRFMDc2aDRXLUNwMF9WUXI1THJYMDhqbXJKaUNKV0tsYXN6VlBtNU4wZlVxLW1Nc2JkN2dyTjNiMXU4bmt4c0o0bUFwdjJvbWdQaFJBWjh1MkNHS3o3N21FYk1hQjRHaHNPYmpPLWw4c3NzaFRHV2FYeDVh?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "planet-2026-11-30-014",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Rocket Lab Surges 8% as Cantor Calls It 'Materially Undervalued,' Keeps $111 Target; Intuitive Machines Jumps 12%, Planet Labs Rallies 6% - 24/7 Wall St.",
+      "companies": [
+        "planet",
+        "intuitive",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [
+          "planet"
+        ],
+        "suppliers": [
+          "rocket_lab"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOOUdrX2xYZkhSUTFIb2RYM1FZRVg3OVhBdENyWEEtRFlCRTdpS2Y1V29pS3VHWGY0d2xmTWJBUGVkeVVYR2lzTEtmOEtIM1lDVGV3NVBwYmtrTnI5UG1QRVVicWhFNGthRUhabGg3S040dDdhcWIyMWM4aGxuNWZpaE9TVW12MEQ4cGFqQWtwbFZicm56RnNRVWszVTFNWTZGeTBnWGVKNnF2MlNnLWw3Q1ZQbHZDVWItRmJkTUxyc1doZUU1RUZKdTg2RnY4eklEazNBWVpGTnkwamVBeGVYY1N5Xzg4aXBBV1BmTXJSdEFjcWFxM05QSlRPTmpHV0dKMXc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "viasat-2026-11-30-026",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Barclays Doubles ViaSat Target to $100, Upgrades AST SpaceMobile on Spectrum Value - BigGo Finance",
+      "companies": [
+        "viasat",
+        "ast_spacemobile"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "space_defense",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QXzI0X0VhNWlCUy0xSjNieWdDRzNobUVrYkxQenM2ZDF2VkY5U1NORGdiOW9ReVZ1cmJvb1pwT29VY2tvRVZGOVA1MTVHdFlQM3JDZVNFMjJaS3ZTdzZxWnhrQnA4eFJsbmdnbmlYNy1BLVZsNkE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 53,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.04,
+      "sentiment_7d_avg": null
+    },
+    "space_defense": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "satellite_constellation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "ast_spacemobile",
+      "to": "rocket_lab",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    },
+    {
+      "from": "ast_spacemobile",
+      "to": "viasat",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "space_defense"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 54,
+    "sentiment_distribution": {
+      "positive": 4,
+      "neutral": 48,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 14
+      },
+      {
+        "id": "ast_spacemobile",
+        "count": 14
+      },
+      {
+        "id": "intuitive",
+        "count": 4
+      },
+      {
+        "id": "planet",
+        "count": 3
+      },
+      {
+        "id": "viasat",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 53
+      },
+      {
+        "id": "space_defense",
+        "count": 3
+      },
+      {
+        "id": "satellite_constellation",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 277,
+    "dup_title": 136,
+    "too_old": 45,
+    "gate1_blocked": 17,
+    "gate2_blocked": 13,
+    "passed": 66,
+    "pass_rate": "46.8%",
+    "gate2_block_rate": "9.2%",
+    "gate2_samples": [
+      "Intuitive Machines: The Market Is Underestimating What's Coming Next (NASDAQ:LUNR) - Seeking Alpha",
+      "Intuitive Machines Inc (Derivatives) Price (LUNR/USD) Today | Live Price, Market Cap & Chart - Binan",
+      "L3Harris Technologies Stock Outlook: Is Wall Street Bullish or Bearish? - Barchart.com",
+      "L3Harris (LHX) Stock Looks Cheap Relative To Its Cash Flow - Simply Wall St",
+      "Planet Labs PBC (PL) stock price, news, quote and history - Yahoo Finance Singapore"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 54 則事件，焦點為火箭實驗室、AST SpaceMobile、直覺機器相關動態：「Large Net Losses Do Not Stop Space Stocks From Advancing,...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Large Net Losses Do Not Stop Space Stocks From Advancing, With Intuitive Mach...（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Attention Space Stock Bulls: Mark Your Calendar for December 1. SpaceX, Rocke...（太空產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

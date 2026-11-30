@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-30",
+  "total_events": 54,
+  "by_company": {
+    "rocket_lab": {
+      "count": 14,
+      "sentiment_avg": -0.04
+    },
+    "ast_spacemobile": {
+      "count": 14,
+      "sentiment_avg": 0.07
+    },
+    "planet": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "intuitive": {
+      "count": 4,
+      "sentiment_avg": 0.75
+    },
+    "l3harris": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "viasat": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 53,
+      "sentiment_avg": 0.04
+    },
+    "space_defense": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "satellite_constellation": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": [
+    {
+      "from": "ast_spacemobile",
+      "to": "rocket_lab",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    },
+    {
+      "from": "ast_spacemobile",
+      "to": "viasat",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general",
+        "space_defense"
+      ]
+    }
+  ]
+}

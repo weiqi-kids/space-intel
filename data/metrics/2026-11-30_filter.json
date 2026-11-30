@@ -1,0 +1,16 @@
+{
+  "total_raw": 277,
+  "dup_title": 136,
+  "no_date": 0,
+  "too_old": 45,
+  "gate1_fail": 17,
+  "gate2_fail": 13,
+  "passed": 66,
+  "gate2_samples": [
+    "Intuitive Machines: The Market Is Underestimating What's Coming Next (NASDAQ:LUNR) - Seeking Alpha",
+    "Intuitive Machines Inc (Derivatives) Price (LUNR/USD) Today | Live Price, Market Cap & Chart - Binan",
+    "L3Harris Technologies Stock Outlook: Is Wall Street Bullish or Bearish? - Barchart.com",
+    "L3Harris (LHX) Stock Looks Cheap Relative To Its Cash Flow - Simply Wall St",
+    "Planet Labs PBC (PL) stock price, news, quote and history - Yahoo Finance Singapore"
+  ]
+}
