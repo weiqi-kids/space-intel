@@ -1,0 +1,16 @@
+{
+  "total_raw": 261,
+  "dup_title": 123,
+  "no_date": 0,
+  "too_old": 50,
+  "gate1_fail": 12,
+  "gate2_fail": 11,
+  "passed": 65,
+  "gate2_samples": [
+    "Intuitive Machines (NASDAQ:LUNR) Stock Jumps 4.1% - What's Next? - MarketBeat",
+    "Intuitive Machines Inc (Derivatives) Price (LUNR/USD) Today | Live Price, Market Cap & Chart - Binan",
+    "L3Harris attributes FAA ground stop to ‘incompatibility’ of network routers - The Hill",
+    "L3Harris says 'incompatibility' between routers led to nationwide ground stop - 13WHAM-TV",
+    "FAA chief faults L3Harris installation in ground stop By Reuters - Investing.com"
+  ]
+}
