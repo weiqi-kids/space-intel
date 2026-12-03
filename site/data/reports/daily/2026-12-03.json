@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:41:34.193241Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rocket_lab-2026-12-03-001",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Iridium: The Deal Spread Is The Price Of A Capped Rocket Lab Bet (NASDAQ:IRDM) - Seeking Alpha",
+      "companies": [
+        "rocket_lab",
+        "iridium"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUJ2blNYeVpxUENrUnZEc1RsRXRaTFNOUFZRUDhKRmlGZ2ZhbHB6b2VoYWtpVVNORW91WXRQOVUzcDJTdDZOVHZuWkFNOGJyTlhIODVrZGNDRXFfRGhvenoxRG1NX2xPUVE3RnBJTjJtbUVHSXlZYUtYUTdMLVVfNS12cEdhdldHZHZiV05EZHYyaGVHM183ZkZ4UlUwZUxTbkE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rocket_lab-2026-12-03-002",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Rocket Lab (NASDAQ: RKLB) Sits 62% Below Its Peak, But A Record $3.57B Backlog Points To A Different Story - Foreign Policy Journal",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPalpSTWxZSVNmUmUyRV9rWkE5VzFpOXh6Q09GbS1GQjU0akV1eWRDYnhMUnA4bDlyYjFVejFCRmZQcWR3cHUxVUdobjR6YzJmeGl6SU5aaDJDSjA2bUJBOFlzcGoxZWY2ejJBMHV1QUtUWlU3WmstVndnMHE4M1ZfNlRPU2dEVlpUZzBXSmp0N2VmQmJTV0I5NklZd2JlZ2FxWUtVdjNHaXItWXVmV21taEE5ZTF3U3lvUWNzRFdHN0dCUWQyRk5aLU5QX3pBSHN5Tm0zV2lKcHBNLXlNRDI0dTRVWQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-03-010",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Estonia would halt Russian attack with heavy losses, IISS wargame finds",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.defensenews.com/global/europe/2026/12/03/estonia-would-halt-russian-attack-with-heavy-losses-iiss-wargame-finds/"
+    },
+    {
+      "rank": 4,
+      "event_id": "intuitive-2026-12-03-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Intuitive Machines (LUNR) Clears START Review, Is The Stock Still Undervalued? - Simply Wall St",
+      "companies": [
+        "intuitive"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNU8yeUxlVmVNVzZ2V21QTF9Mak9ralNlWDRIVnpMS0pDUm9ldGlwRjhVTVVQU3NkclRpWV9zZTRvMHBwNHdTV3B6X2pZMDIxaTZVMlNpS3FmMEdneDF1TV9UVlVrWE96bjV5bjlkRDJVdmU0X0l3Qk5Pc1ZlMkY3UXFsbThhVllFR2tmWWVvS2VBaXZfY1hsRjdKRmxSYXFTVmlJRGtFMnFlWkxzVHBRSFNXWFNlRjVPT3RBNnZJdUN1MHAxNmRhYTBZbzJuN2RidmI5NXR2am5QUdIB3wFBVV95cUxPVHk5a2R4SUJnSFJaYTFodFhQcTJEMU94VXo5R29qaVZ5YzY3cjZVMWlCOGNEMFlsbUFKTE5JSGdpNTlESl9NTnRNcnVsekYxSEI3ZFREYWJBbDMyRDlxSFpDRGFvUHZJcW5RXzFzdFdYdGtEazN4cHV5VUJ3M2tscDJLVXJMRlg3cDdObjZnX0pfRnJVOXpqbVc5dnBBLUxwUmhrRE5YbEppakdjbjlqTlU4bDZKMmNkY29CcDI0TjhRSS05T2JjVVpYQ1VRbGtmTVloaW9LSUdDSUw2NWVj?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "l3harris-2026-12-03-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "US seeks probe of L3Harris after nationwide flight grounding - PRESS Insider",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ01OY2ZFVTZkSXhXQU00Mk5MTjd3dFhkcmtzN2s1MjhpejFkWnk3WmlfS0QxZ1JyUldtRjM1YUN2d2ZXMGZna2xOY2ZEVzB4TlpjVkZqMkZwaW93NE1YRF9lSVFrR21oUTEwV1FXX0FtWDZRbTRJT3dOaTY3ZjVUaUpvVjl1UUhF?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    },
+    "launch_cost": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 10,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 7,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 2
+      },
+      {
+        "id": "iridium",
+        "count": 1
+      },
+      {
+        "id": "intuitive",
+        "count": 1
+      },
+      {
+        "id": "l3harris",
+        "count": 1
+      },
+      {
+        "id": "planet",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 7
+      },
+      {
+        "id": "launch_cost",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 285,
+    "dup_title": 139,
+    "too_old": 38,
+    "gate1_blocked": 13,
+    "gate2_blocked": 18,
+    "passed": 77,
+    "pass_rate": "52.7%",
+    "gate2_block_rate": "12.3%",
+    "gate2_samples": [
+      "Intuitive Machines (NASDAQ:LUNR) Shares Down 1.3% - Should You Sell? - MarketBeat",
+      "Intuitive Machines (LUNR) Could Be 8% Undervalued As START Review Clears - Yahoo Finance",
+      "How Does Intuitive Machines (NASDAQ:LUNR) Fit Into Nasdaq Market Trends? - Kalkine Media",
+      "L3Harris says 'incompatibility' between routers led to nationwide ground stop - 13WHAM-TV",
+      "L3Harris attributes FAA ground stop to ‘incompatibility’ of network routers - The Hill"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 10 則事件，焦點為火箭實驗室、銥星通訊、直覺機器相關動態：「Iridium: The Deal Spread Is The Price Of A Capped Rocket ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Iridium: The Deal Spread Is The Price Of A Capped Rocket Lab Bet (NASDAQ:IRDM...（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Rocket Lab (NASDAQ: RKLB) Sits 62% Below Its Peak, But A Record $3.57B Backlo...（太空產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "發射成本話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

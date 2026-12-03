@@ -1,0 +1,16 @@
+{
+  "total_raw": 285,
+  "dup_title": 139,
+  "no_date": 0,
+  "too_old": 38,
+  "gate1_fail": 13,
+  "gate2_fail": 18,
+  "passed": 77,
+  "gate2_samples": [
+    "Intuitive Machines (NASDAQ:LUNR) Shares Down 1.3% - Should You Sell? - MarketBeat",
+    "Intuitive Machines (LUNR) Could Be 8% Undervalued As START Review Clears - Yahoo Finance",
+    "How Does Intuitive Machines (NASDAQ:LUNR) Fit Into Nasdaq Market Trends? - Kalkine Media",
+    "L3Harris says 'incompatibility' between routers led to nationwide ground stop - 13WHAM-TV",
+    "L3Harris attributes FAA ground stop to ‘incompatibility’ of network routers - The Hill"
+  ]
+}
