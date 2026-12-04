@@ -1,0 +1,16 @@
+{
+  "total_raw": 280,
+  "dup_title": 140,
+  "no_date": 0,
+  "too_old": 42,
+  "gate1_fail": 16,
+  "gate2_fail": 13,
+  "passed": 69,
+  "gate2_samples": [
+    "Intuitive Machines, Inc. (LUNR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop - Newser",
+    "L3Harris attributes FAA ground stop to ‘incompatibility’ of network routers - The Hill",
+    "L3Harris Technologies: ‘Incompatibility Between Two Different Network Routers’ Caused FAA Air Ground",
+    "L3Harris Technologies Needs Tougher FAA Oversight, Duffy Says - marketscreener.com"
+  ]
+}
