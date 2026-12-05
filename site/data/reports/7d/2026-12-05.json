@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-05",
+  "date_range": {
+    "start": "2026-11-29",
+    "end": "2026-12-05"
+  },
+  "generated_at": "2026-12-05T16:44:17.093518Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "intuitive-2026-11-30-017",
+      "date": "2026-11-30",
+      "title": "Large Net Losses Do Not Stop Space Stocks From Advancing, With Intuitive Machines (NASDAQ:LUNR) and AST SpaceMobile (NASDAQ:ASTS) in the Mix - kalkine.ca",
+      "importance_score": 1.0
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "industry_general": {
+      "this_week": 128,
+      "last_week": 202,
+      "week_over_week_change": "-37%",
+      "sentiment_this_week": 0.06
+    },
+    "launch_cost": {
+      "this_week": 2,
+      "last_week": 3,
+      "week_over_week_change": "-33%",
+      "sentiment_this_week": 0.0
+    },
+    "space_defense": {
+      "this_week": 6,
+      "last_week": 2,
+      "week_over_week_change": "+200%",
+      "sentiment_this_week": 0.0
+    },
+    "satellite_constellation": {
+      "this_week": 1,
+      "last_week": 2,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "planet": {
+      "event_count": 9,
+      "sentiment_avg": 0.06,
+      "rank": 4
+    },
+    "northrop": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "rocket_lab": {
+      "event_count": 38,
+      "sentiment_avg": 0.01,
+      "rank": 1
+    },
+    "ast_spacemobile": {
+      "event_count": 20,
+      "sentiment_avg": 0.07,
+      "rank": 2
+    },
+    "intuitive": {
+      "event_count": 5,
+      "sentiment_avg": 0.6,
+      "rank": 5
+    },
+    "l3harris": {
+      "event_count": 10,
+      "sentiment_avg": 0.25,
+      "rank": 3
+    },
+    "viasat": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "iridium": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "lockheed": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "boeing": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    },
+    "spire": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 337,
+        "last": 319,
+        "change_pct": 5.6
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-11-29",
+      "event_count": 17,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-11-30",
+      "event_count": 63,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-01",
+      "event_count": 59,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-12-02",
+      "event_count": 76,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 42,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 63,
+      "sentiment_avg": 0.06
+    },
+    {
+      "date": "2026-12-05",
+      "event_count": 17,
+      "sentiment_avg": 0.06
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-11-29 ~ 2026-12-05）共 337 則事件，重點為「Large Net Losses Do Not Stop Space Stocks From ...」。L3Harris Technologies、直覺機器表現正面，整體氣氛穩健。",
+    "watchlist": [
+      {
+        "company": "行星實驗室",
+        "reason": "本週出現 9 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "火箭實驗室",
+        "reason": "本週出現 38 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "AST SpaceMobile",
+        "reason": "本週出現 20 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

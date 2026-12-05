@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T16:44:16.993765Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rocket_lab-2026-12-05-005",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Rocket Lab (NASDAQ: RKLB) Stock Could Reach $80 By 2030 As Iridium Deal Reshapes Its Earnings Picture - Foreign Policy Journal",
+      "companies": [
+        "rocket_lab",
+        "iridium"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWnF3SHBFTF83Y0FEOXIzRU0zUFJxY1pyM3QxOFJxY3U2QWc3eEhQSUJWdkwzdUpOVGVCdEVTMUgzd2xPZWtjTVVfc21fdzNFVjB2S2dTMEtFajhaZTYzNTlZWHhtcnlGWExyTWZjOU5KeU54TTBzOWJ2ZG43YzhIMTlobGI1eXgzcVg3X0p4MnhsaktxVzdVV3U1Nm9FcW54aUQ3YlNMWEd3cTNmQ3RCd0hza1QtT1lUbHNiM0RZbWlsdkd4MVpsNzczM1RydWpCeU13NkZuWXA4Um1tc2pv?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "ast_spacemobile-2026-12-05-007",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "AST SpaceMobile (NASDAQ: ASTS) Faces $6 Billion Funding Gap As Analyst Backs Rocket Lab (NASDAQ: RKLB) Over Space Rival - Foreign Policy Journal",
+      "companies": [
+        "ast_spacemobile",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSGtTMkRNUjhObFY0TUQ0Njl2WFY2ZTB5ZU1kVjNaS0FkV0lFN09PTmxNSHdxVm5oSVo2d1d5MExRWTl2S2pIellGNGxUbXBOOVlnNTFHNUJFRWRIcmZzSlU4S0tXV2V0WktjWURkZ1ducHhVVmk3MUpRZXJIbFJNaFp5LW1pOW1YNjFOYVJxNHB3S3FwNWhicHZ1bjlPUDlVNXRaNVBJb0tnbXJ0dWZNX0d1MlRneTdMT09SYXEwbjhqeDhReW84elRkSDh4WVptUjBGQk5SS3JOMThLbnBoWHdHOTY3MzdaWTZXSUw2cjRMMDA?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-05-017",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Trump uses Reagan forum speech to defend foreign policy record",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/"
+    },
+    {
+      "rank": 4,
+      "event_id": "rocket_lab-2026-12-05-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "2 Things Every Rocket Lab Investor Should Know Heading Into 2027 - Nasdaq",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZHdyRjAxTHVtTjVPcDdnRXc3Tm5kNkVsY2dBcS1zZGtCQzdKTVVuUVNwVGhrc2ltNUwwWHdRMnlBTWN0MGpRSlpTQU8zZFYyQUZiRXJfM0RrNkFxQjZOR0h2UklhYl9fVnpWaVN5QVlIMVhGX2pOWUFXVmVmWXpuN21CU01OWV9GTGdKaVVvSUtucUlFMUE?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-05-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "2 Space Stocks That Could Make You Richer in 2027 - Yahoo Finance",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVlByTVJMOER1UXppWGxVTjd4N05QZFhHLUVvc2ptSEJiVmRQdllOZ1BHWUhQcnpYcVppdGhoWWhzMG0xVGRBTWFwMDRLQ21DZWp2Skx1WFR6UHlVQ00zdzM4cmtKcTZhbW5PZTVRSU9lTGdRQ0RZLUxHS0FfcHJoQWVIT3k4SkFPaUR6MlNUbG9Vb1FNcEpZ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 15,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.07,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 17,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 16,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 6
+      },
+      {
+        "id": "l3harris",
+        "count": 2
+      },
+      {
+        "id": "spire",
+        "count": 2
+      },
+      {
+        "id": "iridium",
+        "count": 1
+      },
+      {
+        "id": "ast_spacemobile",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 15
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 272,
+    "dup_title": 139,
+    "too_old": 33,
+    "gate1_blocked": 16,
+    "gate2_blocked": 28,
+    "passed": 56,
+    "pass_rate": "42.1%",
+    "gate2_block_rate": "21.1%",
+    "gate2_samples": [
+      "Intuitive Machines Inc (J8W.DU) options chain - Yahoo Finance UK",
+      "Intuitive Machines Inc (J8W.DU) recent insider transactions - Yahoo Finance UK",
+      "Intuitive Machines (NASDAQ:LUNR) Stock Price Down 6.9% - What's Next? - MarketBeat",
+      "Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop - Newser",
+      "LHX - L3Harris Technologies Inc Volatility & Greeks - Finviz"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 17 則事件，焦點為火箭實驗室、L3Harris Technologies、Spire Global相關動態：「Rocket Lab (NASDAQ: RKLB) Stock Could Reach $80 By 2030 A...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Rocket Lab (NASDAQ: RKLB) Stock Could Reach $80 By 2030 As Iridium Deal Resha...（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "AST SpaceMobile (NASDAQ: ASTS) Faces $6 Billion Funding Gap As Analyst Backs ...（太空產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

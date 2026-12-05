@@ -1,0 +1,16 @@
+{
+  "total_raw": 272,
+  "dup_title": 139,
+  "no_date": 0,
+  "too_old": 33,
+  "gate1_fail": 16,
+  "gate2_fail": 28,
+  "passed": 56,
+  "gate2_samples": [
+    "Intuitive Machines Inc (J8W.DU) options chain - Yahoo Finance UK",
+    "Intuitive Machines Inc (J8W.DU) recent insider transactions - Yahoo Finance UK",
+    "Intuitive Machines (NASDAQ:LUNR) Stock Price Down 6.9% - What's Next? - MarketBeat",
+    "Duffy: L3Harris Won't Give Up Logs From FAA Ground Stop - Newser",
+    "LHX - L3Harris Technologies Inc Volatility & Greeks - Finviz"
+  ]
+}
