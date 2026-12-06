@@ -1,0 +1,16 @@
+{
+  "total_raw": 283,
+  "dup_title": 165,
+  "no_date": 0,
+  "too_old": 31,
+  "gate1_fail": 17,
+  "gate2_fail": 35,
+  "passed": 35,
+  "gate2_samples": [
+    "Intuitive Machines Inc (Derivatives) Price (LUNR/USD) Today | Live Price, Market Cap & Chart - Binan",
+    "LUNR - Intuitive Machines, Inc. | News - OTC Markets",
+    "Intuitive Machines Inc (J8W.DU) options chain - Yahoo Finance UK",
+    "Intuitive Machines Inc (J8W.DU) recent insider transactions - Yahoo Finance UK",
+    "L3Harris Technologies: ‘Incompatibility Between Two Different Network Routers’ Caused FAA Air Ground"
+  ]
+}

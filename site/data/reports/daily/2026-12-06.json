@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:45:07.170037Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rocket_lab-2026-12-06-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab’s Neutron Delay Puts Jim Cramer’s Speculative Pick to the Test - Yahoo Finance",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1MwSXRHajRjMEE5aWkzVjFGbWJwUVFBT2FoeXB0UTNfd1JVSXN6QWNSb2ZvVkVRVlJSNWNTbGtJd0ItTmxLZ3dpSW5VRE1SRFprT3Z0WnkzRk8wSVVreVhnQnBSSlpBNU1hWnpSMFc2VzdpZld3MHdyekpDRk1QZDA3b015bGlDa0x4RWJnUWVZS3dYbzY3YUln?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-06-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Satellite CEO Sees “the Biggest Mismatch of Supply and Demand” in Launch History. SpaceX Holds the Keys - Yahoo Finance",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVVQ1VkhiUjJFSDRDSmJfWXBzSngyeklFdy1nZmhfRXdnSUFfSFFCTGJtb2VMbVd2a01tb0hlSE9BV1JfVVU1MEJMNE5KMVUyTnZDaG9wX2NBRDRZdTNzMy0zRUhQTXd5ZlVQNENEd0ZTaFNkOEk1SEZZakZRRGdXbHNQdDNnZ1FrVXowWWs1UFJjRkV6MGJxQklxSjBCT3RsdVE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "l3harris-2026-12-06-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "L3Harris Technologies Plans $3 Billion Expansion as Missile Demand Outstrips Capacity - Yahoo Finance",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMTM2b2JicHpsWWpqMU1rZE9abHZGMHZaRXdrOV9zRnVzelNYVXJKdnRsRnNwSWxhbmJyT3VqWEVUSWltajBBNjBBdHRoc3VBd1BOWFNyVTNEV3c2ZVExT282cl93MHBPQm9tRkw5dE5fVkJYMV8ybE1FM0tfRE1SUWtvdmlZWG5reXRhWXNaNEFWdzRwcUlENGFsQ2F6QnBvYkZXQg?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "l3harris-2026-12-06-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "L3Harris Technologies Plans $3 Billion Expansion as Missile Demand Outstrips Capacity - TradingView",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTXdpcGIydTB6VmJOMzJBa0lrLUxocV9Bal8tbktTeldlb3J5ekY4dExFcmRuckJKOWh5ZXNuWW9FVEN3ZF94WVBSNUEzWGI1Z0VxUDFGVzd2UmM3a0RjMHlaWks5cEYyem51OUNKNHR6aDI2VWhPZ3AwOFVka1JxY0R0c1hTWlZmeGFlb0ttYTBPbW8zN3NYWWtKMnBoeWlLTWt6dk9qQ2QyQ3NZdkRFT3FKbW5WS3FoRkpKYnV5ZldUbTduNkUtTmNoUC1mY1FLcy1vbjdNaGQ5cFNremc?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "l3harris-2026-12-06-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "L3Harris appoints David Zack as President of Space & Mission Systems - SatellitePro ME",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0h1Y0RwT2FfNzNGd3VFenR0aE10aG1iaFNsZ1B1clc5V3lHZnRQb2RlRFdkcDBrZTN5Z1A3RnJMSnJHT3p6bkhRTi1CUFN2Y1VZU1JMVnJOaUVJMXQwYjN5c1NHVldsX19oUVlxM0NCc196MzV2U0NZQkY0cXpBbUJKV1k1Z0ZfbkczenNyT1FvMXo0YWRCTFUwa2NQNU81cmkw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 16,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.06,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 16,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 14,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "l3harris",
+        "count": 5
+      },
+      {
+        "id": "planet",
+        "count": 2
+      },
+      {
+        "id": "ast_spacemobile",
+        "count": 2
+      },
+      {
+        "id": "rocket_lab",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 16
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 283,
+    "dup_title": 165,
+    "too_old": 31,
+    "gate1_blocked": 17,
+    "gate2_blocked": 35,
+    "passed": 35,
+    "pass_rate": "29.7%",
+    "gate2_block_rate": "29.7%",
+    "gate2_samples": [
+      "Intuitive Machines Inc (Derivatives) Price (LUNR/USD) Today | Live Price, Market Cap & Chart - Binan",
+      "LUNR - Intuitive Machines, Inc. | News - OTC Markets",
+      "Intuitive Machines Inc (J8W.DU) options chain - Yahoo Finance UK",
+      "Intuitive Machines Inc (J8W.DU) recent insider transactions - Yahoo Finance UK",
+      "L3Harris Technologies: ‘Incompatibility Between Two Different Network Routers’ Caused FAA Air Ground"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 16 則事件，焦點為L3Harris Technologies、行星實驗室、AST SpaceMobile相關動態：「Rocket Lab’s Neutron Delay Puts Jim Cramer’s Speculative ...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Rocket Lab’s Neutron Delay Puts Jim Cramer’s Speculative Pick to the Test - Y...（太空產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Satellite CEO Sees “the Biggest Mismatch of Supply and Demand” in Launch Hist...（太空產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

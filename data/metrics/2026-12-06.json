@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "total_events": 16,
+  "by_company": {
+    "rocket_lab": {
+      "count": 1,
+      "sentiment_avg": -0.5
+    },
+    "l3harris": {
+      "count": 5,
+      "sentiment_avg": -0.1
+    },
+    "planet": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "ast_spacemobile": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 16,
+      "sentiment_avg": -0.06
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
