@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:16:35.416974Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "iridium-2026-12-07-001",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Rocket Lab: Neutron And Iridium Set Up A 2027 Inflection (NASDAQ:RKLB) - Seeking Alpha",
+      "companies": [
+        "iridium",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjZ1QWZwZGpuMlVtQlhuTHdtMjZOTElaZTFiRHRlekNmR0tKS0VWUTNRdFZoWjZkRzY1b3NaVUItWjNjc3B2NU1tSEFWRlYxYUx2Z2pEa3QzVG5oQks0bkRxdHR5emxieXczRmNYUGdDUDZYYl9NQm5jeWJLNDYwU2VsRnpYYlcyLWx1NkZQdTg5cFFaWm9CbnlaTkY?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "northrop-2026-12-07-011",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Northrop Grumman Raised Its Quarterly Dividend Nearly 7%. Here’s How Much You Need to Generate $15,000 a Year With L3Harris - Yahoo Finance",
+      "companies": [
+        "northrop",
+        "l3harris"
+      ],
+      "related": {
+        "customers": [
+          "l3harris"
+        ],
+        "suppliers": [
+          "northrop"
+        ]
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWHQyNlBUc0dwRU9DYWFZSnhVY1FlNllZdHVWdkIzclRFR2xVN1Rha0pRaFk1al9BdmpIcmVGcUNuT3VZYjdTbW1vSGM4YjJUY2pFb2lkMzVCUFRHSnRHTTE0VlNacDNGZGdNSUY4aFBOdUxHcWFpdml1UF9IWkQybFVmcFRzTkl5NUdFSTZlT2FYNUdFTzV5elZIOHVhUEJGZWFLZ2EwQzl6Ujg?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rocket_lab-2026-12-07-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "‘A Little Bit Late and It [Be] Reliable’: Rocket Lab’s CEO Refused to Rush Neutron, and It Just Cleared a Key Test - Barchart.com",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZTVUZzZTcnFyQVBPakpMTTJrcktnUnNZN0F2U0JPSEEtM0U5SHBGQ2o0M2lFUFBRVzI1elMxLUloSHY4WDB4QXJQZVlOMk51MmpYNnUwbm1WS0F1SGxCM2psb0hqWlRBYjIwT2o2Sks3UVpKT0VSbVQtbkhaLWdTMkFvMHlRdXQ2OFpLTlNxU3UtQkpjSGdkbmMycHRFc0pkcE9XTHhCOVdQZHRGMjZycmFNdEwyUG5PdkgwYTZQYThSSElxU3QyV0pDTzVKX1R0WTBrVGlrY0c1d2NGSDN2NFJPUnpUdw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rocket_lab-2026-12-07-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Bank backs Rocket Lab at $80 - Advanced Television",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdHROMzZ0cERHcTBiNXpqSXVCQXJ6UXZzUzZGcnh2cE1fXzB0anZaeWc5aDNQNmY5b1hsLS0ycEJxUlI0QUx0VVMzcFVOeGFsZVo5dERfUW9CdGtaVm9lQS1NYUhxTHJFN0tDVmYyX3ZfVmNNZlpOcUdmNXFZYU1qMg?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rocket_lab-2026-12-07-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "RKLX: Rocket Lab's 2027 Catalysts Are Coming, But Volatility Drag Comes First (Rating Downgrade) - Seeking Alpha",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONDN0OFNGZzRBLXJmamZ6eThPdjhiUml0dXc0akxrQ2t4MHVvMUNESHFGYmpCb0dlZk5RTUVZZDJSWkZhbnBZMWRJclZ0RUdQdDYwSERwN0JjV3BGZllfdERyVU5objFLRWFxS2pCbDZEMF9YWEtjNUlRbzRDb3U2aHFnOEtSMzNLZlFuTnBMei1lYVIwOGg3SVpnRGUxTHg3cUc5Q3BWckdMWENhZXVpVmxyaHZJQQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 33,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "satellite_constellation": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "space_defense": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 44,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 44,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "l3harris",
+        "count": 7
+      },
+      {
+        "id": "planet",
+        "count": 5
+      },
+      {
+        "id": "rocket_lab",
+        "count": 4
+      },
+      {
+        "id": "northrop",
+        "count": 2
+      },
+      {
+        "id": "ast_spacemobile",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 33
+      },
+      {
+        "id": "satellite_constellation",
+        "count": 2
+      },
+      {
+        "id": "space_defense",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 264,
+    "dup_title": 152,
+    "too_old": 25,
+    "gate1_blocked": 12,
+    "gate2_blocked": 25,
+    "passed": 50,
+    "pass_rate": "44.6%",
+    "gate2_block_rate": "22.3%",
+    "gate2_samples": [
+      "Director Liquori proposes selling Intuitive Machines (LUNR) shares valued at about $141K. - Stock Ti",
+      "Intuitive Machines Inc (Derivatives) Price (LUNR/USD) Today | Live Price, Market Cap & Chart - Binan",
+      "LUNR - Intuitive Machines, Inc. | News - OTC Markets",
+      "Intuitive Machines Inc (J8W.DU) options chain - Yahoo Finance UK",
+      "Intuitive Machines Inc (J8W.DU) recent insider transactions - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 44 則事件，焦點為L3Harris Technologies、行星實驗室、火箭實驗室相關動態：「Rocket Lab: Neutron And Iridium Set Up A 2027 Inflection ...」。主要關注主題為太空產業通用、衛星星座、太空防禦，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Rocket Lab: Neutron And Iridium Set Up A 2027 Inflection (NASDAQ:RKLB) - Seek...（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Northrop Grumman Raised Its Quarterly Dividend Nearly 7%. Here’s How Much You...",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
