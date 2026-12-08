@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T19:57:32.898084Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "l3harris-2026-12-08-013",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "L3Harris Secures $544M Lockheed Martin Contract For Viper Shield Electronic Warfare Systems — A Look At The Key Takeaways - Yahoo Finance",
+      "companies": [
+        "l3harris",
+        "lockheed"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON1hWblhhQ3I2QlU2cG5mZnJtMDdfLUNYa21GTjZjS2l1VENVZ2JKZ296TmdjUWZxY1gwclNsNkIwN2lObXdRbnp3SVRrSFVVRGNkQUpWZzlmeGE2ejBlWUl2Xy0zd2JkTFlsMVJsOGZQdkRYZXRvdEwtdmhHdmxBOGt1dEJrbkI2RWh0T1BoS3B1TU55RmlFUFBaLUxJcGlzQmJqMA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "l3harris-2026-12-08-019",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "L3Harris wins $544M Lockheed contract for F-16 warfare systems - Investing.com",
+      "companies": [
+        "l3harris",
+        "lockheed"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFBBN2JfdGZDUE5aNlRxRkVJZHA0SU1GTHF5aGNsQzQ1QklXSERPalpFa21NT0g5SG80SDdKaUtDV1hrMnZkLTk0Z3ZVUlpHODg2SUlydU9DSzdCOWdyUHg5V3ZuVGdyS1ZoTUxtVGRRRFUwN2Vlc0RWc19PdG5VMGJEWlpOY2ppQlNlcl9ybUM2SjBHWTJtbk41aTkxQ1JvSTl0TC0yYnFURlFmYWlYVGJvRlhWcm5t?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rocket_lab-2026-12-08-008",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Rocket Lab Declines 4.9% Over the Past Month: How to Play the Stock? - TradingView",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN3p0Tm1PXzVBUDk4Z1NnaUZ4d092TGRlazNST3QtSTRpVFR0SXRjSzRocGhJcXU5eWtGcFZnX2dFQ21IQXUwS0c0QUdsR2Nrb1dRMmo5QW9KN2diclBndThsOGVOSmw1MERwYjYwOHhPaUJlcGU1NlNOaW1PMmNTam9pc0ZYc3FMdklrMmltSXVhSW16eEozQ0dKRDZ0Sm9zd2xOcVdTQUR3QTN0TXM1MGVxSzR6a3I5ZDJCcGhR?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-08-041",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Perseverance Captures a Record-Breaking Drive",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/"
+    },
+    {
+      "rank": 5,
+      "event_id": "rocket_lab-2026-12-08-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Why Fools Keep Buying \"Overvalued\" Rocket Lab - Yahoo Finance",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWG1mSGFaWFc0QV84dVRoTWh2MDlESDNIUmZDTzhvS1JLTGs2dV92V2doWjdkWjNKXzI5TE5PaWJKMkZZY2lLMzBjZ2d4T3Zpc0VlbFptd01SVGh0Z2RmOTFpaFVRcHUtWGZ6OUVoVnFidWdEZVBaMURWRVhZUE1TekdNR1QxcDNxVUxic3dFbG5QSjYzVTdRV0FMeEkwQQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 56,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.01,
+      "sentiment_7d_avg": null
+    },
+    "space_defense": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "l3harris",
+      "to": "lockheed",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": []
+    }
+  ],
+  "stats": {
+    "total_events": 63,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 58,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 13
+      },
+      {
+        "id": "l3harris",
+        "count": 7
+      },
+      {
+        "id": "ast_spacemobile",
+        "count": 6
+      },
+      {
+        "id": "planet",
+        "count": 5
+      },
+      {
+        "id": "lockheed",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 56
+      },
+      {
+        "id": "space_defense",
+        "count": 4
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 286,
+    "dup_title": 145,
+    "too_old": 34,
+    "gate1_blocked": 10,
+    "gate2_blocked": 23,
+    "passed": 74,
+    "pass_rate": "52.5%",
+    "gate2_block_rate": "16.3%",
+    "gate2_samples": [
+      "Intuitive Machines Inc (Derivatives) Price (LUNR/USD) Today | Live Price, Market Cap & Chart - Binan",
+      "LUNR - Intuitive Machines, Inc. | News - OTC Markets",
+      "Intuitive Machines Inc (J8W.DU) options chain - Yahoo Finance UK",
+      "L3Harris Technologies Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+      "U.S. Navy, L3Harris test new seeker against aerial target - The Defence Blog"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 63 則事件，焦點為火箭實驗室、L3Harris Technologies、AST SpaceMobile相關動態：「L3Harris Secures $544M Lockheed Martin Contract For Viper...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "L3Harris Secures $544M Lockheed Martin Contract For Viper Shield Electronic W...",
+        "level": "yellow"
+      },
+      {
+        "text": "L3Harris wins $544M Lockheed contract for F-16 warfare systems - Investing.com",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

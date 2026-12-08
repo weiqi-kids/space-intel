@@ -1,0 +1,16 @@
+{
+  "total_raw": 286,
+  "dup_title": 145,
+  "no_date": 0,
+  "too_old": 34,
+  "gate1_fail": 10,
+  "gate2_fail": 23,
+  "passed": 74,
+  "gate2_samples": [
+    "Intuitive Machines Inc (Derivatives) Price (LUNR/USD) Today | Live Price, Market Cap & Chart - Binan",
+    "LUNR - Intuitive Machines, Inc. | News - OTC Markets",
+    "Intuitive Machines Inc (J8W.DU) options chain - Yahoo Finance UK",
+    "L3Harris Technologies Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+    "U.S. Navy, L3Harris test new seeker against aerial target - The Defence Blog"
+  ]
+}
