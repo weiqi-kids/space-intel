@@ -1,0 +1,16 @@
+{
+  "total_raw": 286,
+  "dup_title": 129,
+  "no_date": 0,
+  "too_old": 37,
+  "gate1_fail": 7,
+  "gate2_fail": 15,
+  "passed": 98,
+  "gate2_samples": [
+    "Intuitive Machines (NASDAQ:LUNR) Stock Jumps 2.6% - Here's What Happened - MarketBeat",
+    "L3Harris: Upgrading To Hold As The Model Stabilizes (NYSE:LHX) - Seeking Alpha",
+    "Is L3Harris Technologies Stock Underperforming the S&P 500? - Yahoo Finance",
+    "L3Harris Technologies (LHX) Has Investors Asking A Bigger Question - Yahoo Finance",
+    "Is L3Harris Technologies Stock Underperforming the S&P 500? - Barchart.com"
+  ]
+}
