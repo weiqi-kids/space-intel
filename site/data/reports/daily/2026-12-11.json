@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:56:51.382331Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "lockheed-2026-12-11-001",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Lockheed Martin to test new missile-defense kill vehicle on Rocket Lab rocket - SpaceNews",
+      "companies": [
+        "lockheed",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVhhYnFvZ3FhOWtMTXJzaGhZYkZvc3kxSmdjNkFHMjl0X2RDWXl4WGtVNWZCVFhnelBfNHhTNm0zSGJycEZFTmh4SkU0d1M4Q01FRjNfVkFCVjBrbTlaMmJYYlZFV1RmSktCR2UtV3NuZXlkVG5SSjBIU2ZGVTh5RUt6aWxuQjJ0dGpvT3puZDNXaTNTTUEtTFVNbjlJWTZ5bWc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "lockheed",
+        "count": 1
+      },
+      {
+        "id": "rocket_lab",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 266,
+    "dup_title": 123,
+    "too_old": 31,
+    "gate1_blocked": 14,
+    "gate2_blocked": 8,
+    "passed": 90,
+    "pass_rate": "62.9%",
+    "gate2_block_rate": "5.6%",
+    "gate2_samples": [
+      "Intuitive Machines (NASDAQ:LUNR) Stock Falls 3.7% After Insider Selling - MarketBeat",
+      "L3Harris Technologies (LHX) Has Investors Asking A Bigger Question - Yahoo Finance",
+      "L3Harris Technologies Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+      "Planet Labs Stock Plunges. It’s the Latest Victim of the Risk Off Market. - Barron's",
+      "Planet Signs €450 Million Agreement in Europe - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為洛馬、火箭實驗室相關動態：「Lockheed Martin to test new missile-defense kill vehicle ...」。主要關注主題為太空產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Lockheed Martin to test new missile-defense kill vehicle on Rocket Lab rocket...（太空產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "洛馬、火箭實驗室為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

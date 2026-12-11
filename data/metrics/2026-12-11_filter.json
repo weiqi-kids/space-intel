@@ -1,0 +1,16 @@
+{
+  "total_raw": 266,
+  "dup_title": 123,
+  "no_date": 0,
+  "too_old": 31,
+  "gate1_fail": 14,
+  "gate2_fail": 8,
+  "passed": 90,
+  "gate2_samples": [
+    "Intuitive Machines (NASDAQ:LUNR) Stock Falls 3.7% After Insider Selling - MarketBeat",
+    "L3Harris Technologies (LHX) Has Investors Asking A Bigger Question - Yahoo Finance",
+    "L3Harris Technologies Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+    "Planet Labs Stock Plunges. It’s the Latest Victim of the Risk Off Market. - Barron's",
+    "Planet Signs €450 Million Agreement in Europe - Yahoo Finance"
+  ]
+}
