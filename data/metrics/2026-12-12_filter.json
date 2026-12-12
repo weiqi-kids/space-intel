@@ -1,0 +1,16 @@
+{
+  "total_raw": 177,
+  "dup_title": 79,
+  "no_date": 0,
+  "too_old": 31,
+  "gate1_fail": 18,
+  "gate2_fail": 6,
+  "passed": 43,
+  "gate2_samples": [
+    "L3Harris Technologies Inc. stock underperforms Monday when compared to competitors - MarketWatch",
+    "Spire Global: Big Operating Losses, Uneven Commercial Traction - Seeking Alpha",
+    "HC Wainwright & Co. assumes coverage of Spire Global at Buy, sets price target at $17 - TradingView",
+    "Historical Wind Tunnel Gallery",
+    "Airplane Parts and Function"
+  ]
+}
