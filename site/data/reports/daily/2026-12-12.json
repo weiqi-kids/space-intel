@@ -1,29 +1,177 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:01:52.216376Z",
-  "top_events": [],
+  "generated_at": "2026-12-12T23:35:14.501087Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rocket_lab-2026-12-12-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense Mission - Yahoo Finance",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdXE5dlN0aVVMcXdJNk9FZVhkXzN6b2t3ZUJ6VTd3RGd4Z0YzMFZsd3hNTHFjWWxNcGJSd3MteGFLMGZaYW1fRTlQRnBqVk1YaVZKSDVzYUg0VDZ6SXVFYzhLMGY2dGthN1BhYVJmSXl6bDFUQW8tOFZhNk44eGZfaE96WkwxZDVQTHN5ZlBOQUNOUE51WWc?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "intuitive-2026-12-12-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Will Nuclear Space Power Review Change Intuitive Machines Stock Narrative - Simply Wall St",
+      "companies": [
+        "intuitive"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYmJfNnM2T3N4c2dCSE9sZ1VSa2U1ZVY2YWtzeHdyVnJKcmFLcmUyQzUzZTNHcm8zN0tHMDlzcklTNkxyTzZIQldoREhQaUYzalduSE16aE9ubm9aWVZRamZTMWFsYk9mRzZTSjNJcC0wYW9PcGxseGkwZDZ5cjZheENoMmpscTFNQkk1MGtyRjBSY2JuYjdsb3JNLVU2U1RoT2x5VVRaQjFEcUNtT0NFNHh4Qm9ubERxd2xZVV9vcWg1c1dGeW13Zmx2UF9kbHBINFpvbnhibUVzQQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "l3harris-2026-12-12-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "L3Harris Technologies Sees Missile Growth, but CEO Flags Risks to 2028 Goals - Yahoo Finance",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMVFybmdJRmVxU1NlaHhtQVdkbldqRzAxeWdJcnpSajZ3Y0RQSndLNG44RnNQclNIVmJ0U3V3bzM4RkZWbzFTSTE1LTh4VWJUUVJ0anRwMUlMLTc1MWpEcUN5S0ZlYTUxZng2RU00ckxEb29ZZkJZMFRkMFQwU2dIQnRJRmdIbWJkZ2NXNVVEZ0xJcl9YbV9QSTVwaTFldXdFZklIcWdJS3BVUQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "l3harris-2026-12-12-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "L3Harris Technologies (LHX) Secures $300 Million Missile Supply Agreement - Yahoo Finance",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMld3MlFOc3lSYVlLMFR0V3BOQkRZQjA5dDlhQU51Ulo4X0hvNFR2Y0g1VnVfME8wM1FsbDRoMW90bEw3UTFEc3ZBTFJmLVVFeXV5aWYyY3p2RkwwMGVBbHc5TDlzMGdaZXUtbFJrRmZVc3lfanpHS0Q2ZFFXRlJRTXM3dWpsTE1NNmdxQTl6SmJjWGJBQkRlblF1S2pXYllmVHBQeA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "planet-2026-12-12-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Planet Labs Is Putting More Into Orbit Than Wall Street Is Pricing In - NewsBreak: Local News & Alerts",
+      "companies": [
+        "planet"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV2Vaai1OS1Y3TDVGNDFZeHhORVVFMV9UMm5VUy0tMmJYV25BY1FjT2JUMDQyUDVsRWl6RFlLS0R4My11bDNTdF9kRmdzamJxOU94MjVXRjllS2dWdUdwRjZ2aXNJSl9UcnFSZUVLRVVTVVFQSzQ2Vi1vWVdUbVJvcXhmWWVCaFNkYWhqNUotTURlUHY2S1dqaHFvVmNuWFZjS2ZfNFBtNlhabXBWeUV0SjJySHFmb2JpclU5S1JxYnd2YXl1WWpZZlBB?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "industry_general": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.04,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 13,
     "sentiment_distribution": {
       "positive": 0,
-      "neutral": 0,
-      "negative": 0
+      "neutral": 12,
+      "negative": 1
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "l3harris",
+        "count": 2
+      },
+      {
+        "id": "planet",
+        "count": 2
+      },
+      {
+        "id": "rocket_lab",
+        "count": 1
+      },
+      {
+        "id": "intuitive",
+        "count": 1
+      },
+      {
+        "id": "ast_spacemobile",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 13
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 177,
-    "dup_title": 79,
-    "too_old": 31,
-    "gate1_blocked": 18,
-    "gate2_blocked": 6,
-    "passed": 43,
-    "pass_rate": "43.9%",
-    "gate2_block_rate": "6.1%",
+    "total_raw": 462,
+    "dup_title": 241,
+    "too_old": 69,
+    "gate1_blocked": 38,
+    "gate2_blocked": 23,
+    "passed": 91,
+    "pass_rate": "41.2%",
+    "gate2_block_rate": "10.4%",
     "gate2_samples": [
       "L3Harris Technologies Inc. stock underperforms Monday when compared to competitors - MarketWatch",
       "Spire Global: Big Operating Losses, Uneven Commercial Traction - Seeking Alpha",
@@ -34,14 +182,14 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無太空產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 13 則事件，焦點為L3Harris Technologies、行星實驗室、火箭實驗室相關動態：「Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense M...」。整體情緒偏負面，需留意潛在風險。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
+        "text": "Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense Mission - Yahoo Finance（太空產業通用）",
         "level": "green"
       },
       {
-        "text": "建議持續監控後續發展動態。",
+        "text": "Will Nuclear Space Power Review Change Intuitive Machines Stock Narrative - S...（太空產業通用）",
         "level": "green"
       }
     ]

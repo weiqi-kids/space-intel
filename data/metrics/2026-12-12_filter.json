@@ -1,11 +1,11 @@
 {
-  "total_raw": 177,
-  "dup_title": 79,
+  "total_raw": 462,
+  "dup_title": 241,
   "no_date": 0,
-  "too_old": 31,
-  "gate1_fail": 18,
-  "gate2_fail": 6,
-  "passed": 43,
+  "too_old": 69,
+  "gate1_fail": 38,
+  "gate2_fail": 23,
+  "passed": 91,
   "gate2_samples": [
     "L3Harris Technologies Inc. stock underperforms Monday when compared to competitors - MarketWatch",
     "Spire Global: Big Operating Losses, Uneven Commercial Traction - Seeking Alpha",
