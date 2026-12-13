@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:23:31.160121Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rocket_lab-2026-12-13-001",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Here's the Tax Move to Make Before Dec. 31 -- and the 30-Day Rule That Can Ruin It. - The Motley Fool",
+      "companies": [
+        "rocket_lab",
+        "ast_spacemobile"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOZjd3aHdnWVBjSEVPVEgyNTEtZVVMR21jdERIam5IbHhyWGJQNUN0UmZoa2w2NTlVN2NKMTkwN01hWTlKdXpwZTFoVkY3a0R4ak96aEhEc1lNa1d3SXhwZWJwMXcwQlU3SzRUdjgydTBVWWhtbHY2VnhhWWs0c3NzVVZqY25OcVh4amdKbjFmSVZtbUNDamxFYWI4UkFydHZYTi1MeVZoblpHUFA2YWxFQ1lzMXAtcXZMc2puM1J3T0xGSGZ3MWdIaGhSVURadlBxNTlDSGtiRXdXQS13OTBreXhORC1wX0VHc0FQQ1djUzIxenJUOF93bDNJOW85WHVEMHlYQnRzWnk2SjZQX1ZhSEtoN19aQ1NjTGJj?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rocket_lab-2026-12-13-004",
+      "importance_score": 1.0,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Here's the Tax Move to Make Before Dec. 31 -- and the 30-Day Rule That Can Ruin It. - Nasdaq",
+      "companies": [
+        "rocket_lab",
+        "ast_spacemobile"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVkpBbDF3Q0YzS3pjZkxoZmV2RGhjeS1qUXNWZ2w2TElTeXJ5V0dYTm8yR1M2OWx6V2V6QUh3Q0JLN3FqTFF4Mi1OeG1vb2FoSlhHS1dyaVBBWDBzN3hPeFgtQTJfSkFPZlNIaU41aUVhcHdWTDNXZi1FbXc2eGVQRmo0eUFNZnYyMHZNNWpwTWlOTWtZUVBUNnFIYnBjVXlOMnVESVg4YkxXUnlDaVdzSE45THAxWmJzZHdXWGp3?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-13-013",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.75
+      },
+      "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+    },
+    {
+      "rank": 4,
+      "event_id": "rocket_lab-2026-12-13-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Prediction: This Will Be Rocket Lab's Stock Price When Neutron Finally Launches - Yahoo Finance",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNFlNSExWQkNJeFJWQVNySXdacmdDUlhvb0Q2b1gtbzBlRmwwZldjVDlMd09MdjF2eHoxZ2Jta0dpSVp2dTRkaG14Wk5hQmw0c0pWcUZpdkZ0NFJmQkRvQkNJVTEwS29Vc3B4bU9tTUdXRnRqdk8tZ0NnOUJYbi10VmdkenVQY0FQbVdKT1htV1FVZFZjYkF2SXIwWU1tYVJk?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rocket_lab-2026-12-13-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Prediction: This Will Be Rocket Lab's Stock Price When Neutron Finally Launches - The Motley Fool",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOG12NlkxS3ByWThYUzlzc3VILWNjN0RrVlZoSUJXS1EzN3RUUW91WF9MVFdZNHA2Rk5GVGNSVjFjdFYtM2ZVVFVRYUdQcmh4WEFhVEcwTktmbkJfYktfN2pvZmNtSGpGa0k4clNZUHVSSEVZSXlrOGFtRVpHTjRQcmtZV21RaG9ZUnRrMmY5WTFNZ1c1NDZXVDFNUU55Y2hCYnRZd19aalRwZw?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 15,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.08,
+      "sentiment_7d_avg": null
+    },
+    "satellite_constellation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "ast_spacemobile",
+      "to": "rocket_lab",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 16,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 13,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 6
+      },
+      {
+        "id": "ast_spacemobile",
+        "count": 3
+      },
+      {
+        "id": "l3harris",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 15
+      },
+      {
+        "id": "satellite_constellation",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 283,
+    "dup_title": 176,
+    "too_old": 40,
+    "gate1_blocked": 18,
+    "gate2_blocked": 17,
+    "passed": 32,
+    "pass_rate": "29.9%",
+    "gate2_block_rate": "15.9%",
+    "gate2_samples": [
+      "Intuitive Machines: Why I Am Not Buying The Dip - Seeking Alpha",
+      "Form 144 Intuitive Machines For: 13 December By Investing.com - Investing.com UK",
+      "L3Harris Completes Demonstration Advancing All-Weather Fire-and-Forget Capability - L3Harris® Fast. ",
+      "L3Harris says ReconneX electronic support system demonstrated passive maritime tracking - Defence In",
+      "Is L3Harris Technologies Stock Underperforming the S&P 500? - Barchart.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 16 則事件，焦點為火箭實驗室、AST SpaceMobile、L3Harris Technologies相關動態：「Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or ...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Her...（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Her...（太空產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

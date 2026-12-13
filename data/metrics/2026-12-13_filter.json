@@ -1,0 +1,16 @@
+{
+  "total_raw": 283,
+  "dup_title": 176,
+  "no_date": 0,
+  "too_old": 40,
+  "gate1_fail": 18,
+  "gate2_fail": 17,
+  "passed": 32,
+  "gate2_samples": [
+    "Intuitive Machines: Why I Am Not Buying The Dip - Seeking Alpha",
+    "Form 144 Intuitive Machines For: 13 December By Investing.com - Investing.com UK",
+    "L3Harris Completes Demonstration Advancing All-Weather Fire-and-Forget Capability - L3Harris® Fast. ",
+    "L3Harris says ReconneX electronic support system demonstrated passive maritime tracking - Defence In",
+    "Is L3Harris Technologies Stock Underperforming the S&P 500? - Barchart.com"
+  ]
+}
