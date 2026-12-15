@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:19:04.437744Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "viasat-2026-12-15-001",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites - Payload Space",
+      "companies": [
+        "viasat",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "space_defense",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcF9tdk5QTHBMTnhldmxFOWxobEx1X0pkVFpuT21Ib0o0YUl3OGpXbVZLQmRNbGtFdDk4bXlxM1RwMEY3X1NpSExDLTZBeWNSN0ota1cxM0ZHMWJJTGs2cEJrbE1rT0RCWnZTdHBLZjQ3YTZVZV9xcXctOGpkYi1KOHZJTEY0UQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rocket_lab-2026-12-15-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab Neutron Launch Date: None Until Q1 2027 - shattered.io",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1VaMllfR2ZsemdKcWhPVWlyVnd2VEUzenhQQTFOdXNCLWVuQmlwNEdUdW1ENDliR2VnQ3FsWDNJWkIyV211a0EybHhqUnBabmppaE9qTFM5bFJFRWJTcDYwbEhnTG9vSDBJQ0piNGt4Z0hDOHNtc1ByYzFXdUdhb05xNDNkc0RVOHh6VDlFeEt5dms?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "planet-2026-12-15-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Planet Labs renews satellite contract with Brazil's Federal Police - StreetInsider",
+      "companies": [
+        "planet"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObG1fVDlCb2FaTzZ1VUZHd204ODg4VzVYd29wMkI1QmZvb1VRbkJjX3R1RUYwc3RrOGN6ZHRSUkZrN2xLUGJyLXdHcWZqSS1vaHlkSjN1aGF5Y05sNVJGOFV4S2llUDRnZDA4ajl3R04wS25XUlpiSVRlcmExY3JPX3BWS3dGVXFHaFNMcG5DLU9FR3gtSUFueHJ4U2J5SzNKcDRQTjJDek5hRlZhcVl0MDVSSGF3N3RoMzIteUdZZFI5UQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "planet-2026-12-15-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Planet Labs renews Brazil federal police satellite imagery deal - Investing.com",
+      "companies": [
+        "planet"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZlJBTWN2dWdQQjEyR1ppWjVMVU83Ul8ydkMtTFRpZTdtYThkbXE5cWxiV0Q4d0VDZHpwZWxhZjU0UDZzUU1SdGg5VS1PaWZ6TUZzT0YxTGxZcDZqVDM4cVRsMEZZV3lvaXhNWkVhR1pDSWxISkRseUx2aXNHVldfamdNeFNlWWRMdFRKbXp6M1VSMkd6UUFmQ2lWT2hCZkRvbFBNYnM0ZGVzV1hlWFBkekEzd3RQVlQ5OTBScw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-15-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "ASTS Nears 52-Week Low Despite BlueBird 19 Shipment — This Fund Sees Manufacturing Delays Ending, Up To 75% Launch Savings Ahead - Yahoo Finance",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYnNKSWxGYnJqQW9WdXNLSndJY2RjZ2R4N0JrQlZQdTRYNzlWRFJkVlh3X1ZyTWFRNzhmTFp1UVozakJLdmtLdnpfcWFMN1hrU2VCdkFFXzd4bE14VUlEdUZRSnBuYWFTSXNRLWVzMkp3S2dZbHVaMzhrRGt0M3NMXzM5S0F1bjlYcWRVU1c2b1A?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "space_defense": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.1,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 2
+      },
+      {
+        "id": "planet",
+        "count": 2
+      },
+      {
+        "id": "viasat",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 5
+      },
+      {
+        "id": "space_defense",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 283,
+    "dup_title": 135,
+    "too_old": 48,
+    "gate1_blocked": 15,
+    "gate2_blocked": 15,
+    "passed": 70,
+    "pass_rate": "47.3%",
+    "gate2_block_rate": "10.1%",
+    "gate2_samples": [
+      "Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? - TIKR.com",
+      "Intuitive Machines: Why I Am Not Buying The Dip - Seeking Alpha",
+      "L3Harris Successfully Completes Static Fire of Extended Range Motor - L3Harris® Fast. Forward.",
+      "Is L3Harris Technologies Stock Underperforming the S&P 500? - Barchart.com",
+      "L3Harris says ReconneX electronic support system demonstrated passive maritime tracking - Defence In"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為火箭實驗室、行星實驗室、Viasat相關動態：「Rocket Lab Wins $591M Viasat Order for 160 Flatellites - ...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites - Payload Space（太空防禦、太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Rocket Lab Neutron Launch Date: None Until Q1 2027 - shattered.io（太空產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

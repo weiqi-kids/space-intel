@@ -1,0 +1,16 @@
+{
+  "total_raw": 283,
+  "dup_title": 135,
+  "no_date": 0,
+  "too_old": 48,
+  "gate1_fail": 15,
+  "gate2_fail": 15,
+  "passed": 70,
+  "gate2_samples": [
+    "Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? - TIKR.com",
+    "Intuitive Machines: Why I Am Not Buying The Dip - Seeking Alpha",
+    "L3Harris Successfully Completes Static Fire of Extended Range Motor - L3Harris® Fast. Forward.",
+    "Is L3Harris Technologies Stock Underperforming the S&P 500? - Barchart.com",
+    "L3Harris says ReconneX electronic support system demonstrated passive maritime tracking - Defence In"
+  ]
+}

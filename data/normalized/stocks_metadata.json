@@ -1,98 +1,98 @@
 {
   "rocket_lab": {
     "earliest": "2020-11-24",
-    "latest": "2026-12-11",
-    "count": 1519,
+    "latest": "2026-12-14",
+    "count": 1520,
     "history_complete": true
   },
   "northrop": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-11",
-    "count": 6777,
+    "latest": "2026-12-14",
+    "count": 6778,
     "history_complete": true
   },
   "boeing": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-11",
-    "count": 6777,
+    "latest": "2026-12-14",
+    "count": 6778,
     "history_complete": true
   },
   "lockheed": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-11",
-    "count": 6777,
+    "latest": "2026-12-14",
+    "count": 6778,
     "history_complete": true
   },
   "intuitive": {
     "earliest": "2021-11-17",
-    "latest": "2026-12-11",
-    "count": 1272,
+    "latest": "2026-12-14",
+    "count": 1273,
     "history_complete": true
   },
   "l3harris": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-11",
-    "count": 6777,
+    "latest": "2026-12-14",
+    "count": 6778,
     "history_complete": true
   },
   "redwire": {
     "earliest": "2021-01-14",
-    "latest": "2026-12-11",
-    "count": 1485,
+    "latest": "2026-12-14",
+    "count": 1486,
     "history_complete": true
   },
   "planet": {
     "earliest": "2021-04-26",
-    "latest": "2026-12-11",
-    "count": 1416,
+    "latest": "2026-12-14",
+    "count": 1417,
     "history_complete": true
   },
   "iridium": {
     "earliest": "2008-03-20",
-    "latest": "2026-12-11",
-    "count": 4713,
+    "latest": "2026-12-14",
+    "count": 4714,
     "history_complete": true
   },
   "ses": {
     "earliest": "2004-05-05",
-    "latest": "2026-12-11",
-    "count": 5792,
+    "latest": "2026-12-14",
+    "count": 5793,
     "history_complete": true
   },
   "viasat": {
     "earliest": "2000-01-03",
-    "latest": "2026-12-11",
-    "count": 6777,
+    "latest": "2026-12-14",
+    "count": 6778,
     "history_complete": true
   },
   "ast_spacemobile": {
     "earliest": "2019-11-01",
-    "latest": "2026-12-11",
-    "count": 1787,
+    "latest": "2026-12-14",
+    "count": 1788,
     "history_complete": true
   },
   "globalstar": {
     "earliest": "2006-11-02",
-    "latest": "2026-12-11",
-    "count": 5058,
+    "latest": "2026-12-14",
+    "count": 5059,
     "history_complete": true
   },
   "spire": {
     "earliest": "2020-11-03",
-    "latest": "2026-12-11",
-    "count": 1534,
+    "latest": "2026-12-14",
+    "count": 1535,
     "history_complete": true
   },
   "etf_ufo": {
     "earliest": "2019-04-11",
-    "latest": "2026-12-11",
-    "count": 1929,
+    "latest": "2026-12-14",
+    "count": 1930,
     "history_complete": true
   },
   "etf_arkx": {
     "earliest": "2021-03-30",
-    "latest": "2026-12-11",
-    "count": 1434,
+    "latest": "2026-12-14",
+    "count": 1435,
     "history_complete": true
   }
 }

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-15",
+  "total_events": 5,
+  "by_company": {
+    "viasat": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "rocket_lab": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "planet": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "space_defense": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "industry_general": {
+      "count": 5,
+      "sentiment_avg": -0.1
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
