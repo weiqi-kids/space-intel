@@ -1,11 +1,11 @@
 {
-  "total_raw": 281,
-  "dup_title": 144,
+  "total_raw": 550,
+  "dup_title": 293,
   "no_date": 0,
-  "too_old": 40,
-  "gate1_fail": 13,
-  "gate2_fail": 14,
-  "passed": 70,
+  "too_old": 81,
+  "gate1_fail": 22,
+  "gate2_fail": 34,
+  "passed": 120,
   "gate2_samples": [
     "Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? - TIKR.com",
     "Intuitive Machines: Why I Am Not Buying The Dip - Seeking Alpha",

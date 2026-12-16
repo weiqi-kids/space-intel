@@ -4,7 +4,7 @@
     "start": "2026-12-10",
     "end": "2026-12-16"
   },
-  "generated_at": "2026-12-16T03:23:09.351633Z",
+  "generated_at": "2026-12-16T18:34:58.822124Z",
   "highlights": [
     {
       "rank": 1,
@@ -18,7 +18,7 @@
       "type": "emerging_relation",
       "company_a": "rocket_lab",
       "company_b": "viasat",
-      "co_mention_count": 7,
+      "co_mention_count": 8,
       "rank": 2
     },
     {
@@ -32,10 +32,10 @@
   "anomalies_7d": [],
   "topic_7d_summary": {
     "industry_general": {
-      "this_week": 38,
+      "this_week": 80,
       "last_week": 231,
-      "week_over_week_change": "-84%",
-      "sentiment_this_week": -0.06
+      "week_over_week_change": "-65%",
+      "sentiment_this_week": -0.03
     },
     "satellite_constellation": {
       "this_week": 1,
@@ -44,15 +44,15 @@
       "sentiment_this_week": 0.0
     },
     "space_defense": {
-      "this_week": 2,
+      "this_week": 3,
       "last_week": 11,
-      "week_over_week_change": "-82%",
+      "week_over_week_change": "-73%",
       "sentiment_this_week": 0.0
     },
     "launch_cost": {
-      "this_week": 1,
+      "this_week": 2,
       "last_week": 1,
-      "week_over_week_change": "N/A",
+      "week_over_week_change": "+100%",
       "sentiment_this_week": 0.0
     }
   },
@@ -60,50 +60,50 @@
     "lockheed": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 5
+      "rank": 7
     },
     "rocket_lab": {
-      "event_count": 11,
-      "sentiment_avg": -0.18,
+      "event_count": 22,
+      "sentiment_avg": -0.09,
       "rank": 1
     },
     "intuitive": {
       "event_count": 1,
       "sentiment_avg": 0.0,
-      "rank": 6
+      "rank": 8
     },
     "l3harris": {
-      "event_count": 3,
-      "sentiment_avg": -0.17,
+      "event_count": 8,
+      "sentiment_avg": -0.06,
       "rank": 4
     },
     "planet": {
-      "event_count": 4,
+      "event_count": 11,
       "sentiment_avg": 0.0,
       "rank": 2
     },
     "ast_spacemobile": {
-      "event_count": 4,
-      "sentiment_avg": -0.5,
+      "event_count": 10,
+      "sentiment_avg": -0.3,
       "rank": 3
     },
     "viasat": {
-      "event_count": 1,
+      "event_count": 2,
       "sentiment_avg": 0.0,
-      "rank": 7
+      "rank": 6
     },
     "iridium": {
-      "event_count": 1,
+      "event_count": 8,
       "sentiment_avg": 0.0,
-      "rank": 8
+      "rank": 5
     }
   },
   "comparisons": {
     "vs_last_week": {
       "event_count": {
-        "this": 337,
+        "this": 387,
         "last": 389,
-        "change_pct": -13.4
+        "change_pct": -0.5
       }
     }
   },
@@ -125,7 +125,7 @@
     },
     {
       "date": "2026-12-13",
-      "event_count": 18,
+      "event_count": 19,
       "sentiment_avg": -0.12
     },
     {
@@ -135,29 +135,29 @@
     },
     {
       "date": "2026-12-15",
-      "event_count": 63,
+      "event_count": 64,
       "sentiment_avg": 0.02
     },
     {
       "date": "2026-12-16",
-      "event_count": 4,
+      "event_count": 52,
       "sentiment_avg": 0.0
     }
   ],
   "llm_analysis": {
-    "summary": "本週（2026-12-10 ~ 2026-12-16）共 337 則事件，重點為「Sitting on a Big Loss in Rocket Lab, AST SpaceM...」。AST SpaceMobile情緒偏負面，建議留意相關風險。",
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 387 則事件，重點為「Sitting on a Big Loss in Rocket Lab, AST SpaceM...」。AST SpaceMobile情緒偏負面，建議留意相關風險。",
     "watchlist": [
       {
         "company": "AST SpaceMobile",
-        "reason": "本週情緒偏負面（-0.5），共 4 則相關事件，需關注後續發展。"
+        "reason": "本週情緒偏負面（-0.3），共 10 則相關事件，需關注後續發展。"
       },
       {
         "company": "火箭實驗室",
-        "reason": "本週出現 11 則相關事件且情緒偏負面，需特別關注。"
+        "reason": "本週出現 22 則相關事件且情緒偏負面，需特別關注。"
       },
       {
         "company": "L3Harris Technologies",
-        "reason": "本週出現 3 則相關事件且情緒偏負面，需特別關注。"
+        "reason": "本週出現 8 則相關事件且情緒偏負面，需特別關注。"
       }
     ]
   },
