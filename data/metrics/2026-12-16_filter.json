@@ -1,0 +1,16 @@
+{
+  "total_raw": 281,
+  "dup_title": 144,
+  "no_date": 0,
+  "too_old": 40,
+  "gate1_fail": 13,
+  "gate2_fail": 14,
+  "passed": 70,
+  "gate2_samples": [
+    "Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? - TIKR.com",
+    "Intuitive Machines: Why I Am Not Buying The Dip - Seeking Alpha",
+    "Can Planet Labs Stock Jump 50%? - Trefis",
+    "Why Planet Labs Stock Just Crashed - Yahoo Finance",
+    "$Planet Labs (PL.US)$ I'm watching for a bounce off its 9 EMA - Moomoo"
+  ]
+}

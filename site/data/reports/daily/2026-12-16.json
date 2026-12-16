@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:23:09.217745Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rocket_lab-2026-12-16-002",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Iridium Communications Inc. Announces Federal Communications Commission Approval and Expected Closing Date for Merger with Rocket Lab - Nasdaq",
+      "companies": [
+        "rocket_lab",
+        "iridium"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdy1tamlHaUxlcmdvZUczeVhVZ05hRmVtNVhkR1J3eUwzMzJNMmRkbllVaGRoMmtqLTAxclRkcWMyZmc2RnBNbkdKYU5hQ05kY2ZpNHRpZ1EzZFV4TlZfRDFobko3WkxEeTd0V0F3c1hGUzhadmFqUGFXWi0xdDlMeWs5X1pVbUxVT1FNbnVKZEJ0NFZVcXgtZE5KbEtVbklubENiUnlEYy1sWjJPTzlQbHRDVWViQQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-16-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Possible rocket launch at Wallops Island expected Dec. 16 - WAVY.com",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "launch_cost",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPREJldzRLdTN5VEpXU3cwZG5mYmJPcXUwMVQyVG05bXdLaG1SOHhTMC1jaFBRTGFuWHZudzZKTzYxZGhXSnk1Zy0wUDQzbzVOZkhzOGxaRThocHF1VTA5MlBSbFFZQ0plcmdBWS00RFNjVkFzMExKdkk4UDNaUlN4dkZydlpnTndHejY00gGQAUFVX3lxTE4yLU95eHZvcmxicUQwTDN4WXF4RjRhWGlCeTVpZms1OFJ2bXMyQ0toelIxTjRNV2F5eFhyMzBCNE4zZ1pRTk02U05wVEFIckdLRXhIY0ZVUHBUcUhnVi1nUmFCZFhVMTRNcW9ZaFlZWUIxSkhtRGFYb0lISkFsWHlkMk9Nc3VHeWhmS3diRldHQw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-16-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-16-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "space_defense",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "launch_cost": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "industry_general": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "space_defense": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 1
+      },
+      {
+        "id": "iridium",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 4
+      },
+      {
+        "id": "launch_cost",
+        "count": 1
+      },
+      {
+        "id": "space_defense",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 281,
+    "dup_title": 144,
+    "too_old": 40,
+    "gate1_blocked": 13,
+    "gate2_blocked": 14,
+    "passed": 70,
+    "pass_rate": "51.1%",
+    "gate2_block_rate": "10.2%",
+    "gate2_samples": [
+      "Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? - TIKR.com",
+      "Intuitive Machines: Why I Am Not Buying The Dip - Seeking Alpha",
+      "Can Planet Labs Stock Jump 50%? - Trefis",
+      "Why Planet Labs Stock Just Crashed - Yahoo Finance",
+      "$Planet Labs (PL.US)$ I'm watching for a bounce off its 9 EMA - Moomoo"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為火箭實驗室、銥星通訊相關動態：「Iridium Communications Inc. Announces Federal Communicati...」。主要關注主題為太空產業通用、發射成本、太空防禦，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Iridium Communications Inc. Announces Federal Communications Commission Appro...（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Possible rocket launch at Wallops Island expected Dec. 16 - WAVY.com（發射成本、太空產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "發射成本話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
