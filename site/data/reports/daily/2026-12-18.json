@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:35:31.132422Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rocket_lab-2026-12-18-002",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Rocket Lab Closes Iridium Purchase - GovCon Wire",
+      "companies": [
+        "rocket_lab",
+        "iridium"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDBianRmNWs1Mi14dVhiOTdLaWNtYXp2a0tVRkxuNzdoRFc1OWpJeUVaallNTlhqd1VfandWQXV2M1lkaEtyUGh2RlhXRWYxM1BUZmJxLXI2RDNhMEFJLVlJY0V3Qm5NZ01hdkFxTjFsaHJKS01sWEJCZ1pjdUxuMFpoTHBEMTNmSmNBMFNiXy1hbnVBSmpr?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rocket_lab-2026-12-18-003",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Peter Beck’s Rocket Lab Closes Iridium Deal and Adds 2.62 Million Subscribers - CEOWORLD magazine",
+      "companies": [
+        "rocket_lab",
+        "iridium"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVNSQjJSeXBONTJkMU1SUnFZaS1ueHNHUEd6YTgweFNkbzZfSzFZSHZodWplaGxpNkxEdGxaem9aNU1xdWlwaFBMNVdBWkVfeXNOdDBsU1JzbFlSS0ktUkxoT3d0OS1HQ3hSRFU5cjJGa1h5dFMyRUU4SDNUT21LRng3enJtb3d5eUQwTUZaRjJGaUxpQ1l2Z0N1c0pNQ0N4cXM5Z0ZCTzRDZFZFeEE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rocket_lab-2026-12-18-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Key facts: Iridium acquired by Rocket Lab; seeks Nasdaq delisting; two directors leave - TradingView",
+      "companies": [
+        "rocket_lab",
+        "iridium"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNakFwNVpUWUZJUmx3UFA1ZXhvaDZmbGNDeFQtSllXai1RaXFPcjdKVV9YR3lnbWNpQmx0Tkhja0pLZFo0Y2lnV21hRU9NNDNjanBtN2hYV3NUNVZ0WFZmMjkxVVZoSWFqaUlWem9xNEJMeEt1UXBwQW81SW9tQ2tNaEt1U1FkZXR3aFlvZHY1cEhDek10SGwxMS1CSXIxQmtKN2RJY1ZoMVR2UnZFajVHaXZtQ3lsTmhJVzZrM2lhbjRBY29IbkItR3RQdmpCUGtaOUpMVGNWN3JWTlRyNVE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rocket_lab-2026-12-18-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "A Revived Relativity Space Could Make Rocket Lab Irrelevant - The Motley Fool",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFduMG9WTFQwUTl1VElXWlYyWk85UF9SQ0hLZFQ0TnBua1pMN2pQOUlBeEplR2ZMazJIU0tiU19VN1BaTG16dHJJSGlDOTltck9GOUJocTBQMEN0ZDgzb0NLMzEyWGtfdkFzMVJSSUpIaWJlRFlwVU9FNVFTSGV0clNZMy1rb3RNUUFCZzB1S1hWMGcyZmhKVkE1dDVJR2JGZkdpbw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "l3harris-2026-12-18-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Parsons Taps Former L3Harris Executive Tony Calderon for Chief Financial Officer Position - GovCon Wire",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdWdJYXpuY3hTaGZ4Z252VjdsU01BYlhaaUJCNlRwTHhUX3pRcU5vemVJekpPaGFiZnRGRkladlRLLTJIR1RIUEhDNlBGUURBWlMzRTdBRE1EMFFveTJ0dkZ2RDUtLXNpaUdhZDMwZndXanJBeGswMzQwREtLUVo3OVVWaDZ0bDhj?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 18,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.03,
+      "sentiment_7d_avg": null
+    },
+    "satellite_constellation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "iridium",
+      "to": "rocket_lab",
+      "relation": "co_mention",
+      "co_mention_count": 3,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 22,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 21,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 4
+      },
+      {
+        "id": "iridium",
+        "count": 3
+      },
+      {
+        "id": "l3harris",
+        "count": 2
+      },
+      {
+        "id": "planet",
+        "count": 2
+      },
+      {
+        "id": "spire",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 18
+      },
+      {
+        "id": "satellite_constellation",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 286,
+    "dup_title": 141,
+    "too_old": 38,
+    "gate1_blocked": 12,
+    "gate2_blocked": 21,
+    "passed": 74,
+    "pass_rate": "51.0%",
+    "gate2_block_rate": "14.5%",
+    "gate2_samples": [
+      "Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? - TIKR.com",
+      "Intuitive Machines: Why I Am Not Buying The Dip - Seeking Alpha",
+      "Is L3Harris Technologies (LHX) Cheap On Its $6 Billion Army Extension And PrSM Test? - Simply Wall S",
+      "L3Harris Technologies, Inc. Stock 12‑Month Price Target Cut to $324.81, Implies 24% Upside - Trading",
+      "Grace Meng reports Alphabet buys and L3Harris sale - Investing.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 22 則事件，焦點為火箭實驗室、銥星通訊、L3Harris Technologies相關動態：「Rocket Lab Closes Iridium Purchase - GovCon Wire」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Rocket Lab Closes Iridium Purchase - GovCon Wire（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Peter Beck’s Rocket Lab Closes Iridium Deal and Adds 2.62 Million Subscribers...（太空產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

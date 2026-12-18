@@ -1,0 +1,16 @@
+{
+  "total_raw": 286,
+  "dup_title": 141,
+  "no_date": 0,
+  "too_old": 38,
+  "gate1_fail": 12,
+  "gate2_fail": 21,
+  "passed": 74,
+  "gate2_samples": [
+    "Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? - TIKR.com",
+    "Intuitive Machines: Why I Am Not Buying The Dip - Seeking Alpha",
+    "Is L3Harris Technologies (LHX) Cheap On Its $6 Billion Army Extension And PrSM Test? - Simply Wall S",
+    "L3Harris Technologies, Inc. Stock 12‑Month Price Target Cut to $324.81, Implies 24% Upside - Trading",
+    "Grace Meng reports Alphabet buys and L3Harris sale - Investing.com"
+  ]
+}
