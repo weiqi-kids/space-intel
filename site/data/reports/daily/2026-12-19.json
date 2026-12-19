@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T13:45:46.709071Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "l3harris-2026-12-19-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls - Defense News",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmZiSElFN09GVkFWd0dVcHJjYmN6eVJLcFBJSUhQbWI0cEJaSjJFSjlhU1RuaXlZdll1dklpZGlTLVlMZ0dqTC1nUWs3S2dQaFNpTXhJZkJ2UXZMSmZDSUNNNWNTTFM3WV90OUtmT05SUENsc3Q0Um00bXVwNUxjbjd2WW54QlZTZXZxSFV5NV84VzVSVEpPQ0R6dG5Vc3BwNmJlOV9RT1pkZUJuaXZYZGdCMXByNjg?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "planet-2026-12-19-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Planet Labs PBC (PL) Up 7.7%: GF Value $8.50 vs $13.23 - GuruFocus",
+      "companies": [
+        "planet"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObE5ENWRUZlVieXBfOGFvdmxzZjVSZFFNU09HWmhpWVhycnZZOWwwNTBHQnVoQURLcC1BVFdLVjh0cU9ZOFc1UXpmVmJqeG05WThKWnd1dnQzOWFYTS1tNmZLb0tUT09lQVduVW5xZWplaGVHTl81RU5WOVVkVzVYTDRDS2pWSjZxb0t3aw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "planet-2026-12-19-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Planet Labs PBC (PL) Wins New Government Contracts, Is The Stock Still A Bargain? - Simply Wall St",
+      "companies": [
+        "planet"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWmpfMDlkSlhPTDA5VHFScnBfb1dCSnZQYUJKTVhKU2c3V3Y1dFRfZ3g2VUNYa1VuWTJWS0s5Zll1N3BHR213LTNfaWEzX3k5SEt6c2hSZmc4MGdMdzBDS0haQ3FKSDlVZHNUdlFXbUU1ZlY5ekZKdVl6YzZHUXh3dU9udHNiRFZSSkdpWEpNcjVKbjhiVG43dmt0V2hmNFBFbUlsaDJsMS1INHlBUV9DVTBpQjBrVlJ0SkEwZDZZQV9oMTZMQXgwaUh2YWM3cVdGOXpPRWMwdGTSAd4BQVVfeXFMTzJlRGFrbUZ2UTVLcVBWU2NXdXVYbFZnMm4yMGd3NFRpYVdDRlExN0VrRlQteDlrT0EyWGFjSFEtbEI3YTl0d2lFSmJsQ3RoRXZkRnVqazUxTlJGcHRNTTJnb19URnNWTFlPVlFRaS04MWRsaVluYWhZUEotS0FhbkhRX2o4dlZCbkVWa1p5RVlmSVBZX1MwbkxmZk9LZk92YmFTTWNHbXA3NXhlVEpSWWp2ZGxUNDRmUWZCcnFRMHpMZzladFVMVFFTb2ZXM29pQmNHRFVvU0V4d3Y1NWlB?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-19-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-19-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 8,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 8,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "l3harris",
+        "count": 2
+      },
+      {
+        "id": "planet",
+        "count": 2
+      },
+      {
+        "id": "rocket_lab",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 6
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 280,
+    "dup_title": 147,
+    "too_old": 41,
+    "gate1_blocked": 10,
+    "gate2_blocked": 16,
+    "passed": 66,
+    "pass_rate": "49.6%",
+    "gate2_block_rate": "12.0%",
+    "gate2_samples": [
+      "Intuitive Machines (LUNR) Jumps 15.5%, GF Score 54/100 - GuruFocus",
+      "Intuitive Machines Just Dropped 29% in a Month. Is It Time to Sell, or Load Up? - TIKR.com",
+      "Grace Meng reports Alphabet buys, L3Harris stock sale - Investing.com",
+      "L3Harris Technologies, Inc. Stock 12‑Month Price Target Cut to $324.81, Implies 24% Upside - Trading",
+      "Grace Meng reports Alphabet buys and L3Harris stock sale - Investing.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 8 則事件，焦點為L3Harris Technologies、行星實驗室、火箭實驗室相關動態：「L3Harris breaks ground on $1B rocket motor campus as defe...」。主要關注主題為太空產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls - De...（太空產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Planet Labs PBC (PL) Up 7.7%: GF Value $8.50 vs $13.23 - GuruFocus",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
