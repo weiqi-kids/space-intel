@@ -1,0 +1,16 @@
+{
+  "total_raw": 285,
+  "dup_title": 184,
+  "no_date": 0,
+  "too_old": 39,
+  "gate1_fail": 10,
+  "gate2_fail": 17,
+  "passed": 35,
+  "gate2_samples": [
+    "Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce? - TIKR.com",
+    "Intuitive Machines (LUNR) Jumps 15.5%, GF Score 54/100 - GuruFocus",
+    "$Intuitive Machines (LUNR.US)$ - Moomoo",
+    "Grace Meng reports Alphabet buys and L3Harris stock sale - Investing.com",
+    "L3Harris Technologies, Inc. Stock 12‑Month Price Target Cut to $324.81, Implies 24% Upside - Trading"
+  ]
+}

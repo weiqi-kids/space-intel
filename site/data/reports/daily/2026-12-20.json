@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T13:59:22.597938Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "iridium-2026-12-20-003",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Key facts: Rocket Lab completes Iridium deal; launches first Space Force mission - TradingView",
+      "companies": [
+        "iridium",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "space_defense",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1dLSWtHNHFNU0xmZ1ZlLVFqWUI1emVFSmxVWGpkRjVOYWo1RzdXRGVSSzc2WExBcDlCNjZZRVAxSW5DSEN1TVBzTHdGNloxVkpHTG02bVR1WW5NSmQ0RnlwOUJNWVpPeVgxWjdwVVE0RlU1TWxuc3kzODJaZjUtSEg3WkNXMTVqWGNWZDlkVjhyXzJRNldUQXVXal9fcy1XNDVqdTBHbm9qbm0zQ3RjWGp0azN3RmxpQjgyVDVoakdBOC05Wmd3M3UzT01YbEVRaU9hUks0UQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-20-009",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect"
+    },
+    {
+      "rank": 3,
+      "event_id": "rocket_lab-2026-12-20-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab launches first of 12 missions to support US missile defense - Interesting Engineering",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVW9xZ2JoRzM2V00xMWJyOUtRcVFnNVp0Q21NcFBWemF5V29WN0lyYkxpelhoc3V5YmNqSl9TVUdlVzJiUlI1Y3ZiYkVNMld3RWctVHRaUDRvNjJhN1R2UTd2cmtHaFR3YWZIZFotVGx4QjZ6LVZfc25RUlBaMmRsTTRKencwT2RiaVE?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rocket_lab-2026-12-20-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab Flies First Missile Defense Mission Under $266M US Space Force Deal - The Defense Post",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "space_defense",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZ05PRzdDNk1pUjQtRUJCQUhCMGU1NDM2alFHRGE1MG1JUlkyeEEzaWJ4eVg2cE1GRmszbmU2Y0dzVExha2l6Sy1YUkxzTjVaNzl1bkJ2Q3ZzTkZwU0thR3l2R0lZa3ZSazJjdlBlZUtrNS11c1JSN09ncmJtckVQRlVOdTVhSldJZVhkSldWbTZpbW05OUJkQkdYamxOSlNOWDlsOTNtZmNBMDJ5WjRTQTRiTVUycjg?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "l3harris-2026-12-20-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "What Does L3Harris Technologies (LHX) $1 Billion Virginia Expansion Mean? - Simply Wall St",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3QzemZQTVVzbFl0ejVwTml2M0dQLUYydnI4emVvX0VhQzlIZmUzdFJGWGswV3hQX0xPVTJkUVpPLW5yOFFLZEJfb1pCUVNKVm1PTzhIUEFaNzdFc1diZWNRZy1vMlA4Sy1lbC0xbGRSYlBNdHp4LUVkS080cDYzM09CUnM5ZEl0NDhVS0FteUd3Zm41N0FyeXl5Y3lTYTNyYlRYbWZ5UjVyQnpab1YyZWVld2E3RExLNjI0N2x1c2lfbjl1alhyV09jVElWd0swLW1JYVVxTk5sQdIB3wFBVV95cUxOX2tEdl9udVlEb3N3YThSdTlvQ25JdGlmNXFpRGZJMG5oSEhCeWQyRDFVR2QwMUdQblFCTEhEMTNvMWJKV3RzMFk4U1B4NXNrdWRvOElUZ0N1WmJockxZejZFTUVscXROdWM3T2gza2Etc0dPNFRUTGx2NlVNTUxvNXYzcHVfejVPRmZLdEZRNWVsRndGNEdrN3c2YzVGOE05TWF4REtvRFUzbVJSVlNscnpja2JBMWxzUUhubGd1TjdrZWo1NmFlYUtqNmtlLXZWdER2aVBhRUtudzUwTDlr?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 10,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.05,
+      "sentiment_7d_avg": null
+    },
+    "space_defense": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 12,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 10,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "l3harris",
+        "count": 4
+      },
+      {
+        "id": "rocket_lab",
+        "count": 3
+      },
+      {
+        "id": "iridium",
+        "count": 1
+      },
+      {
+        "id": "ast_spacemobile",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 10
+      },
+      {
+        "id": "space_defense",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 285,
+    "dup_title": 184,
+    "too_old": 39,
+    "gate1_blocked": 10,
+    "gate2_blocked": 17,
+    "passed": 35,
+    "pass_rate": "34.7%",
+    "gate2_block_rate": "16.8%",
+    "gate2_samples": [
+      "Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce? - TIKR.com",
+      "Intuitive Machines (LUNR) Jumps 15.5%, GF Score 54/100 - GuruFocus",
+      "$Intuitive Machines (LUNR.US)$ - Moomoo",
+      "Grace Meng reports Alphabet buys and L3Harris stock sale - Investing.com",
+      "L3Harris Technologies, Inc. Stock 12‑Month Price Target Cut to $324.81, Implies 24% Upside - Trading"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 12 則事件，焦點為L3Harris Technologies、火箭實驗室、銥星通訊相關動態：「Key facts: Rocket Lab completes Iridium deal; launches fi...」。主要關注主題為太空產業通用、太空防禦，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Key facts: Rocket Lab completes Iridium deal; launches first Space Force miss...（太空防禦、太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what ...（太空產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
