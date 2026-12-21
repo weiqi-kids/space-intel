@@ -1,0 +1,16 @@
+{
+  "total_raw": 282,
+  "dup_title": 150,
+  "no_date": 0,
+  "too_old": 36,
+  "gate1_fail": 10,
+  "gate2_fail": 16,
+  "passed": 70,
+  "gate2_samples": [
+    "Intuitive Machines Stock Is Gaining Monday: What's Going On? - Benzinga",
+    "Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce? - TIKR.com",
+    "Intuitive Machines (LUNR) Jumps 15.5%, GF Score 54/100 - GuruFocus",
+    "Intuitive Machines, Inc. (J8W.DE) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "L3Harris Technologies, Inc. Stock 12‑Month Price Target Cut to $324.81, Implies 24% Upside - Trading"
+  ]
+}

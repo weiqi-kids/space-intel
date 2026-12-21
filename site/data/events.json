@@ -1,5 +1,983 @@
 [
   {
+    "id": "rocket_lab-2026-12-21-001",
+    "date": "2026-12-21",
+    "companies": [
+      "rocket_lab"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rocket Lab launch from Wallops successful - Shore Daily News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm5xY21LQmE5ZW40bDBZSjF4YWw2ZE9XcDZ6eFVYcXdqdUhydkxaLXhma2VVaWJscVlELWxoM21kdjFPZjRMUy1OOE4wMUdwVWRLNjVoUC1LODh4endSV1FUYWdjbTNsOVAtV29qRT",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm5xY21LQmE5ZW40bDBZSjF4YWw2ZE9XcDZ6eFVYcXdqdUhydkxaLXhma2VVaWJscVlELWxoM21kdjFPZjRMUy1OOE4wMUdwVWRLNjVoUC1LODh4endSV1FUYWdjbTNsOVAtV29qRTFyd1Q2RHh4SDBpLXZidGJFSGhuZmdzODNQbG1fNGUxWUpsV00?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rocket_lab-2026-12-21-002",
+    "date": "2026-12-21",
+    "companies": [
+      "rocket_lab"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What's Going On With Rocket Lab Stock Monday? - Rocket Lab (NASDAQ:RKLB) - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxNSlc1T2dWOWdvV1hYNkZXQV9ZZ2NreHBLOGhiM3lLV1QxZzBpcUFqWndINjhXaEtaWUlwLXlPdHlsdy1NM21lY3ZSZTRLRDYyVE42Nm9SZXBQY1dTdG9vYzltTHJpYmY0aEFCY0FwQi",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSlc1T2dWOWdvV1hYNkZXQV9ZZ2NreHBLOGhiM3lLV1QxZzBpcUFqWndINjhXaEtaWUlwLXlPdHlsdy1NM21lY3ZSZTRLRDYyVE42Nm9SZXBQY1dTdG9vYzltTHJpYmY0aEFCY0FwQi1yUVFTUGF4Umh0UFgwMXZERUFYQkhRREl4WjVvV2tJTi0xOXlLQ2RXbTFLMjdXbElZMDNTTnE2d3hqYlEydmdfM0VnclR3cm55YUtpOERPWElBWmVSdVJfYk1JZG4wUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rocket_lab-2026-12-21-003",
+    "date": "2026-12-21",
+    "companies": [
+      "rocket_lab"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rocket Lab Shed More Than 45% of Its Value Over 6 Months: Here's Why One Respected Wall Street Pro Predicts 80% Gains From Here - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNVR0dlk3aS1scU9BVjBfbVdDaWNkNmdVSzZvOTNlZkNvRk84VmRfeUZCT2x3Y1ZoY2dET3JHaW5LOGtYUVRodDlxY1otWWJsTjlsX2FDNHNIVHJMV19KMmhrbmpKYTY1NDktT0FKZn",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNVR0dlk3aS1scU9BVjBfbVdDaWNkNmdVSzZvOTNlZkNvRk84VmRfeUZCT2x3Y1ZoY2dET3JHaW5LOGtYUVRodDlxY1otWWJsTjlsX2FDNHNIVHJMV19KMmhrbmpKYTY1NDktT0FKZnJVbW5QM3E1T0hCZUMxc280OUs1MmdGdlFOSE0ycnpHV2E4MTZ6S2o5RkI1M1hHb0l6RG9NRUdDenpxakpVSFFBV0kxM3k4bXNzOTY0d3kxQ3BtY09kUzg2SEpGM3VDXzRfNUNKTENoVG5PNmNNT0Y4NFVFdHB5OXZVOTBMS2dEalpHdnl3OGc2RXRNQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rocket_lab-2026-12-21-004",
+    "date": "2026-12-21",
+    "companies": [
+      "rocket_lab"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SpaceX vs. Rocket Lab: Which Space Stock Offers More Upside Ahead of Major 2027 Catalysts? - TipRanks",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ09xeWJVeU9OcDRDNk1xb1BtZUVhSzFUTjZELVhmOHVOR2RNSUQtY2QtQUtXUzd6OTdMM0FDbEFIYTE5c0ZZWGJzc2dWZ1NBcy05c0I2V213YXdiLVJKeGZVTldkbWxfU3JQTnIteD",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ09xeWJVeU9OcDRDNk1xb1BtZUVhSzFUTjZELVhmOHVOR2RNSUQtY2QtQUtXUzd6OTdMM0FDbEFIYTE5c0ZZWGJzc2dWZ1NBcy05c0I2V213YXdiLVJKeGZVTldkbWxfU3JQTnIteDNjTUg4RUdJaDRpMThMZVdsRXkwbFM0dmxoVTRzQUh3X04?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-005",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "space_debris",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Did you see it? Possible space debris lights up South Jersey sky in new video - NBC10 Philadelphia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQd0dsWUFLS0txRzE3dHZpQnh3Q2NUOVBlVzROM2VCd2N1T0lVc0NrdmVwUDlpZklxdG9mbEE1TllNN1FpLTZWbGhsNVpCdlk0MF9CVWZ3RlM5Um0xcmpoT3ktSjBJVHh2aVZwdFpwcl",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd0dsWUFLS0txRzE3dHZpQnh3Q2NUOVBlVzROM2VCd2N1T0lVc0NrdmVwUDlpZklxdG9mbEE1TllNN1FpLTZWbGhsNVpCdlk0MF9CVWZ3RlM5Um0xcmpoT3ktSjBJVHh2aVZwdFpwclRiU1MwcUdfTlJnU1pOQXF6VmppV0lJQ2ZYdkFnQmMwUTF2TVoxeTV5cFctNkFnQjBBYVdwUDhwR0JsZVRsU1REWUI2Y0lORE80NjNWUnp0Z1ZRa05sOURz0gHPAUFVX3lxTE5YVkVMczByQWF3ZTQxanBqci1fZVVIS0FJXzJDWnJHOTJkTTU3aXJvNjY0Z3ZYZWJBM2xNSGdHNVRGaE9DWXlicTlyTHg1ZGhzRXNZbEJvdEZDXzU1aHdrSmV5b2NMeGJFUTM0ZTNBMkxONFZSOWVVbkh0SThkLWhDckJfX3poZjg3VkRBaFZLODlWcmhUY3lPbFgzd3FMUmJZb2Y3SFE2ZmJtRVZmcVA4NklIT2U1dkdqb1Q0NUdRdk91eWVIWHVrRHFwVWYxOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-006",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2026 Was Supposed to Be the Year of the Space Stock. Here's What Went Wrong -- and the 1 Name I'd Still Buy. - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNcWplbmg4aDdiclB4S2kwMWg5NWExNjFnMW1KcU5xbW43Qy1oc01PLUQ1WEV2M2Z4aGxQN2hJQ2JzTXpqRF9FWkFndG14cUpkYzJWWWk2TVktVmh3OVBPc25kU2Z1TFo4a3FmYktLND",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcWplbmg4aDdiclB4S2kwMWg5NWExNjFnMW1KcU5xbW43Qy1oc01PLUQ1WEV2M2Z4aGxQN2hJQ2JzTXpqRF9FWkFndG14cUpkYzJWWWk2TVktVmh3OVBPc25kU2Z1TFo4a3FmYktLNDdzTVM1VWVQYjRsSjloRkdwRzRjLTFPUW1xM1dDX0dZRFJ0YkdQZjV0MUNHTUxOTXd3WjdnUDlwX1UtUUJsRWpaTUdn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rocket_lab-2026-12-21-007",
+    "date": "2026-12-21",
+    "companies": [
+      "rocket_lab"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rocket Lab Just Closed a Transformative Deal 6 Months Early—Why I Can’t Stop Buying at $57 - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPVEhseVVjbU84Z3U4clJwcWk1VlVmUnFZVGswRmo2aUxyU1Y0SGZnSUtKalA0WDl0UWtSUzZrWl9kdFFyU19MMWJhNG1ZcDRmd0g1b2FCOXpTZHVaQUhwMUpaRU5pY21VcFU3VGl5NV",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVEhseVVjbU84Z3U4clJwcWk1VlVmUnFZVGswRmo2aUxyU1Y0SGZnSUtKalA0WDl0UWtSUzZrWl9kdFFyU19MMWJhNG1ZcDRmd0g1b2FCOXpTZHVaQUhwMUpaRU5pY21VcFU3VGl5NVZSVVA0REZ1Mzg4YVo2NFNpX1ZQWjQ1OGZaVUJ2MFVlY0lHYlJ4VXpvQktTWENVYUtmcUxSRQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "iridium-2026-12-21-008",
+    "date": "2026-12-21",
+    "companies": [
+      "iridium",
+      "rocket_lab"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rocket Lab Completes Iridium Buy, Taking Over 66-Satellite Network - The Defense Post",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDN2TEMwejJZeGRodndNLUNEUF9xMDVVc2dZN29sdnlGLVoyTm1pckFMNVVXUWRYVUljZE84N090QXFoMi1GSzRwQ0J2TTZtNWdzZjFKblFnZmlTVWhKd2pOcTZDRXFTNkpROXV2VH",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDN2TEMwejJZeGRodndNLUNEUF9xMDVVc2dZN29sdnlGLVoyTm1pckFMNVVXUWRYVUljZE84N090QXFoMi1GSzRwQ0J2TTZtNWdzZjFKblFnZmlTVWhKd2pOcTZDRXFTNkpROXV2VHZtamExMWRScTliZUxKczJLSg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rocket_lab-2026-12-21-009",
+    "date": "2026-12-21",
+    "companies": [
+      "rocket_lab"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "GAO Denies Rocket Lab Protest On NASA's Mars Telecom Project - Aviation Week",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOekVxSk1UQVd2djl3azVrTUE2amJWckZKUklwOXN4Zjg2SVNGYU0tbzZUdTlSLUtGSV9leElLeU1nbU1aVlpzM1gxQ2NmRldfWVB4cHBiUVY1MXJxLUJoYkE5UXZfTXU5NWhBUzhRSk",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOekVxSk1UQVd2djl3azVrTUE2amJWckZKUklwOXN4Zjg2SVNGYU0tbzZUdTlSLUtGSV9leElLeU1nbU1aVlpzM1gxQ2NmRldfWVB4cHBiUVY1MXJxLUJoYkE5UXZfTXU5NWhBUzhRSkNXaTZGMENJcUl3UHlvTS02VEdyQzllbDVGbXB3bmtuMFlQV25FQVo2blp3SW1FZmZSWnUzcTVnZnhjZkliaExJaDlkWmg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rocket_lab-2026-12-21-010",
+    "date": "2026-12-21",
+    "companies": [
+      "rocket_lab"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Early Signals, 2020: Rocket Lab, Relativity and a Space Development Agency With No Satellites - SatNews Publishers",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNdTNxQ185Y0ZhNk1rSFZMbXlXdGRhUXFvRFlQcUZiV1NBbG9WUE1KOU9ucHgwWUJ2RGprQlhPWk9BSFJJcWo3MjZWU0hNcjhxdjQ5MFFLa2dCNXFQMDVUOWV4cWxOU05XTE1QUVRjTW",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdTNxQ185Y0ZhNk1rSFZMbXlXdGRhUXFvRFlQcUZiV1NBbG9WUE1KOU9ucHgwWUJ2RGprQlhPWk9BSFJJcWo3MjZWU0hNcjhxdjQ5MFFLa2dCNXFQMDVUOWV4cWxOU05XTE1QUVRjTWJRTEg3QVNkZGE2OU1CRmtNd3dlY0R4WUVhZ3FuTnpiMXhRa2lXRVF2ZUpVYnBnMTFhazdnRU9XeHRvNzA0UzdudlgzZXAxOUNWZ3pnRkpRQQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rocket_lab-2026-12-21-011",
+    "date": "2026-12-21",
+    "companies": [
+      "rocket_lab"
+    ],
+    "topics": [
+      "space_defense",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rocket Lab completes first launch under $266m US Space Force deal - Airforce Technology",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPRGlKaTM1dmV3VDVQbldpbHlnQkRxcU5tRmt4eWNqUWlJUFJLYmJyREFyTU8zelJ2NTBqNlNJT0JiMFFJR2s0V2Jmb2pOM01aZUlSR29Dc1dKODF2UE1DZExMLU5hdXpFWU9TX0h2Vj",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRGlKaTM1dmV3VDVQbldpbHlnQkRxcU5tRmt4eWNqUWlJUFJLYmJyREFyTU8zelJ2NTBqNlNJT0JiMFFJR2s0V2Jmb2pOM01aZUlSR29Dc1dKODF2UE1DZExMLU5hdXpFWU9TX0h2VjByb2N0SXVBdVNfeXZEekRBZ1otVFR4QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "iridium-2026-12-21-012",
+    "date": "2026-12-21",
+    "companies": [
+      "iridium",
+      "rocket_lab",
+      "viasat"
+    ],
+    "topics": [
+      "space_defense",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Weekly Recap: Rocket Lab wins $591 million Viasat contract and FCC clears $8 billion Iridium deal - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxPY2dpREZGem1mRW9ic2NIODdOaHNEMXZCb0ZGdWczNkFpdE5sUDRHU0I0VFkxTEVfX1B3NUp3d2NPRFJhaV92Zlh3cXpOM3N2ZjZ1cVNfZjZhZDhpVVZYMzBHRDRnVUZRU09xX0o1SG",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPY2dpREZGem1mRW9ic2NIODdOaHNEMXZCb0ZGdWczNkFpdE5sUDRHU0I0VFkxTEVfX1B3NUp3d2NPRFJhaV92Zlh3cXpOM3N2ZjZ1cVNfZjZhZDhpVVZYMzBHRDRnVUZRU09xX0o1SGFtdkUwbDVmN05FYldMemFNd3RoTnNtRFc2QWVFNFVHdTJpLXhoUUh4UWl4Z0c5MHBBTmowNWFETFRoQU5jNE9MODJDYWdVWm5uUTZyVXNrQ2ZGTzBwb3hkNmRXWEw1WkhocURleTgxdHJkdUVTc1lhbklfaHF4N2VRVXFDSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rocket_lab-2026-12-21-013",
+    "date": "2026-12-21",
+    "companies": [
+      "rocket_lab"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rocket Lab Just Closed a Transformative Deal 6 Months Early—Why I Can't Stop Buying at $57 - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXFMNGc1Ul9NQW5aeHZITk9MY2lUQVg3Q3B0QjFGSlFvRWp4amJwelZfWDduQTliRGNUTjF4T0tMUnRCdlZCYkpXdno4czRmZlk4STVTd3phSnJzQnp4SzhBWXBjVHFaQnpZbjl0aU",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXFMNGc1Ul9NQW5aeHZITk9MY2lUQVg3Q3B0QjFGSlFvRWp4amJwelZfWDduQTliRGNUTjF4T0tMUnRCdlZCYkpXdno4czRmZlk4STVTd3phSnJzQnp4SzhBWXBjVHFaQnpZbjl0aUpfWTZZZG5TbkVHQVNTYWJUbXh0X1FGV0pBcHdSd0lyTFBzSXlaWkNtdm1fWVd2bjFGTE5jOXhnX1Q1QUdvZl9Kd1VwT001ZldzZ1V0QmJrZXl5aUJKMEdKbHMxd24?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-12-21-014",
+    "date": "2026-12-21",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "L3Harris begins construction of Virginia rocket motor complex - Army Technology",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNTUNPdWRNSDZtQ2RMVTRHa0ZIWUVuNUxRU05yNHJtbnBZOVpDVzcxVmlGWGpuLTlyckRfel9EQ2dLQjQ4dTR0czJxVE9FNHZWSy1ZN29QQmJvaTduZExNQVBDcXpzSTQ0OFZVWEg3Tl",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTUNPdWRNSDZtQ2RMVTRHa0ZIWUVuNUxRU05yNHJtbnBZOVpDVzcxVmlGWGpuLTlyckRfel9EQ2dLQjQ4dTR0czJxVE9FNHZWSy1ZN29QQmJvaTduZExNQVBDcXpzSTQ0OFZVWEg3TlJNd3Q4WUJycGlOZUNGRVp4MEZuTFNITmVmUTl2ano0ZjRnbm8?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-12-21-015",
+    "date": "2026-12-21",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "L3Harris Begins $1B Solid Rocket Motor Manufacturing Campus Expansion - Design and Development Today",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWFhTRHRxbG50V1c5OHRXT1oyMnJrZWo1QzhxeDYzTXBISEFrWjQyQlVTVlVMQ2t6QVhZVGE2dWtyZzJucUVUVmRNQmtGcU1KZFdKajREdzR5ZkpGLUpYUVRsbzZxMWEtZW9QVWFYVl",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWFhTRHRxbG50V1c5OHRXT1oyMnJrZWo1QzhxeDYzTXBISEFrWjQyQlVTVlVMQ2t6QVhZVGE2dWtyZzJucUVUVmRNQmtGcU1KZFdKajREdzR5ZkpGLUpYUVRsbzZxMWEtZW9QVWFYVl9UVS1JWnhOVW1qOHhIeWFqWm8ySlg5dnUzcnl2X1Jkb2FERm5PYjNPbjBWUGFyOE00OWU4SmVMQUtZLUZYMng0dTFMNGRhbkEzTjdlc1IwNlM3UENuLTR6M0dYbnR0eFRwNDRVYjU3WkU?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-12-21-016",
+    "date": "2026-12-21",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "L3Harris to Replace Aging Avenger Sensor Parts Under $25 Million Contract - Securities.io",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ19WRnd0NzJIM2RBeG5ublhpSTJ1MTJYa2FpcXViUXc3UU9QV3ktdjhnSVVhZTA1dTNYaC1wYS1DVnJWaVctdTczSWtyS1hEOUJRU3Baa3phY1psTE45bXBnY09ud1V2OEtkR01kWE",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ19WRnd0NzJIM2RBeG5ublhpSTJ1MTJYa2FpcXViUXc3UU9QV3ktdjhnSVVhZTA1dTNYaC1wYS1DVnJWaVctdTczSWtyS1hEOUJRU3Baa3phY1psTE45bXBnY09ud1V2OEtkR01kWEJOaXY1RE1janFocjQ0NE5DSHI2NUlwV3YxbldsZjF0NElqOVNwcjYyejlYWlVIb1ph?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-017",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Orange County defense contractor starts $1.2B campus - Culpeper Star-Exponent",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNc3ZQMlZRNTVkZ1N1ZW80ZUNKV3JGRUxXTWNsVkdwUXB4TTVmSnY0XzhwTlhMRF9tN0pLQWlDTEhpMlR6QV9CWlFtWXBoUUdGNVlSaFVadWxzWEdqdjJLWWdRWGE4eUtlSGlVTFVGX0",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNc3ZQMlZRNTVkZ1N1ZW80ZUNKV3JGRUxXTWNsVkdwUXB4TTVmSnY0XzhwTlhMRF9tN0pLQWlDTEhpMlR6QV9CWlFtWXBoUUdGNVlSaFVadWxzWEdqdjJLWWdRWGE4eUtlSGlVTFVGX0NhRUJKTzQtRHlBNjJQc1lVSk5RV2NBMHpGdVVPb1htZlR0SkVadlRvZWxB?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-018",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Karman Holdings Stock Climbs Nearly 10% After Space and Defense Supplier Tallies $950 Million in Contracts - International Business Times Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGZvN1JDcXp3RWMyZTliRTY4Wml4cXdhcnpKd1N6clpyZ3JSNlpuNXpkTWZBTEZ4d01Dam83OTJoRDdaOVBDc0J5anhkWENJeDBFeDItbDRmczNpc2RGYm52U2tDWHFMakFhVnF6Z3",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGZvN1JDcXp3RWMyZTliRTY4Wml4cXdhcnpKd1N6clpyZ3JSNlpuNXpkTWZBTEZ4d01Dam83OTJoRDdaOVBDc0J5anhkWENJeDBFeDItbDRmczNpc2RGYm52U2tDWHFMakFhVnF6Z3BqaHZxTGQ3QmxIWG5tSTZTME5wdm8zMkhy?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "planet-2026-12-21-019",
+    "date": "2026-12-21",
+    "companies": [
+      "planet"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Weekly Recap: Planet Labs wins Navy contract and analysts split on targets - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaGdMQ3JFSUFBZDZ3UFNOWWQtTjNZd1RIZFFfR2JSbmJVem43Z3FwbjJxYnVtLU1CZ3RzQ0tDLUhqS2lVSkNoZ3lBYkdGV1pXMUh3dHlBaV9aYkRJREtaMG5ZMm1nTVdXNC11eUltbH",
+    "sources": [
+      {
+        "name": "planet",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaGdMQ3JFSUFBZDZ3UFNOWWQtTjNZd1RIZFFfR2JSbmJVem43Z3FwbjJxYnVtLU1CZ3RzQ0tDLUhqS2lVSkNoZ3lBYkdGV1pXMUh3dHlBaV9aYkRJREtaMG5ZMm1nTVdXNC11eUltbHVUVnhxVjh2OUc0V0laYjZqQ1VvdjZldW4zbVNycG1aYXU0QUZoWVlBTW1GTXh2bVltQzNRU1lxQXVwWXdHcDlKTHV1dzdkckpjMzJlWEp5WU9LOUNfRFdwcmlIXzlUaDlh?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "planet-2026-12-21-020",
+    "date": "2026-12-21",
+    "companies": [
+      "planet"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Jim Cramer Saw “a Speculative Bubble” in Planet Labs. It’s Down 74% From Its May High. Time to Buy? - TIKR.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdXl5VTF0V3FEbjVtRzZQajFmN1lVeE1IemFMTi1EWjBqUW5PZkNXQklaMmFNRWR6Tkt6dzVwcFJaTG9xNUtrMUN5YlNKZnZLTzFHYnNaZ240QlF0SHFIOUdBdUk2SGxhRnlZelVpNj",
+    "sources": [
+      {
+        "name": "planet",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdXl5VTF0V3FEbjVtRzZQajFmN1lVeE1IemFMTi1EWjBqUW5PZkNXQklaMmFNRWR6Tkt6dzVwcFJaTG9xNUtrMUN5YlNKZnZLTzFHYnNaZ240QlF0SHFIOUdBdUk2SGxhRnlZelVpNjhaZ08wY01GVzJmRU5NQlJuQ1h0LWwxaXltQWhhR0xmdlZDX2VsZ2dwSVZmblFjYUVjN0c3V3Ftdkg4QUVsLVFJcHE0eW1xaVljUTlWcGl3QVUtTHptXzVFdzNoampwSmUteXBMM1FWTFFYU2ZObmUzZmFYSlJnTHVYbmFTVkNXOXQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-021",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Leading 5G NTN Companies Transforming the Satellite Communication Industry - Market.us",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFBIdzVnV3NUQk5Gb1p4QzdiclRQc0FaZmw2djYyU2lWT0QyVG96aE9fZzQ0ckpKNndULThyeVE4dUN4d3RmUENua3BKV3V1cldrYTRoQW9aRTZaVnR0aHM1M0J5V1hzUU5IcXBpZkVQcH",
+    "sources": [
+      {
+        "name": "ses",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIdzVnV3NUQk5Gb1p4QzdiclRQc0FaZmw2djYyU2lWT0QyVG96aE9fZzQ0ckpKNndULThyeVE4dUN4d3RmUENua3BKV3V1cldrYTRoQW9aRTZaVnR0aHM1M0J5V1hzUU5IcXBpZkVQcHQtdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ast_spacemobile-2026-12-21-022",
+    "date": "2026-12-21",
+    "companies": [
+      "ast_spacemobile"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AST SpaceMobile stock soars on deal with big 3 telecom giants - Yahoo Finance",
+    "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmVZUm1lcGo5QlJ0MV9ZMzNCVVczaVBqM0RqZkM0X3VocGJWMWZqd1FncndMTzNhMFNMOWN3dHNhTWtvd2dwRDNIUVdtci1LRVVSRFg3M3hCZWpGTFY0MVRiOFo5SFYzb0",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRmVZUm1lcGo5QlJ0MV9ZMzNCVVczaVBqM0RqZkM0X3VocGJWMWZqd1FncndMTzNhMFNMOWN3dHNhTWtvd2dwRDNIUVdtci1LRVVSRFg3M3hCZWpGTFY0MVRiOFo5SFYzb0lHMHRBWW1falVSNml4b09PWWcwWFpqWXZId094aFpXWVZiXzVMUjN2Z2dGTlBYb1FSVkVlSnpNUmEzbno3R0ZVSmVHb3FpWXVhcnNoeVZQVlZQNkJLdndaVWM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ast_spacemobile-2026-12-21-023",
+    "date": "2026-12-21",
+    "companies": [
+      "ast_spacemobile"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Anthropic, CoreWeave, X-Energy, AST SpaceMobile, and More Stocks That Explain Today’s Market - Barron's",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE45WFJJSUl0aGpOVFNPRDlIZkY1ZVNMSGtRWHRwU3ZfZ3gxT3hqUkdsekxybTllN0NWRzBTajBYRldJampaQjN3UkxsbF9oTG9hQXhNckpBRWstYThuVkN4RnBRekg?oc=5\" target=\"",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45WFJJSUl0aGpOVFNPRDlIZkY1ZVNMSGtRWHRwU3ZfZ3gxT3hqUkdsekxybTllN0NWRzBTajBYRldJampaQjN3UkxsbF9oTG9hQXhNckpBRWstYThuVkN4RnBRekg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ast_spacemobile-2026-12-21-024",
+    "date": "2026-12-21",
+    "companies": [
+      "ast_spacemobile"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AST SpaceMobile Stock Soars Monday: Here's Why - Benzinga",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb1d6NkZ4SnBPRTRnc1kyNHBhZFB3LVFXaGdkSmstVURvdm52d2JVeFZxWldKdUxtR2FVaWlScDZnbVlDSWhZVS1YVEIwYVZndjhiWEJ0YUdGNFRUSTViMVdDandwT1JZVF9icFlvSn",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb1d6NkZ4SnBPRTRnc1kyNHBhZFB3LVFXaGdkSmstVURvdm52d2JVeFZxWldKdUxtR2FVaWlScDZnbVlDSWhZVS1YVEIwYVZndjhiWEJ0YUdGNFRUSTViMVdDandwT1JZVF9icFlvSnVvZnNLRlFRajA5aU12VTFMY05iczdEc3BFdHhvdE5RdjZ6ekpHeUpfQUw4UUZJbkRwOW5VSXBvUXM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ast_spacemobile-2026-12-21-025",
+    "date": "2026-12-21",
+    "companies": [
+      "ast_spacemobile"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AST SpaceMobile Soars 21% as the Big Three Wireless Carriers’ Joint Venture Picks It as Its First Satellite Partner. The Stock Is Still Down 52% This Year - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0VHZk95Um9sRERwMzZqbUFFMmdDQzNyeXMzcHZIcHdSODkxcm5ray0zcnk1NUtnM3JJbWRUeXpxbVhvNjlCeGxYdWwtRy1QMFlfdVJ5NlZIWThicmdIZ19oNnBZemFDeGZfeGFyYi",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb0VHZk95Um9sRERwMzZqbUFFMmdDQzNyeXMzcHZIcHdSODkxcm5ray0zcnk1NUtnM3JJbWRUeXpxbVhvNjlCeGxYdWwtRy1QMFlfdVJ5NlZIWThicmdIZ19oNnBZemFDeGZfeGFyYi10c3dKWmFTeDM5ZWFqSkdQbnJlRFlwQ201enVYalE0and0R2RfYnNrSg?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ast_spacemobile-2026-12-21-026",
+    "date": "2026-12-21",
+    "companies": [
+      "ast_spacemobile"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers - MarketWatch",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPOXYtTDdQVTI3ZHdGRjVuRm1Ca3VSd3ZsLUJJS1dmSkRPdEs2OE4xODBrOVVzZC1jQTlqQTVidFhJdFdXRXAyNE1wRWVBVlltNW1fOWFkMHJFSTNHaGRwQzJJRmJ4UHA5TXc1Wm5oRD",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOXYtTDdQVTI3ZHdGRjVuRm1Ca3VSd3ZsLUJJS1dmSkRPdEs2OE4xODBrOVVzZC1jQTlqQTVidFhJdFdXRXAyNE1wRWVBVlltNW1fOWFkMHJFSTNHaGRwQzJJRmJ4UHA5TXc1Wm5oRDNzU1d4U183NVhFbjJ2TGpVZjNNVFZ0QTVkRWhlRDdYVW1XZWNlRlBfSUxNVF9LQktBeXFycXluTnpnVk9UdXk4a2dqNmJ3TVpoQnEtb0t2RG15elVGd0E?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-027",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "US wireless carriers JV names AST as first satellite partner - Reuters",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0t0SG0yeVh5OEhRYmxsdXJrUWJEUHQ4WUx5cHlSZTI3c3E0U1lmcTJ5VzJkeUo1M1BVQ3FOeXhvTmlOT1Uwc2RrY21KMTh1aGUyR0hlcWs5ZTd4b2g5cGE4YWd4TmduN1JBZENPUD",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN0t0SG0yeVh5OEhRYmxsdXJrUWJEUHQ4WUx5cHlSZTI3c3E0U1lmcTJ5VzJkeUo1M1BVQ3FOeXhvTmlOT1Uwc2RrY21KMTh1aGUyR0hlcWs5ZTd4b2g5cGE4YWd4TmduN1JBZENPUDFpekpsdDFleVpabWRiTDExcmNTblZNLV92bGdIS3Vfa1daVDdIcXBJNmJQZ203WU51LVJTZFVLYnoxMVhZNW9CTkVnLUFiYkE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ast_spacemobile-2026-12-21-028",
+    "date": "2026-12-21",
+    "companies": [
+      "ast_spacemobile"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AT&T, T-Mobile and Verizon's joint venture names AST SpaceMobile as its first strategic direct-to-device satellite partner - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSkYzWGlSWGc1c0ZtaFJmM256NUJaS1c5dGFUVG9XWHRVc0kxeUljVHVVNXlPRGMxeUY2bVRYdXpVcFNqckdUQU80bTNxWHI2RUI4UENJZ3pXeEt1ZTg3bXQ2TjdTQzFXV0xTNVVqZE",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSkYzWGlSWGc1c0ZtaFJmM256NUJaS1c5dGFUVG9XWHRVc0kxeUljVHVVNXlPRGMxeUY2bVRYdXpVcFNqckdUQU80bTNxWHI2RUI4UENJZ3pXeEt1ZTg3bXQ2TjdTQzFXV0xTNVVqZER6VTBXb3NtUnUtUFJmdEY5QWZDQkxXTjNfQ1VHamkzYWNMNF83NU1QQXEtYndxaTFucFlDN0hXU0d2OEJVbXJLeFBzbGpoUktBUXByTV96ZVBhUE9IdUNlTEFCTndneDRsZ3B6QVF4aUhpTUxZUDdmNmJva1ZERnM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ast_spacemobile-2026-12-21-029",
+    "date": "2026-12-21",
+    "companies": [
+      "ast_spacemobile"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AST SpaceMobile jumps 23% as gains extend (ASTS) - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQX0JDSHRGSGFGUVBDb0lRemtfSmVpbU9mejUzd2RnVGxwS2VrOWlzWmFobzh4OG5kU2hPN2x6Y3BEZFhhODZkUWp2dVhOb1dZZzJpd0QzZWJwM1VOTmh5LWx2UjYxa0VfTXpDNzF5T0",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQX0JDSHRGSGFGUVBDb0lRemtfSmVpbU9mejUzd2RnVGxwS2VrOWlzWmFobzh4OG5kU2hPN2x6Y3BEZFhhODZkUWp2dVhOb1dZZzJpd0QzZWJwM1VOTmh5LWx2UjYxa0VfTXpDNzF5T0F4YzFXRTZDUHA3M1JXVFRybUNMZkw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ast_spacemobile-2026-12-21-030",
+    "date": "2026-12-21",
+    "companies": [
+      "ast_spacemobile"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AST SpaceMobile shares leap on AT&T, T-Mobile, Verizon satellite partnership - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT0plTk1aUV93REF3Vk9FbU9zdDE0RGFLaFh2TVRZRl9YOXFfd29nMU4tWXRXaWxvVWUwRGR6ZEVyV0F2TXpmVVVnUTA0ZnF3QTE3UlNlLXJlek1NQ1NtYjFFX2pTSncwUWdKR3FZLS",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT0plTk1aUV93REF3Vk9FbU9zdDE0RGFLaFh2TVRZRl9YOXFfd29nMU4tWXRXaWxvVWUwRGR6ZEVyV0F2TXpmVVVnUTA0ZnF3QTE3UlNlLXJlek1NQ1NtYjFFX2pTSncwUWdKR3FZLS1OTDlEZVJSMVdseVljWTFJNXRrUERRUVR3OEVBNldzRU1fU3ctTG1vcEZ6bHRNOTRMS3RaYURnNS1MSHdlQVlLX2JIQVlsYkdKTWgxNHo5dUxfQm5Nbk95VA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ast_spacemobile-2026-12-21-031",
+    "date": "2026-12-21",
+    "companies": [
+      "ast_spacemobile"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Wireless carriers choose AST SpaceMobile to fill terrestrial dead zones - TheDesk.net",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOaC0yY1U1TFR2SjE0a2pUWW1QbkZlMEZTaGR3YkROVW81WXVQdk1wNnlMS2J0Y2U3aXAxWHk2aDVFdHp1aUJwRVp1ZDFvZTdmOE5ESllwX3VnNEotMUlUVG1BcUFJa2l0UmVJb3MtUk",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaC0yY1U1TFR2SjE0a2pUWW1QbkZlMEZTaGR3YkROVW81WXVQdk1wNnlMS2J0Y2U3aXAxWHk2aDVFdHp1aUJwRVp1ZDFvZTdmOE5ESllwX3VnNEotMUlUVG1BcUFJa2l0UmVJb3MtUkRLM0pVOGR0TVRNbGxQMV9vbFRzdmI1WG9LMHhqYnlZOHBxX2I0eF9j?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ast_spacemobile-2026-12-21-032",
+    "date": "2026-12-21",
+    "companies": [
+      "ast_spacemobile"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AST SpaceMobile surges on satellite partnership with major U.S. wireless carriers - TradingView",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdTRTN2tOa2lOWkt1Rk5MMnlfWTVQNUpudl93M0xxX082bjRRZVNVdHhZWUtBYWlmS1NCV3ZSY2otN3pWbGc3akFpZ2xWRkIxeF9MajlpVXFzT0FzSkVMS2V1UWNsRlpzNDJKYWlfd0",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdTRTN2tOa2lOWkt1Rk5MMnlfWTVQNUpudl93M0xxX082bjRRZVNVdHhZWUtBYWlmS1NCV3ZSY2otN3pWbGc3akFpZ2xWRkIxeF9MajlpVXFzT0FzSkVMS2V1UWNsRlpzNDJKYWlfd0dFNVIxNnpoQWVYMjVMaUc0enBxTDdBTnpfdEp6dVNoaTA2Q29xcXoteWNLUE8xSXRfMkV4anB1amxVQW1Camttb1JfZ0Z3Vm5kZktEN1RFOFkzZ05PUzhCZlF3NnNKLTZ2RUNYOEwtOG9Vc0U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ast_spacemobile-2026-12-21-033",
+    "date": "2026-12-21",
+    "companies": [
+      "ast_spacemobile"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AST SpaceMobile Stock Soars 20% After AT&T, Verizon and T-Mobile Venture Picks It as First Satellite Partner - International Business Times Australia",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYlhSRXRJSDFOZjExWXdyTE95MXdIY2tBc3RGd1I2VVkzcjNaTHJmT0lGRVcyWUE5eWVXa3kzXzN1UmZfQ1ZzR2hrWUxVbXYwUmJiZ1FZMGs3YjRydnN5UDg2SUZLekpuMmNWWFJLTE",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYlhSRXRJSDFOZjExWXdyTE95MXdIY2tBc3RGd1I2VVkzcjNaTHJmT0lGRVcyWUE5eWVXa3kzXzN1UmZfQ1ZzR2hrWUxVbXYwUmJiZ1FZMGs3YjRydnN5UDg2SUZLekpuMmNWWFJLTEx2RF9sLVFIYjZEOG1tbTl4MU9WWnI0dHkzN0ZZ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "ast_spacemobile-2026-12-21-034",
+    "date": "2026-12-21",
+    "companies": [
+      "ast_spacemobile"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "AST SpaceMobile Stock Rallies After AT&T, T-Mobile, Verizon JV Selects It As First Satellite Partner - Stocktwits",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgJBVV95cUxPbVJ2dHF2aDZBTUY1MXRrZ0RNaERJXzVPLWdpRzR1RVdFeVhFNW9feWczSkZoY0NMS0w5czVNSk9KOFZ0RDNIZ29CTzFSYlg1QzJuQUczTlFBUlB3SXdhNEJ2UlRaOUVHZHR0SVJqTk",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPbVJ2dHF2aDZBTUY1MXRrZ0RNaERJXzVPLWdpRzR1RVdFeVhFNW9feWczSkZoY0NMS0w5czVNSk9KOFZ0RDNIZ29CTzFSYlg1QzJuQUczTlFBUlB3SXdhNEJ2UlRaOUVHZHR0SVJqTkZQdURZR3NTTFZTeUZDVjFVZnhZLWNpVW85Nm4tN0hLaWJmRVlLa0w4el9xZXBMOTJRcFR3WEFOSHRiZjh5bEtOU0RudzBubm1KN25VamxuOWk4M0NiQmQtY0RmZVBwM21EdnV1QnI4VzdUOWx2Wm1yczJ6ZlRLLUpWRmp3T0dYVHJJRE1idHVva1hTMGJYUS1oN1czOWd2c2RKTDdOTXJYQUh0c0FaY3dJdUpTRDl5Tkh2ZDRZOTktSnV3?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-035",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What's the real story behind the infamous 'Face on Mars'?",
+    "summary": "\n                             In 1976, NASA's Viking 1 probe spotted what appeared to resemble a human face peering back at it from the surface of Mars. How did the popular legend gain so much tractio",
+    "sources": [
+      {
+        "name": "spacecom",
+        "url": "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-036",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Hubble watches a star explode | Space photo of the day for Dec. 21, 2026",
+    "summary": "\n                             A Hubble Space Telescope image of the supernova 2023ONO inside of the galaxy ESO 480-G11. \n                                                                               ",
+    "sources": [
+      {
+        "name": "spacecom",
+        "url": "https://www.space.com/astronomy/hubble-space-telescope/hubble-watches-a-star-explode-space-photo-of-the-day-for-dec-21-2026",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-037",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Watch the 1st epic trailer for 'Einstein's Incredible Universe' (exclusive)",
+    "summary": "\n                             Keegan-Michael Key narrates a journey across time and space to explore the incredible mind of Albert Einstein. \n                                                          ",
+    "sources": [
+      {
+        "name": "spacecom",
+        "url": "https://www.space.com/entertainment/space-movies-shows/watch-the-1st-epic-trailer-for-einsteins-incredible-universe-exclusive",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-038",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Will 2027 be the year that the in-space economy finally takes off?",
+    "summary": "\n                             Commercial space projects are a key part of creating an in-space economy that operates from Earth to the moon, experts say. But how real are the premises and the promises",
+    "sources": [
+      {
+        "name": "spacecom",
+        "url": "https://www.space.com/space-exploration/private-spaceflight/will-2027-be-the-year-that-the-in-space-economy-finally-takes-off",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "planet-2026-12-21-039",
+    "date": "2026-12-21",
+    "companies": [
+      "planet"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+    "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential land",
+    "sources": [
+      {
+        "name": "nasa_breaking",
+        "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "planet-2026-12-21-040",
+    "date": "2026-12-21",
+    "companies": [
+      "planet"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+    "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+    "sources": [
+      {
+        "name": "nasa_breaking",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-041",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+    "summary": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a d",
+    "sources": [
+      {
+        "name": "nasa_breaking",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-042",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Louisiana's place in the next space race: officials see chance for jobs, economic growth - NOLA.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbm9GY19DUHpkLUowRGRiRVRiRmtGQVJrcU1ITDBmb0xjUE1nS3g5QWFuM21Jb21lREF2NE9TVWxjNE51SVZaZzFNaE5xUjJIWV9aX09QTHJTbnFWZkNFOXZCYXRjaG9xM3hoWUd5cF",
+    "sources": [
+      {
+        "name": "google_space_industry",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbm9GY19DUHpkLUowRGRiRVRiRmtGQVJrcU1ITDBmb0xjUE1nS3g5QWFuM21Jb21lREF2NE9TVWxjNE51SVZaZzFNaE5xUjJIWV9aX09QTHJTbnFWZkNFOXZCYXRjaG9xM3hoWUd5cFB0RnJFZlJBMVVqNTVqc0N2N3dVRVNhRUJ0Y0xBSHJ3R3VhdklzZEk5a0pYWV8ya0ZfNmRFNnlBQkJHT244NTllOHpnd0JoLWtqdjFCMGlPekFnNUhFS25WUdIBzgFBVV95cUxPLXVnblV4Rm9MM2l0ZVg0NlpWRUJoMWZmYnVaWFBvLS1vSnQteHR2UTd5bHlydDlURFIydHNSQWJtYnFSbGlmRUZIVDE0N0p0X01BOGd5ZERyQWs0YnMtcUYxcFNtVUR1MXpKYUJkZzRQMGY3WllKYlR6aHZFbEdwbjRLRU5OTnhRV1Vlc0Eybl9VR09PU1ZUSFN3WGs2eEpOWmtzdTdoT2xzWlhpNGZWOEM0Njc0dDdMOXEtaXVYcEtPZ3RYRURTaGk2ZHFTdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-043",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Will 2027 be the year that the in-space economy finally takes off? - Space",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYTBTZzNZU0dEcXgzalBpcTNPeW5kMllCNUlKTHplekZqS0ZsUXFhTEcxZzNfOGo5Z19KeWE4Mmx4RWR6SExmOGQ3SVlQeU1HaTJVbWZtdlBNNXhQbHVHLVYtd2lNb3ZBTnRsZTVCZl",
+    "sources": [
+      {
+        "name": "google_space_industry",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYTBTZzNZU0dEcXgzalBpcTNPeW5kMllCNUlKTHplekZqS0ZsUXFhTEcxZzNfOGo5Z19KeWE4Mmx4RWR6SExmOGQ3SVlQeU1HaTJVbWZtdlBNNXhQbHVHLVYtd2lNb3ZBTnRsZTVCZl9DOWRxbzJUNlFJX2tYVzc3bUdkcjBTdFAzenRsVE9DQklyc29ncHJReV9KWkhCY1N0WEJrcWtmMVdqaUFab0xURk1samV4YjQ0dDN5TUczaWZvcFE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-044",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Sabotage, drones and Europe’s changing defense posture: 2026 in review",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review/\"><img width=\"1024\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-045",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "American Rheinmetall, Port Tampa Bay unveil frigate shipyard partnership",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership/\"><img width=\"1024\" height=\"565\" src=\"https://breakingdefense.com/wp-content/upl",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-046",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Senate clears top defense nominees, including Navy No. 2 and first ever International Armaments boss",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/\"><img width=\"1024\" height=\"576\" src=\"https://breakin",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/senate-clears-top-defense-nominees-including-navy-no-2-and-first-ever-international-armaments-boss/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-047",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Five stories that shaped naval discourse: 2026 in review",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/five-stories-that-shaped-naval-discourse-2026-in-review/\"><img width=\"1024\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/sites/13/20",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/five-stories-that-shaped-naval-discourse-2026-in-review/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-048",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review",
+    "summary": "<p><a href=\"https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review/\"><img width=\"1024\" height=\"577\" src=\"https://breakingdefense.com/wp-content/uploads/s",
+    "sources": [
+      {
+        "name": "breaking_defense",
+        "url": "https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-049",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
+    "summary": "Congress appears poised to break its 65-year streak of passing an annual defense policy bill that sets military pay raises and allocates funds for weapons development.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-050",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Republican senator on what scuttled a top Army nomination: ‘Congress is tired of the Pete Hegseth show’",
+    "summary": "Sen. Thom Tillis, R-N.C., says an Army nominee was blocked to thwart Pete Hegseth’s priorities, and weighs in on whether Democrats should impeach the defense secretary.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/video/2026/12/21/republican-senator-on-what-scuttled-a-top-army-nomination-congress-is-tired-of-the-pete-hegseth-show/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-21-051",
+    "date": "2026-12-21",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26",
+    "summary": "Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.",
+    "sources": [
+      {
+        "name": "defense_news",
+        "url": "https://www.defensenews.com/video/2026/12/21/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "rocket_lab-2026-12-20-001",
     "date": "2026-12-20",
     "companies": [
@@ -221,6 +1199,226 @@
     ],
     "impact": "neutral",
     "title": "Starship Flight 16 set for launch with double catch attempt at Starbase",
+    "summary": "<p>Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch&#8230;</p>\n<p>The post <a href=\"https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/\">S",
+    "sources": [
+      {
+        "name": "nasaspaceflight",
+        "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-013",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Prediction: This Will Be the Best-Performing Space Stock of 2027 - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOE44YUU3TzRCV1RMaEcxc2IzUzJ4dzQ2Q1RodXNrY3Z1MF9Zc3plWDc2MXgxd25xS0VlWkZVMlBRTmJOd3RJVktJZ1MzQWljTGZWSklxRFRXd1RVamdCUHNsYklyOWQ5VDdzLWVsVW",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOE44YUU3TzRCV1RMaEcxc2IzUzJ4dzQ2Q1RodXNrY3Z1MF9Zc3plWDc2MXgxd25xS0VlWkZVMlBRTmJOd3RJVktJZ1MzQWljTGZWSklxRFRXd1RVamdCUHNsYklyOWQ5VDdzLWVsVWNtYjd5ajg1QkpLVmVtSkZ6dTUtWUYwWUw1bTI3NU84SHBXQWJnRXMwSjlGcl9XZzBSUG53TG1sU1FuUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rocket_lab-2026-12-20-014",
+    "date": "2026-12-20",
+    "companies": [
+      "rocket_lab"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rocket Lab Reached 100 Launches Just Before Jim Cramer Reconsidered the Stock - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxObjdvWTh5bjBQVmpwUkFzSWlzOTlhd1g1a0czU2ZqOGlCTTRrWFBpaUpfbnlPelkxMEJYaVdGNDZuNmF0dXJJcEExSmNyajNHc0pmYTJ3WWRzTEtsQnk2REE4dGlnLWF3WnJmcWtJOH",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObjdvWTh5bjBQVmpwUkFzSWlzOTlhd1g1a0czU2ZqOGlCTTRrWFBpaUpfbnlPelkxMEJYaVdGNDZuNmF0dXJJcEExSmNyajNHc0pmYTJ3WWRzTEtsQnk2REE4dGlnLWF3WnJmcWtJOHcxOUdIeXZnTXVsa2oxSERZbThqQUlqTkJMOVBjc0xXb3E0Ums2aG5GaDRzcEs?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "l3harris-2026-12-20-015",
+    "date": "2026-12-20",
+    "companies": [
+      "l3harris"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "L3Harris says automated Virginia plant will nearly double Javelin rocket motor capacity from 2027 - Defence Industry Europe",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPZGR5NlFvdGZKcms4TGdwa0FPQmNKZ01aX0h5WEMwXzhadHlfZE12SVU4T1NSbjdNZThVaDZhZUs0Y3lRLWxwUjBLdjdLSnc2R3k4R1ZNbjZFbTY2UHI0Rlo4WEw3ZzRTWXREeGc3Z3",
+    "sources": [
+      {
+        "name": "l3harris",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZGR5NlFvdGZKcms4TGdwa0FPQmNKZ01aX0h5WEMwXzhadHlfZE12SVU4T1NSbjdNZThVaDZhZUs0Y3lRLWxwUjBLdjdLSnc2R3k4R1ZNbjZFbTY2UHI0Rlo4WEw3ZzRTWXREeGc3Z3diOFhFaTVCUF9tVWRjZDFOQUp0c21Cc0R0YlZzUUJSUG13UGVzSnFpVkljdXM4LWRyVUdvNExhNEY1TTM3d2JoU3ZqZG5adG1lRnBSWWhUYjNjanZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "planet-2026-12-20-016",
+    "date": "2026-12-20",
+    "companies": [
+      "planet"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "5 Years After Its IPO, How Is Planet Labs Living Up to the Hype in Fiscal 2027? - The Motley Fool",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNWHB5YWdYQXJTVldnYldORG9jVGRVY3NScTk3dmJBS0czVm5jVElNR3dXZDV6N1RoNkZJc0RadEdBWVA5QW9ybFg2TGVpVlR1RmUyY2p1NVM0bm9lLUxmb05raVNiYkNleWtmdE81bW",
+    "sources": [
+      {
+        "name": "planet",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWHB5YWdYQXJTVldnYldORG9jVGRVY3NScTk3dmJBS0czVm5jVElNR3dXZDV6N1RoNkZJc0RadEdBWVA5QW9ybFg2TGVpVlR1RmUyY2p1NVM0bm9lLUxmb05raVNiYkNleWtmdE81bWVyNUF5N2dkWjBfNlpEbFdMS3FFSXRNak80eFZ2YjhmRFh6ek9QaEcyTnBHb1BfSFlyX292QWJvbUphMVdqWFFKNTZ5VHg0OGhTbG1iMw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-017",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030. - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjZyeXJiYWtUdkxLemwzcW1BSzZyd01ydzdyX0JVRGJSc2REQWkzR1dDdV96UmRiQmp2YnQ3bUx0X3BiV2xYRDFOVjVCaFI3MWNxdzBuSjl1bTYwY1dhaS1SOWx1TllrRGhEVXFGTz",
+    "sources": [
+      {
+        "name": "ast_spacemobile",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYjZyeXJiYWtUdkxLemwzcW1BSzZyd01ydzdyX0JVRGJSc2REQWkzR1dDdV96UmRiQmp2YnQ3bUx0X3BiV2xYRDFOVjVCaFI3MWNxdzBuSjl1bTYwY1dhaS1SOWx1TllrRGhEVXFGTzFpdXZOR3FDQjlhVmZ6S05WcUFwNUhXS3hveE9MSGNjUGNoSms?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-018",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+    "summary": "\n                             SpaceX wanted to launch the 16th test flight of its Starship megarocket on Sunday afternoon (Dec. 20), but a leak in the propellant-loading system nixed that plan. \n     ",
+    "sources": [
+      {
+        "name": "spacecom",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-019",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "On this day in space! Dec. 20, 1904: Mount Wilson Observatory is founded in to observe the stars from Southern California",
+    "summary": "\n                             On Dec. 20, 1904, the Mount Wilson Observatory was founded in the mountains of Southern California. Here's why it mattered. \n                                             ",
+    "sources": [
+      {
+        "name": "spacecom",
+        "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-20-2026",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-020",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "negative",
+    "title": "Don't miss the Ursid meteor shower peak overnight tonight! Here's what to expect",
+    "summary": "\n                             The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know. \n                    ",
+    "sources": [
+      {
+        "name": "spacecom",
+        "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-021",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
+    "summary": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 ",
+    "sources": [
+      {
+        "name": "spaceflight_now",
+        "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-022",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Propellant-system leak causes scrub of Starship Flight 16",
+    "summary": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 at 3:01 p.m. CST (4:01 p.m.",
+    "sources": [
+      {
+        "name": "spaceflight_now",
+        "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-023",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit? - Investing.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1pscVpZWk1fclBlZVJNQlpEUXkwX3d4X1JrRktGdTB5QW8wTVBfM3gxQ1BlTnBLakVTS0FOM29fMGNnUUhrYmlfWVprMzlVd2tOSlR3QzdnTTZQaWt1M1pwbnk2UTEyRXBrdDNRYV",
+    "sources": [
+      {
+        "name": "google_space_industry",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1pscVpZWk1fclBlZVJNQlpEUXkwX3d4X1JrRktGdTB5QW8wTVBfM3gxQ1BlTnBLakVTS0FOM29fMGNnUUhrYmlfWVprMzlVd2tOSlR3QzdnTTZQaWt1M1pwbnk2UTEyRXBrdDNRYVhnaEcySUlZdG8wRFJ4UUszX0ZhZkpPNjYwQlRwajhUMjh5clpmNnQwQVdGQzg1clRva18wbHZOY0RuMUx2aC1tVjNZSXdvajduUnFENVZyb3dXa1Vkb0FxSTJqWWRFbFdN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-20-024",
+    "date": "2026-12-20",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Starship Flight 16 moving into attempt 2 following Ground Side Issue",
     "summary": "<p>Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch&#8230;</p>\n<p>The post <a href=\"https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/\">S",
     "sources": [
       {
@@ -542,6 +1740,61 @@
       {
         "name": "google_satellite_launch",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN1RzN29yczNJMVNFVnNpdDhWY01VdXdZUEV6RGlhczhnelBVbGNzRjF5b1Fjc2k0dDV4REdWYy1JSTMyVGZIQnpvVnlnT05zWXJXNHRLTkVpWlBWXzRMTzktTlc5ekhyclA1WkNLUEpaY0M2VlhMQkFjSmxSd25sV3g2eWhKZmp4aTVLUElnVjBtM29hRFJacFRRQjEyYzV2c0FCYzB6RUdtbVZDTGZSNkRmYXkzR0NOYVNOd0RyWHNGYjNj?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-19-018",
+    "date": "2026-12-19",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "SpaceX Starship Flight 16 live updates: Starship ready for 2nd launch attempt after abort",
+    "summary": "\n                             Follow live updates as SpaceX attempts its Starship Flight 16 test flight with first double landings. \n                                                                   ",
+    "sources": [
+      {
+        "name": "spacecom",
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-19-019",
+    "date": "2026-12-19",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Watch SpaceX launch its Starship Flight 16 megarocket test today after a pad abort (livestream schedule)",
+    "summary": "\n                             SpaceX now plans to launch the 16th test flight of its Starship megarocket today (Dec. 21) after a Sunday pad abort, and you can watch the action live. \n                 ",
+    "sources": [
+      {
+        "name": "spacecom",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-19-020",
+    "date": "2026-12-19",
+    "companies": [],
+    "topics": [
+      "launch_cost",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "CAS Space Pulls Off Second Sea-Based Rocket Launch in 15 Days as Satellite Demand Grows - 一财全球Yicai Global",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNT0ZmMGxndmY3OXJ6T3VkZjdjRmhubURVMExPQjMwODM5bjFfTUJiVWtUbWF2azdGLUxyR3VLSGhNSVViblNDcmxGejdvbTkxRWxEdElxQTMtQmZDcjNyaG10SnBMazJTQXpzTTQtSm",
+    "sources": [
+      {
+        "name": "google_satellite_launch",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT0ZmMGxndmY3OXJ6T3VkZjdjRmhubURVMExPQjMwODM5bjFfTUJiVWtUbWF2azdGLUxyR3VLSGhNSVViblNDcmxGejdvbTkxRWxEdElxQTMtQmZDcjNyaG10SnBMazJTQXpzTTQtSmFPR3hsbDJGVjFicEdDby1PYms4VGR5VEZMZEx1SXlSQ0JUTmM5ZmlYdTlHSjlPY0FhVWNVYWtTanNBWWFLa3pKeU5aQk5VMDVsZVJOdg?oc=5",
         "type": "rss"
       }
     ]
@@ -1935,6 +3188,63 @@
       {
         "name": "google_satellite_launch",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaldhc0t4VWYxQVQxQjZvU0U3MTU3aU5TMDV0ZDRwT2laa3B3Nk8xZTMzZzVIZHdfTFpwQWFNeUhfZHpQd195ZnpqekZOVmlKWldYSnlPd2FnSXlHald2UEFKcHp4a3ZaejN6Q1NkR01sRVVtQzVpMU1mVDRiRm1vaDloVk43MnB5cEtBWHJaSDhvcUJ3b1otTGV3SHBWakN0LTZRN2l5RQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "rocket_lab-2026-12-18-075",
+    "date": "2026-12-18",
+    "companies": [
+      "rocket_lab"
+    ],
+    "topics": [
+      "space_defense",
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "Rocket Lab Completes First Mission Under $266M Space Force Deal - StockTitan",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDhrZVpWcWJaN0tCMHg4T2FNZGk1a1IzelN6d3ROZmxUbTBFa3IzMEtFa2ZXQUlnaHZudnh5Sm44LThSSnhTZnlacURab0RqMm5zRnRKZlFtemdfU0xiZ0JpQzNIU3ZseGNEUWQ1c1",
+    "sources": [
+      {
+        "name": "rocket_lab",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDhrZVpWcWJaN0tCMHg4T2FNZGk1a1IzelN6d3ROZmxUbTBFa3IzMEtFa2ZXQUlnaHZudnh5Sm44LThSSnhTZnlacURab0RqMm5zRnRKZlFtemdfU0xiZ0JpQzNIU3ZseGNEUWQ1c1lmWkZJbzdSQk9tZFBlT1F2NnpmNWw5dGFuWHNKb3FYcm1McXMtSFR4bE04TTd4VTNXc2QteUZ2cVJnOWIzZzBhcUtLSVRzQm5LTEJrVmxzSQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-076",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "What time will SpaceX launch Starship Flight 16 on double landing test today? (Full mission timeline)",
+    "summary": "\n                             SpaceX's last Starship flight of 2026 will launch on Dec. 21 to attempt a historic double landing. Here's what time to see it. \n                                          ",
+    "sources": [
+      {
+        "name": "spacecom",
+        "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-12-18-077",
+    "date": "2026-12-18",
+    "companies": [],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "neutral",
+    "title": "German Rocket Reaches Orbit on Second Test Flight, Marking Europe's First Privately Developed Satellite Launch - BigGo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9yR3E2UFh2MnJ0ejdhQTF5Q0ZxTE1pN0JNMU1jMUdhdGp5TFF6RUNPN1l3Y0xlYk9tWVNrUWtPNlpnM1FrTjdjTGVTSlRNeEZzdjhKcURReHV5aW52c1hNWi14Z1dTZkhhTkk1OFBTTl",
+    "sources": [
+      {
+        "name": "google_satellite_launch",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yR3E2UFh2MnJ0ejdhQTF5Q0ZxTE1pN0JNMU1jMUdhdGp5TFF6RUNPN1l3Y0xlYk9tWVNrUWtPNlpnM1FrTjdjTGVTSlRNeEZzdjhKcURReHV5aW52c1hNWi14Z1dTZkhhTkk1OFBTTlNHS3NWVnc?oc=5",
         "type": "rss"
       }
     ]
@@ -3814,6 +5124,26 @@
       {
         "name": "nasaspaceflight",
         "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "spire-2026-12-17-100",
+    "date": "2026-12-17",
+    "companies": [
+      "spire"
+    ],
+    "topics": [
+      "industry_general"
+    ],
+    "impact": "positive",
+    "title": "Spire Global Closes 2026 With Multi-Year Contract Wins and Expanded Satellite Manufacturing - Finviz",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQOXo2aHpaY0phdmNrc0RqTnhaaXVMbUxzVHhRSVV6TC1VMXJmNTlMemw3WDk4ck45WjAwcVp5aDJ1bGFzNHhGRjQzd2JucTBkX3duelhabno3bzJxS2ZLZ21vOFl4VC00TzRJbHRQOT",
+    "sources": [
+      {
+        "name": "spire",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOXo2aHpaY0phdmNrc0RqTnhaaXVMbUxzVHhRSVV6TC1VMXJmNTlMemw3WDk4ck45WjAwcVp5aDJ1bGFzNHhGRjQzd2JucTBkX3duelhabno3bzJxS2ZLZ21vOFl4VC00TzRJbHRQOTIyVFVDX3VLXzNNeVdFcU0xR0t3TjZOT2pKOEhtTkhqeDdYd1JTX25GV2NhSGNpY1BYOURBcC1pRE10VDBScnlNTzBZOTMwakhlaHpkY21tMA?oc=5",
         "type": "rss"
       }
     ]

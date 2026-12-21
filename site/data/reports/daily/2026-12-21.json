@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T17:27:54.175596Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "iridium-2026-12-21-008",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Rocket Lab Completes Iridium Buy, Taking Over 66-Satellite Network - The Defense Post",
+      "companies": [
+        "iridium",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVDN2TEMwejJZeGRodndNLUNEUF9xMDVVc2dZN29sdnlGLVoyTm1pckFMNVVXUWRYVUljZE84N090QXFoMi1GSzRwQ0J2TTZtNWdzZjFKblFnZmlTVWhKd2pOcTZDRXFTNkpROXV2VHZtamExMWRScTliZUxKczJLSg?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "iridium-2026-12-21-012",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Weekly Recap: Rocket Lab wins $591 million Viasat contract and FCC clears $8 billion Iridium deal - TradingView",
+      "companies": [
+        "iridium",
+        "rocket_lab",
+        "viasat"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "space_defense",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPY2dpREZGem1mRW9ic2NIODdOaHNEMXZCb0ZGdWczNkFpdE5sUDRHU0I0VFkxTEVfX1B3NUp3d2NPRFJhaV92Zlh3cXpOM3N2ZjZ1cVNfZjZhZDhpVVZYMzBHRDRnVUZRU09xX0o1SGFtdkUwbDVmN05FYldMemFNd3RoTnNtRFc2QWVFNFVHdTJpLXhoUUh4UWl4Z0c5MHBBTmowNWFETFRoQU5jNE9MODJDYWdVWm5uUTZyVXNrQ2ZGTzBwb3hkNmRXWEw1WkhocURleTgxdHJkdUVTc1lhbklfaHF4N2VRVXFDSQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-21-021",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Leading 5G NTN Companies Transforming the Satellite Communication Industry - Market.us",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIdzVnV3NUQk5Gb1p4QzdiclRQc0FaZmw2djYyU2lWT0QyVG96aE9fZzQ0ckpKNndULThyeVE4dUN4d3RmUENua3BKV3V1cldrYTRoQW9aRTZaVnR0aHM1M0J5V1hzUU5IcXBpZkVQcHQtdw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rocket_lab-2026-12-21-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab launch from Wallops successful - Shore Daily News",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSm5xY21LQmE5ZW40bDBZSjF4YWw2ZE9XcDZ6eFVYcXdqdUhydkxaLXhma2VVaWJscVlELWxoM21kdjFPZjRMUy1OOE4wMUdwVWRLNjVoUC1LODh4endSV1FUYWdjbTNsOVAtV29qRTFyd1Q2RHh4SDBpLXZidGJFSGhuZmdzODNQbG1fNGUxWUpsV00?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rocket_lab-2026-12-21-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "What's Going On With Rocket Lab Stock Monday? - Rocket Lab (NASDAQ:RKLB) - Benzinga",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSlc1T2dWOWdvV1hYNkZXQV9ZZ2NreHBLOGhiM3lLV1QxZzBpcUFqWndINjhXaEtaWUlwLXlPdHlsdy1NM21lY3ZSZTRLRDYyVE42Nm9SZXBQY1dTdG9vYzltTHJpYmY0aEFCY0FwQi1yUVFTUGF4Umh0UFgwMXZERUFYQkhRREl4WjVvV2tJTi0xOXlLQ2RXbTFLMjdXbElZMDNTTnE2d3hqYlEydmdfM0VnclR3cm55YUtpOERPWElBWmVSdVJfYk1JZG4wUQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 48,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    },
+    "space_debris": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "space_defense": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "iridium",
+      "to": "rocket_lab",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "space_defense",
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 51,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 48,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "ast_spacemobile",
+        "count": 12
+      },
+      {
+        "id": "rocket_lab",
+        "count": 11
+      },
+      {
+        "id": "planet",
+        "count": 4
+      },
+      {
+        "id": "l3harris",
+        "count": 3
+      },
+      {
+        "id": "iridium",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 48
+      },
+      {
+        "id": "space_defense",
+        "count": 2
+      },
+      {
+        "id": "space_debris",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 282,
+    "dup_title": 150,
+    "too_old": 36,
+    "gate1_blocked": 10,
+    "gate2_blocked": 16,
+    "passed": 70,
+    "pass_rate": "53.0%",
+    "gate2_block_rate": "12.1%",
+    "gate2_samples": [
+      "Intuitive Machines Stock Is Gaining Monday: What's Going On? - Benzinga",
+      "Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce? - TIKR.com",
+      "Intuitive Machines (LUNR) Jumps 15.5%, GF Score 54/100 - GuruFocus",
+      "Intuitive Machines, Inc. (J8W.DE) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+      "L3Harris Technologies, Inc. Stock 12‑Month Price Target Cut to $324.81, Implies 24% Upside - Trading"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 51 則事件，焦點為AST SpaceMobile、火箭實驗室、行星實驗室相關動態：「Rocket Lab Completes Iridium Buy, Taking Over 66-Satellit...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Rocket Lab Completes Iridium Buy, Taking Over 66-Satellite Network - The Defe...（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Weekly Recap: Rocket Lab wins $591 million Viasat contract and FCC clears $8 ...（太空防禦、太空產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
