@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T15:25:27.794971Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "intuitive-2026-12-23-015",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Space Stocks Selloff: Rocket Lab, AST SpaceMobile, Intuitive Machines and Planet Labs Slide up to 9% - Kotak Neo",
+      "companies": [
+        "intuitive",
+        "rocket_lab",
+        "planet",
+        "ast_spacemobile"
+      ],
+      "related": {
+        "customers": [
+          "planet"
+        ],
+        "suppliers": [
+          "rocket_lab"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMy0tNDg2N1dmczViSU9zU1pWRzRTLWRaTDVKNm1xaXVSYXEzNkdGbUlremdTN01pZ2JMQVBFb3R2cEJ5d1hFd0VmQWFSRkljbU9zVkxWSWdjVC1lSHp1MTBhcTk5UFFScm5UcVY2QkpJSEI3NVhsdmcyR2VSbktnbFN2Umk0eTR0cnY4eWFWOWJfU1kwT3VFTlJvcE14QUdYRWRnMmNWeUJpNWluRUxib0NpN1B2M0RLRU1wTU56ZlNXbzJMOVpBTXBZREZpOGVsUGFlZ0VaNUlLeFU?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "iridium-2026-12-23-025",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Rocket Lab completes Iridium acquisition, creating an End-to-End Space Company that builds, launches, and operates Satellite Constellations - Cyprus Shipping News",
+      "companies": [
+        "iridium",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "satellite_constellation",
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNR05yQkJUaHpFRkxnb0RJbTktT3Atd2RFcHRJaVR3bFkzb3dpQVBJNGlCbjhXT0R1dnhJSFRNcWtDT3BCNGFiMUNfMEVaWUxIRmVxa3RPWTMwcVpEZW1LMFVqckhRellMWjEyRkpRMkM5RE1abElDZDhCakZIMVBNcHE5cmttQ2l4eDhHMlEwbWtEN1hFc1NPVy1FOEpMUmItVmJyZjZMbE9zakFtSWpiejJqLXNuYTFhdnp4NXRucXBKR2xQTVZSa245dXZQdVpkRVNBR1JnMURlZVlaLU11Sm91Wnc1RmRHOVlkaFVKOUhaaVp5SVBvZ0VRc0ZkYURvYTFIR3J6dVZ4aEU?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "intuitive-2026-12-23-013",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Intuitive Machines (LUNR) Adds Ex-Northrop CFO to Board - GuruFocus",
+      "companies": [
+        "intuitive",
+        "northrop"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQX3V4Q2FxdGZST1JmVWpMOUJuNEFZTGhkblRGZ0ZIcHJ6R0R5MFBVcWcyU1JWYmtTTGtiZ25mcVZJdmdIdzE4WUZ3dERYZkJzWDc2M0FzYUlHZTRlZE4tT2V1OWV2d0lINm5hNktmMkwtUnoyRUJXVS1FZDA2UXNzcGFXdzl6TTQ5R2s1cDV6X01LRlBaN3c?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rocket_lab-2026-12-23-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab launches NASA-funded mission to test cryogenic propellant management - SpaceNews",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPckM2UjBpOHFFNzVLR2NkNE40dmRzejg0RTBiVWYydGNSU2FKcGRsV2czc1RTRE5fVjRoQ05zdFZrYTRDTmlyYk9JVlFKb05TeWg1S2tRLVNncGY3SFJtYVM2V3VGVlJ0Ym41akFZZWVqNkFhNGVtR2lZNFF4QmtsUFBQUE5iN1hlWTYtbzkwY1JYLXVLY2lvcHJyMEdEZFU3ajNRTA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rocket_lab-2026-12-23-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Intel’s 58% Slide vs. Rocket Lab’s $3.57B Backlog: Here’s Which Turnaround Breaks First in 2027 - Yahoo Finance",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUVoxNDdNSl8yYTVzQzladXlPbWxObXk5Q0MxZWZGeGhERFI1b0lvY0ZRUkVzZFFQNUZ6U0Y3Z2xISWo3eHRIbEpNNEdSaUFseDFQT252b29BQVptYXpjaEgySmI5eWpsOEFpcE41Ul9aOGQtNUdlRWY1Z2l4R3NxczUtbnpNd1VnSDktUVBJa3Nhc0k?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 22,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.02,
+      "sentiment_7d_avg": null
+    },
+    "satellite_constellation": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "launch_cost": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 28,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 27,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 13
+      },
+      {
+        "id": "intuitive",
+        "count": 4
+      },
+      {
+        "id": "l3harris",
+        "count": 3
+      },
+      {
+        "id": "planet",
+        "count": 2
+      },
+      {
+        "id": "northrop",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 22
+      },
+      {
+        "id": "satellite_constellation",
+        "count": 2
+      },
+      {
+        "id": "launch_cost",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 281,
+    "dup_title": 153,
+    "too_old": 34,
+    "gate1_blocked": 8,
+    "gate2_blocked": 23,
+    "passed": 63,
+    "pass_rate": "49.2%",
+    "gate2_block_rate": "18.0%",
+    "gate2_samples": [
+      "Intuitive Machines, Inc. Appoints David Keffer to Board of Directors - Nasdaq",
+      "Intuitive Machines appoints former Northrop Grumman CFO David Keffer to board (LUNR) - Seeking Alpha",
+      "Intuitive Machines appoints David Keffer to board and three committees - TradingView",
+      "Intuitive Machines Stock Is Gaining Monday: What's Going On? - Benzinga",
+      "Intuitive Machines adds ex-Northrop Grumman CFO to board - Investing.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 28 則事件，焦點為火箭實驗室、直覺機器、L3Harris Technologies相關動態：「Space Stocks Selloff: Rocket Lab, AST SpaceMobile, Intuit...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Space Stocks Selloff: Rocket Lab, AST SpaceMobile, Intuitive Machines and Pla...（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Rocket Lab completes Iridium acquisition, creating an End-to-End Space Compan...（衛星星座、太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "發射成本話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
