@@ -1,0 +1,16 @@
+{
+  "total_raw": 284,
+  "dup_title": 159,
+  "no_date": 0,
+  "too_old": 33,
+  "gate1_fail": 9,
+  "gate2_fail": 21,
+  "passed": 62,
+  "gate2_samples": [
+    "Intuitive Machines, Inc. Appoints David Keffer to Board of Directors - Nasdaq",
+    "Intuitive Machines Stock Is Gaining Monday: What's Going On? - Benzinga",
+    "Intuitive Machines appoints David Keffer to board and three committees - TradingView",
+    "Intuitive Machines adds ex-Northrop Grumman CFO to board - Investing.com",
+    "Intuitive Machines adds ex-Northrop Grumman CFO to its board - StreetInsider"
+  ]
+}

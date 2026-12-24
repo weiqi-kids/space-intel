@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T15:18:37.404983Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "iridium-2026-12-24-005",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Rocket Lab expects to replenish newly-acquired Iridium’s satellites with Neutron launches - FlightGlobal",
+      "companies": [
+        "iridium",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORFpFeTh2U0dpNjhRQkZ3N1cwWURmek5ld09TbTFwT1R1Y09Ob0x0X3FGT0Zkd2VnbVpYSE1PSld6QUdUZ05xb3YtcGRYR0ZsMlpGRDVxRXNqenByMmNCWmRzNDJ2b1VzTGt2T3p5Qk56SEM5LWNZel91cm43Y0lVcDJJbS1zZk0tY2owYktIMkYzSVJQWlltQnZlZmxxSzAxNlVJM3NtdWd1NkduTE1selZEa056VUZjajdOM3FBeXFfX2YxamJ5eXdBUHk?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rocket_lab-2026-12-24-002",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Own Rocket Lab? It Doesn’t Trade Like Lockheed - Trefis",
+      "companies": [
+        "rocket_lab",
+        "lockheed"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMFhIdWxNcUJLeGh5cnd1SngxM0t2SVJlZlI1c3VvVC15c1FEVlpzdGZMSFc4SXUxX255OFE5blhDNDY2UVI1V1RKNE5UdTgwdUxOWDRQQXdPZVdTVTZwQnRDUFdwNW1oaXRIeDJIUnVoLUVJa01YRWFfdFNDa2RaQWxySVI3V1NFb1ltUmhjempfd1QybTEtS2ZzYzZyd0dzTGYxRmVYY00?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rocket_lab-2026-12-24-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab's Backlog Has Never Been Bigger, and Its Stock Is Down More Than 60%. Here's What Has to Happen for the Two to Meet. - Nasdaq",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZTBiZWl3bWl6enZXa3diNGRjeV9ySldJMlZTcGxnRDc4TTlsWkRKTktKaUNsdXBNcEhpNmRCLXR2VDEyTlM1azkyWHJHMndkcHJSX01MWm1KQkRINGIzODNoZG03eDZoN1M1blc0SkZtbzZITDhMb2hoLTJLQ2w2NnBHZ2c5UmxOeFR3TkJleTBUVlJBR3J0ckVKZlpDeXkwTHVIQURHUW9vQ2lUR25hT24zNnFaWkttMmp5V0dkOA?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "rocket_lab-2026-12-24-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab Is Down 26% in a Year. What Will It Take to Get RKLB Stock Back to $75? - Yahoo Finance",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUjBtLVFMdVJrMFFKbUJ3Uzl4cEE0NWUyLUx3SmNITzNJWW45S1FGNWVGNDdfS3k5QUFzeXV5VTJjcmtIN3lfeXhiZTNINHcyd3FROXpUSXBXQ2t4SF9rSjcybVZUMHhiSk9zQk9JTXBJT2g5ODZRSVE5QlNFeVNaWG5RSklyUThYdWxCUFpOVTByQQ?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rocket_lab-2026-12-24-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab's Backlog Has Never Been Bigger, and Its Stock Is Down More Than 60%. Here's What Has to Happen for the Two to Meet. - Yahoo Finance",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVnZBR3dkNmEycW50WGI4QTdJUjJQWGxDaVA4X0Noa2VubFF2cW45RGo0dnNyV1JFUWFNRDhodjl6aS1vMmJJZDIyYmVONzZ3SmFRUjJsSjkxNXZfX3diZVRMSDIwX0xFRzBCRC1qN0R0N2J2R2J0YVR0c2RTeFZvVG91VU5FY2xITUFOR2ZXRkJvbW9oaGFvemFQbzc4QQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 20,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.05,
+      "sentiment_7d_avg": null
+    },
+    "satellite_constellation": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 23,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 20,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 6
+      },
+      {
+        "id": "l3harris",
+        "count": 2
+      },
+      {
+        "id": "planet",
+        "count": 2
+      },
+      {
+        "id": "ast_spacemobile",
+        "count": 2
+      },
+      {
+        "id": "lockheed",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 20
+      },
+      {
+        "id": "satellite_constellation",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 284,
+    "dup_title": 159,
+    "too_old": 33,
+    "gate1_blocked": 9,
+    "gate2_blocked": 21,
+    "passed": 62,
+    "pass_rate": "49.6%",
+    "gate2_block_rate": "16.8%",
+    "gate2_samples": [
+      "Intuitive Machines, Inc. Appoints David Keffer to Board of Directors - Nasdaq",
+      "Intuitive Machines Stock Is Gaining Monday: What's Going On? - Benzinga",
+      "Intuitive Machines appoints David Keffer to board and three committees - TradingView",
+      "Intuitive Machines adds ex-Northrop Grumman CFO to board - Investing.com",
+      "Intuitive Machines adds ex-Northrop Grumman CFO to its board - StreetInsider"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 23 則事件，焦點為火箭實驗室、L3Harris Technologies、行星實驗室相關動態：「Rocket Lab expects to replenish newly-acquired Iridium’s ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Rocket Lab expects to replenish newly-acquired Iridium’s satellites with Neut...（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Own Rocket Lab? It Doesn’t Trade Like Lockheed - Trefis（太空產業通用）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
