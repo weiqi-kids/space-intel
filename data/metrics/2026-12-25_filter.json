@@ -1,0 +1,16 @@
+{
+  "total_raw": 280,
+  "dup_title": 183,
+  "no_date": 0,
+  "too_old": 38,
+  "gate1_fail": 12,
+  "gate2_fail": 17,
+  "passed": 30,
+  "gate2_samples": [
+    "Intuitive Machines Stock Is Gaining Monday: What's Going On? - Benzinga",
+    "Intuitive Machines, Inc. Appoints David Keffer to Board of Directors - Nasdaq",
+    "Intuitive Machines appoints David Keffer to board and three committees - TradingView",
+    "Intuitive Machines appoints former Northrop Grumman CFO David Keffer to board (LUNR) - Seeking Alpha",
+    "Intuitive Machines, Inc. Stock 12‑Month Price Target Cut to $25.5, Implies 128% Upside - TradingView"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:23:50.987683Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rocket_lab-2026-12-25-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet Punishes Late Money? - 24/7 Wall St.",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS1B6X3pXZXdvVjJqNUVZTTZ4a21MMWMxQjJuZUYyVzlTUHdBaHZBNkxFY1d3YjFGTExlWHk4VEM3azhhMWF2cjhmNV8yemNUcG9PWHdqaTlBVTRKZTY0VlF6UjhPbnVzNTYxOXhJYkhhbk9GSGRNVmh5a1lVQjZtQUNZZEREZ3UtTXFobXI2VHNJaU5XMDUzLWZIVm1ra2xnWWMySnNhT1FvbFY0OHJEcUVzMlNlenA5VlhlcEJmdWE5cTQxN19iUkVuWnBsazRGbVE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "rocket_lab-2026-12-25-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab Backlog: $3.57B Order Book vs SpaceX - shattered.io",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTjc0Y0ljNXY4ejViYjBhQ2JHVGhkdFVfRGxpdlpvN2hiX1Bpd1V0V0Nfb1lqQk1uOFh5eENMVkgxWUVNYmFWZ1ltSUpMTEtMYUFzVmJHZ1JELTBnd2RsMTlvTk1XeDNNcU16aVhIT0otWlVhTG1lV0tpLVdNakZDalVpLXk1RWJ5MFZLYjgxbkxiSURhR0E?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "l3harris-2026-12-25-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "What Is L3Harris Technologies (LHX) Signaling With Its Missile And EW Progress? - Yahoo Finance",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQmdnRUt1cWhSX1JJTkhyVUNBaEJYOHRXcl9LTzVoejc2emxCcF9CME1VdWxpdzQ4QmNaYnBaN01sWG1Md2dkTS1GcE9RdTlnazhTN19qWFJkWFFyOTlSNnNPdmNQeE9JUEVTdlNzNk5mb2o4NWF1TTg4QV9pMjV1YVJkajFYUWE0YjVXNFZhX0JZMkl4d2dMZHc5R3JaRWs3VUhBVHhkVURCY2kx?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "l3harris-2026-12-25-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "L3Harris (LHX) Stock Could Be 36% Undervalued After $6b Contract Extension - Yahoo Finance",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTXptMkh2TkhobzBYT1J5bF9zNE5oUGt3MnhuZ0Q1RlgwbS1yNFpycEhZamNxdVRZMkdIVF95Y01XQVNsTGEwUkVYa2FONFQ5b211dDAyWWpobXFWc0VfNy1QQmVsMnJ6bVRIMXBCWWZjUUM3czhXNXJCeGFlRmNsN3FlQ3h3TFE4TUhyOWJ0QXh5MzZGSlo4?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-25-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 6,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 2
+      },
+      {
+        "id": "l3harris",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 5
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 280,
+    "dup_title": 183,
+    "too_old": 38,
+    "gate1_blocked": 12,
+    "gate2_blocked": 17,
+    "passed": 30,
+    "pass_rate": "30.9%",
+    "gate2_block_rate": "17.5%",
+    "gate2_samples": [
+      "Intuitive Machines Stock Is Gaining Monday: What's Going On? - Benzinga",
+      "Intuitive Machines, Inc. Appoints David Keffer to Board of Directors - Nasdaq",
+      "Intuitive Machines appoints David Keffer to board and three committees - TradingView",
+      "Intuitive Machines appoints former Northrop Grumman CFO David Keffer to board (LUNR) - Seeking Alpha",
+      "Intuitive Machines, Inc. Stock 12‑Month Price Target Cut to $25.5, Implies 128% Upside - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為火箭實驗室、L3Harris Technologies相關動態：「Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monop...」。主要關注主題為太空產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet ...（太空產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "Rocket Lab Backlog: $3.57B Order Book vs SpaceX - shattered.io（太空產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
