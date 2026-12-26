@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T14:37:18.806798Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "l3harris-2026-12-26-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "L3Harris receives $544M contract to deliver Viper Shield electronic warfare systems - Defense and Munitions",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3U0bHNYLW0zZWNiVEZ0YWcwZ0xxaGRLRGFlVEMxeXJXOHl4WUwwN3pkZWJKMUJHaVE1c0hmcHhqNzNXY1lmVkVia191Ti1ORVRZOVY1SG8tT1RJSE81dDJtdGtnRkFHQlFINlppallKMnRjSndhT3FwelNnOW5WNTd5bjEtWnZfMnVJRHBOLXVrQ3pHemdLRnhfXzRCakVYVDdpT2NsLUxxRk9GUmlPalo2ODlJUlFfQzJRRV9hbHdNeWRsdU9lN3ZpRldDcjNKUHk2Ng?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "l3harris-2026-12-26-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "US Army awards L3Harris $500M IDIQ counter-UAS contract - Defense and Munitions",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWmtFUllFSDJIMHBkRm9xcmpYV1hlSmNLZVFjdlV0SHFZU1h4SllQdXNFNER3T21oV0hOOHJrbXhMcmROZFRQM21aUXZCakZXQmwtMmtTUDFVSU83YkZXTTI2LWdpam5EZmRrSUdIa1BSMnJWWU9jTmVxNG5Kc2xQbXVWdXB0MXhoSGs0dXlKYzJ2YlZHZC1fci1KaVBxS3Q4dTVFVEtYWjNEUE1EbnZZ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "l3harris-2026-12-26-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "L3Harris expands public-private partnership with Naval Surface Warfare Center Indian Head Division to advance Tomahawk production - Defense and Munitions",
+      "companies": [
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQUlNoUEx4VGVyaE0wemRtdm50anNzUHV1ZHJabGwtZzdzUXFpa2VYLXhldEZFRF8yazk1cmhkZ1JvUnVHLWpZQl93ekNpeU5JS3ktOGR1WW1RbHlNSDlENVdIVXM3UWxjZmk0a2FpQlVTT3AyUnRZbVpSX3NieWRIaVVUckd2Vi1aZWFVaDE4MEpKWXk0MUhKUXQwTWQ4ZWxsUHRpbUFDSWlyRVVpcUxZbDZCelc2aGo2UWw2RVlod28tQzd5SGFLU3BvUHZMd3lRTmFWQ1NFVkFzVXlOXzdfZTQyYlcyN3AyMnJ1MTI0ZDRlczJHU3NkVnBBb1pVU2Vs?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-26-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-26-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 5,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.1,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "l3harris",
+        "count": 3
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 5
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 283,
+    "dup_title": 193,
+    "too_old": 41,
+    "gate1_blocked": 11,
+    "gate2_blocked": 19,
+    "passed": 19,
+    "pass_rate": "21.1%",
+    "gate2_block_rate": "21.1%",
+    "gate2_samples": [
+      "Intuitive Machines, Inc. Appoints David Keffer to Board of Directors - Nasdaq",
+      "Intuitive Machines Stock Is Gaining Monday: What's Going On? - Benzinga",
+      "Intuitive Machines appoints David Keffer to board and three committees - TradingView",
+      "Intuitive Machines, Inc. (LUNRW) Seasonal returns chart - Yahoo Finance UK",
+      "Intuitive Machines appoints former Northrop Grumman CFO David Keffer to board (LUNR) - Seeking Alpha"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為L3Harris Technologies相關動態：「L3Harris receives $544M contract to deliver Viper Shield ...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "L3Harris receives $544M contract to deliver Viper Shield electronic warfare s...（太空產業通用）",
+        "level": "green"
+      },
+      {
+        "text": "US Army awards L3Harris $500M IDIQ counter-UAS contract - Defense and Munitions（太空產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
