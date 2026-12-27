@@ -1,0 +1,16 @@
+{
+  "total_raw": 284,
+  "dup_title": 204,
+  "no_date": 0,
+  "too_old": 39,
+  "gate1_fail": 9,
+  "gate2_fail": 18,
+  "passed": 14,
+  "gate2_samples": [
+    "Intuitive Machines, Inc. Appoints David Keffer to Board of Directors - Nasdaq",
+    "Intuitive Machines Stock Is Gaining Monday: What's Going On? - Benzinga",
+    "Intuitive Machines appoints David Keffer to board and three committees - TradingView",
+    "Intuitive Machines appoints former Northrop Grumman CFO David Keffer to board (LUNR) - Seeking Alpha",
+    "Intuitive Machines, Inc. (LUNRW) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
