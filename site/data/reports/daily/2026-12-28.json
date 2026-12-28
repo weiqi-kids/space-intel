@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T18:23:50.847296Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "iridium-2026-12-28-001",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Rocket Lab Is No Longer Just a Rocket Company. This Is How Much of Its Revenue Now Comes From Iridium. - The Motley Fool",
+      "companies": [
+        "iridium",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ19fODBSUjNSZWxHWnVpbkJleklsUnk1NEVhTVVmR2JJVUZTRm9aY3JsYjl3Q2ZBYXRlRVRZcFhVb1Z3TEZWTmNPRGg5S1V0ZFVTMEFJYkg5QUYwcTF5c2JKMEs5ZFJyQWd6VFlkd1hHWjhPbUlLN3ZuZVIzcDhZSEp6Z0FucmJFRG5SZWpBZFNGNklCbXNjLTNIbUNKRjE4MWQzckxwYThXcGVFdk5md01Ya2JObVFzbnhzMDdUb2lWYmVHR1p0bHNvRmdGMDJQdFA0NHZ4ZG9NaU0?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "iridium-2026-12-28-005",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Rocket Lab: I Think The Iridium Acquisition Is A Bad Deal (NASDAQ:RKLB) - Seeking Alpha",
+      "companies": [
+        "iridium",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNlJNTWhTdlYzajRJMlNMSUVIUEgycWpuOEZXaVU1ZzhadGV5LXJpRHJrR1pGT3Y0Ni00MFRFU0VFVkJGdnY1YUxZdUZUNDFvRWlxSlNhZFFMcVRyalU3bmJQV0hoY1RjSS1sME1xcllWbGpDbGNBb3AycDlkU1NfcWE3WDZLVm1IY2w5SWh5cDdUbmtUTWJLTVRxMENGQQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rocket_lab-2026-12-28-014",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Space Sector's Brutal Second Half Erases Pre-IPO Gains, But Wall Street Sees Recovery Ahead For Rocket Lab (NASDAQ: RKLB) and Intuitive Machines (NASDAQ: LUNR) - Foreign Policy Journal",
+      "companies": [
+        "rocket_lab",
+        "intuitive"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": [
+          "rocket_lab"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQRlZJUVBFMjhvR1dOLVotR2wzNDB1czg3WmV0VXk1aWxfcjZqOFE1WU9ZdWZ2UEVuaVlMelVNWmZ3V29Yd0ladXExZnlHdndJRVhBRmtldjI4Q2QwcWJPYzVqTDJsdXNaRjlYcGhDMVNINHlTTF9ZaHJyMm5jMUZUd3c5S0Z2Yy16YzBVLTBjZVItczdaR0xKWVZZYlF4cXlXYUtUalptamg1d2tTbXl1V0lLOGhtN0VGTTZha01lbWJYQW1MV1RyVE9fS0tHT3BNSkNoQ3pZWkdCX3hueFBBRVkwVUJDRXFPeFpWeFloTGIzMTlrYnV2cjBGWTctNkxOWUtKeXp0ZUViMXNQOGNNQ1RyTjFCWjI4VTV3bHJhTjNJMG9feW9R?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "lockheed-2026-12-28-016",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Lockheed Martin vs. L3Harris: Which Defense Stock Is a Better Buy Now? - The Globe and Mail",
+      "companies": [
+        "lockheed",
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUHhDYVphS2hyamFhckZmeFZQazBrbHV1NExfTnF0UkRlZnZyU0NYU1NrLUwyVjhIUUlEeW94cHVLN1BpYUdIQzJoN2VEeldPdFNzTFVLOU9pYjdTMU9rZThKSlA4UVBPSWdfdzJrRW9Tdl9GNm5YS3ZDSHdnLXBBTnZzWlpjZDR4djVpS0NBYl8xNGltU2p5REdxY1NPNXdkZEh1TFVCQlk5N21iZzY3X2l0Ym5vUG9ZakpQWjU3aGk2OXJCYUkza1lxbzU3MXdIdlhpUXBHUF9STU52RF8wVGR3VW1Vdw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "lockheed-2026-12-28-017",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Lockheed Martin vs. L3Harris: Which Defense Stock Is a Better Buy Now? - Zacks Investment Research",
+      "companies": [
+        "lockheed",
+        "l3harris"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVWcxQVJ3QzFfT0ZLLVBycUJRdXNSNTYxc2FRMU4zU3A4LVlWbnF6THdvMlRPX3BRamd2VV84cHdIRmZHUEFCQlpSbHV2V0FaZnBZY3lHMTRtS0dhMER4RUlfTzJ5VTMxRFlXdW1oblhyRTVITmtVSjUxQUxsNktycEx2aDA2TVRQeENpN2k0VU1UTEdIakRlVWtrV2RpbURaV3Z3TjhkY0lqcU5q?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 38,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "iridium",
+      "to": "rocket_lab",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    },
+    {
+      "from": "l3harris",
+      "to": "lockheed",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 39,
+    "sentiment_distribution": {
+      "positive": 3,
+      "neutral": 33,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 14
+      },
+      {
+        "id": "ast_spacemobile",
+        "count": 5
+      },
+      {
+        "id": "l3harris",
+        "count": 3
+      },
+      {
+        "id": "iridium",
+        "count": 2
+      },
+      {
+        "id": "lockheed",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 38
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 283,
+    "dup_title": 161,
+    "too_old": 36,
+    "gate1_blocked": 8,
+    "gate2_blocked": 23,
+    "passed": 55,
+    "pass_rate": "45.1%",
+    "gate2_block_rate": "18.9%",
+    "gate2_samples": [
+      "Former Northrop CFO David Keffer Joins Intuitive Machines Board - GovCon Wire",
+      "Intuitive Machines, Inc. Appoints David Keffer to Board of Directors - Nasdaq",
+      "Intuitive Machines appoints David Keffer to board and three committees - TradingView",
+      "Intuitive Machines Stock Is Gaining Monday: What's Going On? - Benzinga",
+      "Intuitive Machines adds ex-Northrop Grumman CFO to board - Investing.com"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 39 則事件，焦點為火箭實驗室、AST SpaceMobile、L3Harris Technologies相關動態：「Rocket Lab Is No Longer Just a Rocket Company. This Is Ho...」。主要關注主題為太空產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Rocket Lab Is No Longer Just a Rocket Company. This Is How Much of Its Revenu...（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Rocket Lab: I Think The Iridium Acquisition Is A Bad Deal (NASDAQ:RKLB) - See...（太空產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
