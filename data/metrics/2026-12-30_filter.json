@@ -1,0 +1,16 @@
+{
+  "total_raw": 264,
+  "dup_title": 150,
+  "no_date": 0,
+  "too_old": 37,
+  "gate1_fail": 11,
+  "gate2_fail": 12,
+  "passed": 54,
+  "gate2_samples": [
+    "Former Northrop CFO David Keffer Joins Intuitive Machines Board - GovCon Wire",
+    "Intuitive Machines (LUNR) Stock Looks Reasonably Priced Against Current Sales - Simply Wall St",
+    "Intuitive Machines, Inc. Appoints David Keffer to Board of Directors - Nasdaq",
+    "Intuitive Machines, Inc. (LUNRW) Seasonal returns chart - Yahoo Finance UK",
+    "L3Harris Technologies Inc (GEM) Statistics – EURONEXT:1LHX - TradingView"
+  ]
+}

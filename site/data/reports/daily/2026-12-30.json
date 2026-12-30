@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:42:49.349170Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "iridium-2026-12-30-002",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Rocket Lab: The Neutron-Iridium Combination Scenario (NASDAQ:RKLB) - Seeking Alpha",
+      "companies": [
+        "iridium",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcTEwTGoyN2M2T09jeDNSLS1VTVJHVkVBZHJTTzBwUzR6UElMMnd1d3g3RFlZdTlHZVhtZlZNRmE3R2FPVkhxVzBkSmEwWENfMlVBUFZJUzc3QmdfTUtsWFlfMUQ3RjVQX0pmY3U1OWhWOWJibTkyT0ZhQlJidWx0RHRrdmt0YWpjbWJPS0d2ekx3cHYwZlg0?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "iridium-2026-12-30-004",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "Key facts: Rocket Lab wins $266M, $591M deals; logs 26 launches; rises 3.6% on Iridium close - TradingView",
+      "companies": [
+        "iridium",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd1dsSkY1ak5SUWNxdy0yWXh6eHdVdXd3Y0RVbzE3TWRQUU9PSS1LWmplTWxLdUZDOFZxNWdaTEx6V2Zfd1k4aXBnRjJsaTgtUGJRSTJ3UTF3bkNBVmE2dnZTbjJFX0Y5SWhZWVBwUzA2M0RFalpMY0ZQbXRMVzh3SFMyWEJTcGFDODNqWmZCSFZQWk05Q1Y0WUpmUTZaMTA3dXRQUktXRk02MnVka1ZDUVBsaEh2cGIzbmNueG14VUNYRU5LUXFvVVZZMmw1WkNOd21MeEtzUV9xRXNTNUdBYg?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-30-018",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://www.defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses/"
+    },
+    {
+      "rank": 4,
+      "event_id": "rocket_lab-2026-12-30-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab Flew 26 Flawless Missions and Still Sank—The Quiet Reason I’m Still Buying - 24/7 Wall St.",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNW5taHdzOHE5R3c0UlVWN1Nydk5WaUdERFdvQlFmM2hpU29fU1hxTXpzRDBtM0xjV29PajV3R3ZkNFQzZ2NvenIxdl9CSXJaS0hFcVdneTZxM185dnktV3E4cUxVc2kzYnc1d3Z5ZXFzRTdSYXBuUWFLMnVNOGlSaU8weG9SUm9BN0YxckgyMEFUUldTOWtiM3FFNmpLRW1SVTlMX1VlZE5UWlJob0FtUkFNNVRZd0c0UWtGSUx1cXo2dmdSQXBj?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "rocket_lab-2026-12-30-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab Stock Could Be Headed for a Breakout. Here’s My 2027 Price Prediction - The Globe and Mail",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQakNjZGlpMmpsWXJmbTFHSDV6ZjVRQjA5Y0F4WDVmTmxXVnpGWC1uTFNwRlE5UDhTbHF5SUstcXNiVmdIQW1jS0lxNFMwSWZVaEZxOGY0SXp4SExtWUswYXBhVVZlNzhTV05ZX1lraVZjOF9aZ2plYVdQeW93VDh6ZWNLU0wtU1N0dkVrZDU1X0JvQVY5QTZRdUM4TkpqLTBjME9JbTNyQ0I4Umo3dkh0TDJhLXRIWC1WUWlXdEVKWkJBU0RMMFQyb1FzQTRybVRxNFFWakM4SXl5WkpiTU1Odms2UHVpUEJkU3NKeWNETnoxN19VRUE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 18,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.06,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [
+    {
+      "from": "iridium",
+      "to": "rocket_lab",
+      "relation": "co_mention",
+      "co_mention_count": 2,
+      "topics": [
+        "industry_general"
+      ]
+    }
+  ],
+  "stats": {
+    "total_events": 19,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 18,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 5
+      },
+      {
+        "id": "ast_spacemobile",
+        "count": 4
+      },
+      {
+        "id": "iridium",
+        "count": 2
+      },
+      {
+        "id": "intuitive",
+        "count": 1
+      },
+      {
+        "id": "l3harris",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 18
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 264,
+    "dup_title": 150,
+    "too_old": 37,
+    "gate1_blocked": 11,
+    "gate2_blocked": 12,
+    "passed": 54,
+    "pass_rate": "47.4%",
+    "gate2_block_rate": "10.5%",
+    "gate2_samples": [
+      "Former Northrop CFO David Keffer Joins Intuitive Machines Board - GovCon Wire",
+      "Intuitive Machines (LUNR) Stock Looks Reasonably Priced Against Current Sales - Simply Wall St",
+      "Intuitive Machines, Inc. Appoints David Keffer to Board of Directors - Nasdaq",
+      "Intuitive Machines, Inc. (LUNRW) Seasonal returns chart - Yahoo Finance UK",
+      "L3Harris Technologies Inc (GEM) Statistics – EURONEXT:1LHX - TradingView"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 19 則事件，焦點為火箭實驗室、AST SpaceMobile、銥星通訊相關動態：「Rocket Lab: The Neutron-Iridium Combination Scenario (NAS...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "Rocket Lab: The Neutron-Iridium Combination Scenario (NASDAQ:RKLB) - Seeking ...（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Key facts: Rocket Lab wins $266M, $591M deals; logs 26 launches; rises 3.6% o...（太空產業通用）",
+        "level": "red"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
