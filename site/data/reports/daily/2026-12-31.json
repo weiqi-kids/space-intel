@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T15:55:14.907063Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "rocket_lab-2026-12-31-012",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "多公司提及",
+        "供應鏈上下游同時提及"
+      ],
+      "title": "AST SpaceMobile and Rocket Lab Are Down 60%+ From Their Highs: Which Is the Better Buy? - TIKR.com",
+      "companies": [
+        "rocket_lab",
+        "ast_spacemobile"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWFh0Z3hXdnNaTGpJREJZaWRrNmVHVU40Qm1iQUN4TDFhZUxkZWxCb2oxYmMtM3VQRFhqb0l6V1l3UFlVcEVOZl8yUXBmV2lvX2lWajRMTl9TU0xGWXpkN2tDZWk2SFpYbUxJYTYtYTlOOEN5Z2lQWUlpN0lpV3VEdlhSUG9oT24zZno0dlJ1ZGJESWJsX3hKNHNqQ3dTSGxUUUMzY1hXS0JJZnBhMDNUcmJKSkRkQlZJckFmaDg3VFdGWEpaNUttZ0hIZWw4bHpJUEVoWGI3S1psdGtXSUdCRXpTZTg?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "l3harris-2026-12-31-009",
+      "importance_score": 0.85,
+      "importance_reasons": [
+        "多公司提及",
+        "情緒極端"
+      ],
+      "title": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally? - Stocktwits",
+      "companies": [
+        "l3harris",
+        "lockheed"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNamxIWnV2amFZck82Z0JjUVZOYkYtT0lCQm0tYnJqdWVVTEFMYUpyYlZNbTdmOUZLM0FDZ0lBSDJXSzliVllUaGhGR3RCMjZDSVFpdmRRa21SbHZTcFFROV9WM0NUY2NVV1JvR1QwMkxfUE5FRmQ0X0lsZzR4Tk9GUlI4VlY1Q29tMTk4QWlLYkctUU5PRW9UN2xjNHVrZUJNbDJnSk01UkctWWZsLUhRQ0VFdTRMaVlPSXZ4UGVpaEtsdE9FZnJRMHJpc19VelVfcS1yRzhleVBFbDJiNDEzbw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "rocket_lab-2026-12-31-006",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "Rocket Lab Closes Out Record-Breaking 2026 - Aero-News Network",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "positive",
+        "score": 1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWxqWkMxR1YzSzhkVVlsakJnUXV0Wk1zbElJWF95U0I4M1hlSW05WEpJaTk0eFMteUU4UDBkM21lbVJ4dm5senhaUG8xa1hPLW93N2FMWEJFclVjSWlGTDVNVU82Z1N1OTFiTW9mYm1HM3hEUWtNSlJyOEc0UTdnS3NSdW1TQ1FLLXVNUU5wdzJDSF9BVWtJ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-31-017",
+      "importance_score": 0.65,
+      "importance_reasons": [
+        "情緒極端"
+      ],
+      "title": "China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.75
+      },
+      "source_url": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/"
+    },
+    {
+      "rank": 5,
+      "event_id": "rocket_lab-2026-12-31-001",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Rocket Lab Absorbed 2.62 Million Active Subscribers and Still Bled Under $56—I Can’t Stop Buying - Yahoo Finance",
+      "companies": [
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNekhlcXhKS2V2TGR1Q0tLX2xIY2tlaGw3RmQ3eTZzQTQySlJzNmlHbDgydW1WN3FyVk1pMUxYQnBfNWVFX3E2MUN5eVM0NzlOYTZLYTNpWHk5N1duREF4Y0JWQ2M5cFdBeU52WUlHZUg5b0JjbXFvbUxUT3ZNYmF6OU1xLUZWRTBaQ00tcUxwUVM0RkE?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.02,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 17,
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 14,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "rocket_lab",
+        "count": 6
+      },
+      {
+        "id": "l3harris",
+        "count": 3
+      },
+      {
+        "id": "ast_spacemobile",
+        "count": 2
+      },
+      {
+        "id": "intuitive",
+        "count": 1
+      },
+      {
+        "id": "lockheed",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 13
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 268,
+    "dup_title": 169,
+    "too_old": 35,
+    "gate1_blocked": 11,
+    "gate2_blocked": 8,
+    "passed": 45,
+    "pass_rate": "45.5%",
+    "gate2_block_rate": "8.1%",
+    "gate2_samples": [
+      "Former Northrop CFO David Keffer Joins Intuitive Machines Board - GovCon Wire",
+      "Intuitive Machines (LUNR) Stock Looks Reasonably Priced Against Current Sales - Simply Wall St",
+      "L3Harris Technologies Inc (GEM) Statistics – EURONEXT:1LHX - TradingView",
+      "L3Harris Technologies Inc (GEM) Cash Flow – EURONEXT:1LHX - TradingView",
+      "Planet Labs Stock’s Problem Is Cash, Not Growth - Trefis"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 17 則事件，焦點為火箭實驗室、L3Harris Technologies、AST SpaceMobile相關動態：「AST SpaceMobile and Rocket Lab Are Down 60%+ From Their H...」。整體情緒偏正面，市場信心回溫。",
+    "signals": [
+      {
+        "text": "AST SpaceMobile and Rocket Lab Are Down 60%+ From Their Highs: Which Is the B...（太空產業通用）",
+        "level": "red"
+      },
+      {
+        "text": "Lockheed Martin Outperformed RTX And L3Harris In 2026. What Powered The Rally...",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

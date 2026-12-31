@@ -1,0 +1,16 @@
+{
+  "total_raw": 268,
+  "dup_title": 169,
+  "no_date": 0,
+  "too_old": 35,
+  "gate1_fail": 11,
+  "gate2_fail": 8,
+  "passed": 45,
+  "gate2_samples": [
+    "Former Northrop CFO David Keffer Joins Intuitive Machines Board - GovCon Wire",
+    "Intuitive Machines (LUNR) Stock Looks Reasonably Priced Against Current Sales - Simply Wall St",
+    "L3Harris Technologies Inc (GEM) Statistics – EURONEXT:1LHX - TradingView",
+    "L3Harris Technologies Inc (GEM) Cash Flow – EURONEXT:1LHX - TradingView",
+    "Planet Labs Stock’s Problem Is Cash, Not Growth - Trefis"
+  ]
+}
