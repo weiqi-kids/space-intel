@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:16:32.622908Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "intuitive-2027-01-01-001",
+      "importance_score": 0.7,
+      "importance_reasons": [
+        "多公司提及"
+      ],
+      "title": "Cathie Wood’s ARK sells Intuitive Machines stock, buys Rocket Lab - Investing.com",
+      "companies": [
+        "intuitive",
+        "rocket_lab"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": [
+          "rocket_lab"
+        ]
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORXVPekxJUG5oUHlNZWVGSFF1b1Q1Q1IzVUpKbFllR1dHZXJqcHRMY0lKbExmcmUxTXA1SGhkXzlZSWxlZ2FxQjhIUnQ1b09uX2gzb0wySURoYk9GSmRXcldQNFNkb2ZTaVc2R0ZydXpLeW5HNjlDc3NCeERaSDdDVVFTMDl2eXdJVXBMLU5uN3F4bGp3RWlydzRuTFBqTHRFS3ZfbzBJUmR0TFlTdDg1MXMwU3dZNHpWd1dkQQ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2027-01-01-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "This Dirt Cheap $9 Space Stock Could Make You Filthy Rich - The Motley Fool",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR2w0cUFYTF8xLWRsVTd4LXFaUmFoN2tscGszT1JVaFlOWDlnaE94Z2xCT3RvWWVzNnhzcnY5TTQ2bElsd2tkckV5MHRDNXRKVUo1OHg2MDhYcU9BZ1VDcHZjQTIwWXVVS3VyRXpMd21Ud1BjV1VJNTJkZ29mX3B0eGYyQ04zOTljalVSQnBYeEhBc0dnR1NHc0IyTmFZWG94MDlBSQ?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2027-01-01-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "This Dirt Cheap $9 Space Stock Could Make You Filthy Rich - The Globe and Mail",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa1pxNWR4SnR4TUk2R1FnaFJOZnpnTC01ejNoNU9TbHZwNVJoQXpneTQ0ZUJEQ3BNT21ydkdaX1hGSEN2UFQyMVhEZ0NqcHVuTVd6SlljRW1uamdPaHo4V1RNS2FKRDdRRExaWVNYTUlSaXdWTXlTTzBwTl9Hb0tURXhWajhnbVdTUWtqYjV1Y0hSbXR5M2xVbU1RV3Q1YURxazNockRKR1dsRGN2YTNrdFVwTFJuY0VHTXpDMWFXSWo2WWJVRl9FNUxzYnRzTWh2Q19oMzRsTE0?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2027-01-01-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "This Dirt Cheap $9 Space Stock Could Make You Filthy Rich - Yahoo Finance",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeGJZaVFHeWd6RmkyMl95T2hBTEZnbFQyQ1VwTERISDRDZ1Z6LTlZSWFYMUYxeWdEUC1QM3FVaWVmbU44bHBBMndKWDVUQ3dkd01PYzR4UmRCMVhPX0RVVlM0NF9qTWlGcTZCUE5rYUVNdEY5emZyX2ZKX0tVQUUwZ0phWnJzRjJfVEtWYXUyUm0xUTg?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2027-01-01-005",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Buy 5 Aerospace Giant Stocks to Enhance Your Portfolio Returns in 2027 - The Globe and Mail",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "industry_general"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbDFMWkdSdzZVMFpKNGFaTHlrZ3ByOXJIQ0tCaHJtb1p5RXRvQnpuNnZGNWgxa2djYWZRQW9CbWhBMmV3bFkxLVdYSmFpcThuZlRTYW9ObVB2QWItaHVsb3g4cHhTRTl2RkppU0NfQWJVQXF2a1NNVHBaeHBqRDFBVGRvMmFkZFJSdkYtYnNEd2xjdjFtYW1VeTNfb3dtR3VYbkhGVlhKZ2ZiRXpqR2dLVlppN05XTklFTWFkNW9icklLRGlJZVJqV2JPcURLZERvTFJERl9zck9teUJ4eGMwWWR6bnpfelpIVlB3MQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "industry_general": {
+      "today": 12,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 12,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 12,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "planet",
+        "count": 2
+      },
+      {
+        "id": "intuitive",
+        "count": 1
+      },
+      {
+        "id": "rocket_lab",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "industry_general",
+        "count": 12
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 221,
+    "dup_title": 146,
+    "too_old": 30,
+    "gate1_blocked": 8,
+    "gate2_blocked": 6,
+    "passed": 31,
+    "pass_rate": "41.3%",
+    "gate2_block_rate": "8.0%",
+    "gate2_samples": [
+      "Former Northrop CFO David Keffer Joins Intuitive Machines Board - GovCon Wire",
+      "Intuitive Machines (LUNR) Bonds: Shares at $13.11, Now $8.94 - FourWeekMBA",
+      "L3Harris Technologies Inc (GEM) Statistics – EURONEXT:1LHX - TradingView",
+      "L3Harris Technologies Inc (GEM) Cash Flow – EURONEXT:1LHX - TradingView",
+      "Planet Labs Stock’s Problem Is Cash, Not Growth - Trefis"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 12 則事件，焦點為行星實驗室、直覺機器、火箭實驗室相關動態：「Cathie Wood’s ARK sells Intuitive Machines stock, buys Ro...」。主要關注主題為太空產業通用，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Cathie Wood’s ARK sells Intuitive Machines stock, buys Rocket Lab - Investing...（太空產業通用）",
+        "level": "yellow"
+      },
+      {
+        "text": "This Dirt Cheap $9 Space Stock Could Make You Filthy Rich - The Motley Fool（太空產業通用）",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

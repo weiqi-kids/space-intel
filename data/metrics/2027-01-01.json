@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-01",
+  "total_events": 12,
+  "by_company": {
+    "intuitive": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "rocket_lab": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "planet": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 12,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
