@@ -1,0 +1,16 @@
+{
+  "total_raw": 283,
+  "dup_title": 204,
+  "no_date": 0,
+  "too_old": 41,
+  "gate1_fail": 8,
+  "gate2_fail": 5,
+  "passed": 25,
+  "gate2_samples": [
+    "Former Northrop CFO David Keffer Joins Intuitive Machines Board - GovCon Wire",
+    "L3Harris Technologies Inc (GEM) Statistics – EURONEXT:1LHX - TradingView",
+    "L3Harris Technologies Inc (GEM) Cash Flow – EURONEXT:1LHX - TradingView",
+    "Planet Labs Stock’s Problem Is Cash, Not Growth - Trefis",
+    "Planet Labs PBC Price, PLc Price, Live Charts, and Marketcap - Coinbase France - Coinbase"
+  ]
+}

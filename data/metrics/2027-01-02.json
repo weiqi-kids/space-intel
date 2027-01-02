@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-02",
+  "total_events": 9,
+  "by_company": {
+    "rocket_lab": {
+      "count": 4,
+      "sentiment_avg": -0.75
+    },
+    "iridium": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "spire": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "industry_general": {
+      "count": 8,
+      "sentiment_avg": -0.38
+    },
+    "satellite_constellation": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}
